@@ -3,11 +3,11 @@
   "version": {
     "major": 0,
     "minor": 3,
-    "patch": 50
+    "patch": 51
   },
   "name": "Atlantis Token List",
   "logoURI": "https://dev.atcscan.io/_next/static/media/dark-explorer-logo.70c0fdf6.svg",
-  "timestamp": "2026-12-02T08:57:36+0000",
+  "timestamp": "2026-12-06T08:07:38+0000",
   "tokens": [
     {
       "chainId": 100,
@@ -3417,6 +3417,24 @@
         "creator": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
         "description": "Warren Buffett the Stock God (STOCKGOD) honors Warren Buffett and his investment wisdom, which shaped U.S. stock markets and inspired global investors in the 21st century.\n\nNOW, launched on AtlantisChain — the world’s ONLY ultra-super-fast Layer-0 blockchain with 3,600,000 TPS and 0.031-second block time — the ATC-20 STOCKGOD is a memorial coin honoring Buffett’s value investing philosophy, celebrating his lasting impact, and empowering younger investors worldwide.\n",
         "txSignature": "5tbGVZD6ascuBqieE92KgLkr5L9KqzBxL8N1NtayqNSk1As4AUdrA8PoLBdH6DdMb8k5fYjdDJdopDaEajYFYWDg"
+      }
+    },
+    {
+      "chainId": 101,
+      "address": "ACXxQyXnAbnJueLthf6TbnPpafLPP6oH9JQEskc848xk",
+      "symbol": "客服小何",
+      "name": "客服小何",
+      "decimals": 7,
+      "logoURI": "https://tokenlist.atcscan.io/metadata/ACXxQyXnAbnJueLthf6TbnPpafLPP6oH9JQEskc848xk/logo.jpg",
+      "tags": [
+        "user-created",
+        "complete"
+      ],
+      "extensions": {
+        "createdAt": "2026-12-06T08:07:38Z",
+        "creator": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "description": "客服小何，源自中文币圈在2025年10月刷爆推特的一个截图。用户被私聊：“我是币安客服小何，试试币安钱包，提提建议呀。”用户回复：“哈哈，一姐，我要把你偷偷内卷的证据发出去。”原来，“客服小何”竟是币安联创兼CEO何一，亲自下场求建议，带着怕被同行超越的焦虑。\n\n截图一出，中国用户集体沸腾！中文迷因币“客服小何”因此面世，在币安链（BSC）发行。\n\n如今，客服小何正式上线全球唯一超高速区块链——亚特兰蒂斯链（AtlantisChain），以便让更多人记住这个CEO亲自客服的场面，边吃瓜，边赚钱！",
+        "txSignature": "3qwS7uGkewRgWxK2eiu58HN4cLC4fjAR7C12GkDyio5juVdMns98jiuKxWG4FsofM5FyR87XTULfrPgwDVC4JxaR"
       }
     }
   ]

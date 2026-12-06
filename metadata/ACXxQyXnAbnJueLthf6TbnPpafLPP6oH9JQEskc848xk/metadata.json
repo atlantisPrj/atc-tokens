@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 7,
+  "description": "客服小何，源自中文币圈在2025年10月刷爆推特的一个截图。用户被私聊：“我是币安客服小何，试试币安钱包，提提建议呀。”用户回复：“哈哈，一姐，我要把你偷偷内卷的证据发出去。”原来，“客服小何”竟是币安联创兼CEO何一，亲自下场求建议，带着怕被同行超越的焦虑。\n\n截图一出，中国用户集体沸腾！中文迷因币“客服小何”因此面世，在币安链（BSC）发行。\n\n如今，客服小何正式上线全球唯一超高速区块链——亚特兰蒂斯链（AtlantisChain），以便让更多人记住这个CEO亲自客服的场面，边吃瓜，边赚钱！",
+  "image": "/metadata/ACXxQyXnAbnJueLthf6TbnPpafLPP6oH9JQEskc848xk/logo.jpg",
+  "mint": "ACXxQyXnAbnJueLthf6TbnPpafLPP6oH9JQEskc848xk",
+  "name": "客服小何",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/ACXxQyXnAbnJueLthf6TbnPpafLPP6oH9JQEskc848xk/logo.jpg"
+      }
+    ]
+  },
+  "symbol": "客服小何"
+}
