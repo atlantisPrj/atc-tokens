@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 4,
+  "description": "readonly probe description xx",
+  "image": "/metadata/HtoYVBiydK54xHWphBCR9HVb4rfXNrRFgttSAgdjTRsC/logo.png",
+  "mint": "HtoYVBiydK54xHWphBCR9HVb4rfXNrRFgttSAgdjTRsC",
+  "name": "zqprobe",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/HtoYVBiydK54xHWphBCR9HVb4rfXNrRFgttSAgdjTRsC/logo.png"
+      }
+    ]
+  },
+  "symbol": "ZQPROBE"
+}

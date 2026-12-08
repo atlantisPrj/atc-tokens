@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 6,
+  "description": "d",
+  "image": "/metadata/8DnpWPTKXik5WpUodNmpzW1b3ofN5x8CevoxMmTSGQJz/logo.png",
+  "mint": "8DnpWPTKXik5WpUodNmpzW1b3ofN5x8CevoxMmTSGQJz",
+  "name": "t",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/8DnpWPTKXik5WpUodNmpzW1b3ofN5x8CevoxMmTSGQJz/logo.png"
+      }
+    ]
+  },
+  "symbol": "T"
+}
