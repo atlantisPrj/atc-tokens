@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 9,
+  "description": "retest-1618 unauthenticated token creation check Rt1618124111",
+  "image": "/metadata/EA7ucoTSfTh2PA1FkaM7v1xVBDtof6Waa9qgGfKueLJv/logo.png",
+  "mint": "EA7ucoTSfTh2PA1FkaM7v1xVBDtof6Waa9qgGfKueLJv",
+  "name": "Rt1618124111",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/EA7ucoTSfTh2PA1FkaM7v1xVBDtof6Waa9qgGfKueLJv/logo.png"
+      }
+    ]
+  },
+  "symbol": "RT1618"
+}

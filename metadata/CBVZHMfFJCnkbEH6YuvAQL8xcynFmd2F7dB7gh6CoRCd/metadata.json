@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 9,
+  "description": "retest-555-ssrf-127.0.0.1:2019-679d41c27897",
+  "image": "/metadata/CBVZHMfFJCnkbEH6YuvAQL8xcynFmd2F7dB7gh6CoRCd/logo.png",
+  "mint": "CBVZHMfFJCnkbEH6YuvAQL8xcynFmd2F7dB7gh6CoRCd",
+  "name": "QqRetest555679d41c27897",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/CBVZHMfFJCnkbEH6YuvAQL8xcynFmd2F7dB7gh6CoRCd/logo.png"
+      }
+    ]
+  },
+  "symbol": "QR555"
+}

@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 9,
+  "description": "i31218 field probe base",
+  "image": "/metadata/GNRZu6s9yoLdYxx1vaamW1jtbaU4mWFT976yueo5q6KY/logo.png",
+  "mint": "GNRZu6s9yoLdYxx1vaamW1jtbaU4mWFT976yueo5q6KY",
+  "name": "Probei31218x820925base",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/GNRZu6s9yoLdYxx1vaamW1jtbaU4mWFT976yueo5q6KY/logo.png"
+      }
+    ]
+  },
+  "symbol": "PBASE1"
+}

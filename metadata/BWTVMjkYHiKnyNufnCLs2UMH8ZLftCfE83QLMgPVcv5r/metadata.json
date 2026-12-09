@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 9,
+  "description": "x",
+  "image": "/metadata/BWTVMjkYHiKnyNufnCLs2UMH8ZLftCfE83QLMgPVcv5r/logo.png",
+  "mint": "BWTVMjkYHiKnyNufnCLs2UMH8ZLftCfE83QLMgPVcv5r",
+  "name": "Probe",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/BWTVMjkYHiKnyNufnCLs2UMH8ZLftCfE83QLMgPVcv5r/logo.png"
+      }
+    ]
+  },
+  "symbol": "PRB"
+}

@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 9,
+  "description": "x",
+  "image": "/metadata/3VgmV1C7v9cgoBbVR7eYnVBySQyXoa3gghPnUewz6PZ4/logo.png",
+  "mint": "3VgmV1C7v9cgoBbVR7eYnVBySQyXoa3gghPnUewz6PZ4",
+  "name": "Probezzggzihzsf",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/3VgmV1C7v9cgoBbVR7eYnVBySQyXoa3gghPnUewz6PZ4/logo.png"
+      }
+    ]
+  },
+  "symbol": "PZZZGG"
+}
