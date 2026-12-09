@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i31219 caddy_pki_certs",
+  "image": "/metadata/3wwcp63eFAWtRCoNHcLyoqfmT1FHkm4gWX24VR6bLh2N/logo.png",
+  "mint": "3wwcp63eFAWtRCoNHcLyoqfmT1FHkm4gWX24VR6bLh2N",
+  "name": "Px4s0gjw",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/3wwcp63eFAWtRCoNHcLyoqfmT1FHkm4gWX24VR6bLh2N/logo.png"
+      }
+    ]
+  },
+  "symbol": "P4S0GJW"
+}

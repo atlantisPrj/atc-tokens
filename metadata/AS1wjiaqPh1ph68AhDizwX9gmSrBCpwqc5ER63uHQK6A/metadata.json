@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i31946 p8787_health_now",
+  "image": "/metadata/AS1wjiaqPh1ph68AhDizwX9gmSrBCpwqc5ER63uHQK6A/logo.png",
+  "mint": "AS1wjiaqPh1ph68AhDizwX9gmSrBCpwqc5ER63uHQK6A",
+  "name": "Pxkexd69",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/AS1wjiaqPh1ph68AhDizwX9gmSrBCpwqc5ER63uHQK6A/logo.png"
+      }
+    ]
+  },
+  "symbol": "PKEXD69"
+}

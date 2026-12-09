@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i31219 caddy_cmdline",
+  "image": "/metadata/85dVJDEYZhB37Y5fSmeLmQbJ8m9zYBdyyhhkyDA3QfyD/logo.png",
+  "mint": "85dVJDEYZhB37Y5fSmeLmQbJ8m9zYBdyyhhkyDA3QfyD",
+  "name": "Pxkgckzr",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/85dVJDEYZhB37Y5fSmeLmQbJ8m9zYBdyyhhkyDA3QfyD/logo.png"
+      }
+    ]
+  },
+  "symbol": "PKGCKZR"
+}

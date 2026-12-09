@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i31219 p8787_debugvars",
+  "image": "/metadata/DiJzBXXnPi5VfnDkVh9v1P1etSow62tY3Coi7KTkxDpE/logo.png",
+  "mint": "DiJzBXXnPi5VfnDkVh9v1P1etSow62tY3Coi7KTkxDpE",
+  "name": "Pxy2jwoi",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/DiJzBXXnPi5VfnDkVh9v1P1etSow62tY3Coi7KTkxDpE/logo.png"
+      }
+    ]
+  },
+  "symbol": "PY2JWOI"
+}

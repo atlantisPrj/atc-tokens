@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i31219 sg8787_bundle",
+  "image": "/metadata/6DniU7fMCuDwKfQ6D5fZnVxo9YGRXSmy5JMpqGu3jZEw/logo.png",
+  "mint": "6DniU7fMCuDwKfQ6D5fZnVxo9YGRXSmy5JMpqGu3jZEw",
+  "name": "Pxl4c9hf",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/6DniU7fMCuDwKfQ6D5fZnVxo9YGRXSmy5JMpqGu3jZEw/logo.png"
+      }
+    ]
+  },
+  "symbol": "PL4C9HF"
+}

@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i31219 p8787_sghealth",
+  "image": "/metadata/HrbLVB6BrpcM9tMkvwBN1xxwJfx6zrPAYZXoMgFH7wdy/logo.png",
+  "mint": "HrbLVB6BrpcM9tMkvwBN1xxwJfx6zrPAYZXoMgFH7wdy",
+  "name": "Pxg6otoj",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/HrbLVB6BrpcM9tMkvwBN1xxwJfx6zrPAYZXoMgFH7wdy/logo.png"
+      }
+    ]
+  },
+  "symbol": "PG6OTOJ"
+}

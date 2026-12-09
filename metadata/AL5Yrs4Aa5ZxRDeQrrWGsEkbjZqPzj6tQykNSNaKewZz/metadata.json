@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i31219 p8787_health",
+  "image": "/metadata/AL5Yrs4Aa5ZxRDeQrrWGsEkbjZqPzj6tQykNSNaKewZz/logo.png",
+  "mint": "AL5Yrs4Aa5ZxRDeQrrWGsEkbjZqPzj6tQykNSNaKewZz",
+  "name": "Pxzi50hg",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/AL5Yrs4Aa5ZxRDeQrrWGsEkbjZqPzj6tQykNSNaKewZz/logo.png"
+      }
+    ]
+  },
+  "symbol": "PZI50HG"
+}

@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i31219 tl_health_loop",
+  "image": "/metadata/2mUAPco3ZxDCwACFsPJDWJkFNSA3AToQ8D18mfkEjDsD/logo.png",
+  "mint": "2mUAPco3ZxDCwACFsPJDWJkFNSA3AToQ8D18mfkEjDsD",
+  "name": "Px9j2ned",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/2mUAPco3ZxDCwACFsPJDWJkFNSA3AToQ8D18mfkEjDsD/logo.png"
+      }
+    ]
+  },
+  "symbol": "P9J2NED"
+}

@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i31219 caddy_goroutine2",
+  "image": "/metadata/3rNFZZLphK4q8DvmZMmr9uNYp3DsWDCm4vUY8ZauPtCE/logo.png",
+  "mint": "3rNFZZLphK4q8DvmZMmr9uNYp3DsWDCm4vUY8ZauPtCE",
+  "name": "Pxr8g5g1",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/3rNFZZLphK4q8DvmZMmr9uNYp3DsWDCm4vUY8ZauPtCE/logo.png"
+      }
+    ]
+  },
+  "symbol": "PR8G5G1"
+}

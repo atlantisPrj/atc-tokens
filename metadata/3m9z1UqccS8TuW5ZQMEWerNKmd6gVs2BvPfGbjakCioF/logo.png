@@ -1,0 +1,446 @@
+goroutine profile: total 432
+83 @ 0x4435ce 0x455445 0x7cc330 0x47b4e1
+#	0x7cc32f	net/http.(*persistConn).writeLoop+0xef	net/http/transport.go:2458
+
+71 @ 0x4435ce 0x43c297 0x475905 0x4ed727 0x4eea1a 0x4eea08 0x579a05 0x58cb45 0x6ef97b 0x52b1d8 0x6efb5e 0x6ecc6f 0x6f3516 0x6f3517 0x4c4fd0 0x76ca45 0x76ca13 0x76d185 0x778107 0x47b4e1
+#	0x475904	internal/poll.runtime_pollWait+0x84		runtime/netpoll.go:345
+#	0x4ed726	internal/poll.(*pollDesc).wait+0x26		internal/poll/fd_poll_runtime.go:84
+#	0x4eea19	internal/poll.(*pollDesc).waitRead+0x279	internal/poll/fd_poll_runtime.go:89
+#	0x4eea07	internal/poll.(*FD).Read+0x267			internal/poll/fd_unix.go:164
+#	0x579a04	net.(*netFD).Read+0x24				net/fd_posix.go:55
+#	0x58cb44	net.(*conn).Read+0x44				net/net.go:179
+#	0x6ef97a	crypto/tls.(*atLeastReader).Read+0x3a		crypto/tls/conn.go:806
+#	0x52b1d7	bytes.(*Buffer).ReadFrom+0x97			bytes/buffer.go:211
+#	0x6efb5d	crypto/tls.(*Conn).readFromUntil+0xdd		crypto/tls/conn.go:828
+#	0x6ecc6e	crypto/tls.(*Conn).readRecordOrCCS+0x3ce	crypto/tls/conn.go:626
+#	0x6f3515	crypto/tls.(*Conn).readRecord+0x155		crypto/tls/conn.go:588
+#	0x6f3516	crypto/tls.(*Conn).Read+0x156			crypto/tls/conn.go:1370
+#	0x4c4fcf	io.ReadAtLeast+0x8f				io/io.go:335
+#	0x76ca44	io.ReadFull+0x64				io/io.go:354
+#	0x76ca12	net/http.http2readFrameHeader+0x32		net/http/h2_bundle.go:1638
+#	0x76d184	net/http.(*http2Framer).ReadFrame+0x84		net/http/h2_bundle.go:1902
+#	0x778106	net/http.(*http2serverConn).readFrames+0x86	net/http/h2_bundle.go:4634
+
+71 @ 0x4435ce 0x455445 0x778f77 0x7771cd 0x776565 0x7b0073 0x47b4e1
+#	0x778f76	net/http.(*http2serverConn).serve+0x896		net/http/h2_bundle.go:4754
+#	0x7771cc	net/http.(*http2Server).ServeConn+0xbac		net/http/h2_bundle.go:4342
+#	0x776564	net/http.http2ConfigureServer.func1+0x124	net/http/h2_bundle.go:4132
+#	0x7b0072	net/http.(*conn).serve+0x12f2			net/http/server.go:1952
+
+45 @ 0x4435ce 0x455445 0x7cb3ba 0x47b4e1
+#	0x7cb3b9	net/http.(*persistConn).readLoop+0xd39	net/http/transport.go:2261
+
+37 @ 0x4435ce 0x43c297 0x475905 0x4ed727 0x4eea1a 0x4eea08 0x579a05 0x58cb45 0x7c9aaa 0x5a3fc3 0x5a40f3 0x7ca839 0x47b4e1
+#	0x475904	internal/poll.runtime_pollWait+0x84		runtime/netpoll.go:345
+#	0x4ed726	internal/poll.(*pollDesc).wait+0x26		internal/poll/fd_poll_runtime.go:84
+#	0x4eea19	internal/poll.(*pollDesc).waitRead+0x279	internal/poll/fd_poll_runtime.go:89
+#	0x4eea07	internal/poll.(*FD).Read+0x267			internal/poll/fd_unix.go:164
+#	0x579a04	net.(*netFD).Read+0x24				net/fd_posix.go:55
+#	0x58cb44	net.(*conn).Read+0x44				net/net.go:179
+#	0x7c9aa9	net/http.(*persistConn).Read+0x49		net/http/transport.go:1977
+#	0x5a3fc2	bufio.(*Reader).fill+0x102			bufio/bufio.go:110
+#	0x5a40f2	bufio.(*Reader).Peek+0x52			bufio/bufio.go:148
+#	0x7ca838	net/http.(*persistConn).readLoop+0x1b8		net/http/transport.go:2141
+
+29 @ 0x4435ce 0x40cdff 0x40ca12 0xa3c2a5 0xa62f22 0x5a5d8a 0xa6368d 0x155ed0e 0x155e645 0x1558d8c 0x1557ffb 0x15558ae 0x15547d3 0x101e33a 0x1005f09 0x153674b 0x101e33a 0x1005f09 0x101e0a5 0x1005f09 0x1025467 0x101e33a 0x1005f09 0x101e0a5 0x1005f09 0x101dfc4 0x1005f09 0x101dfc4 0x1005f09 0x101dfc4 0x1005f09 0x101dfc4
+#	0xa3c2a4	github.com/quic-go/quic-go.(*sendStream).Write+0x924							github.com/quic-go/quic-go/send_stream.go:169
+#	0xa62f21	github.com/quic-go/quic-go/http3.(*headerWriter).Write+0x61						github.com/quic-go/quic-go/http3/response_writer.go:61
+#	0x5a5d89	bufio.(*Writer).Write+0xe9										bufio/bufio.go:679
+#	0xa6368c	github.com/quic-go/quic-go/http3.(*responseWriter).Write+0x32c						github.com/quic-go/quic-go/http3/response_writer.go:171
+#	0x155ed0d	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.Handler.copyBuffer+0x32d			github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/streaming.go:212
+#	0x155e644	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.Handler.copyResponse+0x184		github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/streaming.go:188
+#	0x1558d8b	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.Handler.finalizeResponse+0x3eb		github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/reverseproxy.go:981
+#	0x1557ffa	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*Handler).reverseProxy+0x125a		github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/reverseproxy.go:934
+#	0x15558ad	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*Handler).proxyLoopIteration+0xe4d	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/reverseproxy.go:570
+#	0x15547d2	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*Handler).ServeHTTP+0x3d2		github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/reverseproxy.go:478
+#	0x101e339	github.com/caddyserver/caddy/v2/modules/caddyhttp.wrapMiddleware.func1.1+0x39				github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:290
+#	0x1005f08	github.com/caddyserver/caddy/v2/modules/caddyhttp.HandlerFunc.ServeHTTP+0x28				github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyhttp.go:58
+#	0x153674a	github.com/caddyserver/caddy/v2/modules/caddyhttp/headers.Handler.ServeHTTP+0x2ca			github.com/caddyserver/caddy/v2/modules/caddyhttp/headers/headers.go:110
+#	0x101e339	github.com/caddyserver/caddy/v2/modules/caddyhttp.wrapMiddleware.func1.1+0x39				github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:290
+#	0x1005f08	github.com/caddyserver/caddy/v2/modules/caddyhttp.HandlerFunc.ServeHTTP+0x28				github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyhttp.go:58
+#	0x101e0a4	github.com/caddyserver/caddy/v2/modules/caddyhttp.RouteList.Compile.wrapRoute.func1.1+0x324		github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:259
+#	0x1005f08	github.com/caddyserver/caddy/v2/modules/caddyhttp.HandlerFunc.ServeHTTP+0x28				github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyhttp.go:58
+#	0x1025466	github.com/caddyserver/caddy/v2/modules/caddyhttp.(*Subroute).ServeHTTP+0x66				github.com/caddyserver/caddy/v2/modules/caddyhttp/subroute.go:74
+#	0x101e339	github.com/caddyserver/caddy/v2/modules/caddyhttp.wrapMiddleware.func1.1+0x39				github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:290
+#	0x1005f08	github.com/caddyserver/caddy/v2/modules/caddyhttp.HandlerFunc.ServeHTTP+0x28				github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyhttp.go:58
+#	0x101e0a4	github.com/caddyserver/caddy/v2/modules/caddyhttp.RouteList.Compile.wrapRoute.func1.1+0x324		github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:259
+#	0x1005f08	github.com/caddyserver/caddy/v2/modules/caddyhttp.HandlerFunc.ServeHTTP+0x28				github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyhttp.go:58
+#	0x101dfc3	github.com/caddyserver/caddy/v2/modules/caddyhttp.RouteList.Compile.wrapRoute.func1.1+0x243		github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:227
+#	0x1005f08	github.com/caddyserver/caddy/v2/modules/caddyhttp.HandlerFunc.ServeHTTP+0x28				github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyhttp.go:58
+#	0x101dfc3	github.com/caddyserver/caddy/v2/modules/caddyhttp.RouteList.Compile.wrapRoute.func1.1+0x243		github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:227
+#	0x1005f08	github.com/caddyserver/caddy/v2/modules/caddyhttp.HandlerFunc.ServeHTTP+0x28				github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyhttp.go:58
+#	0x101dfc3	github.com/caddyserver/caddy/v2/modules/caddyhttp.RouteList.Compile.wrapRoute.func1.1+0x243		github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:227
+#	0x1005f08	github.com/caddyserver/caddy/v2/modules/caddyhttp.HandlerFunc.ServeHTTP+0x28				github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyhttp.go:58
+#	0x101dfc3	github.com/caddyserver/caddy/v2/modules/caddyhttp.RouteList.Compile.wrapRoute.func1.1+0x243		github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:227
+
+24 @ 0x4435ce 0x455445 0x155280a 0x47b4e1
+#	0x1552809	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*metricsUpstreamsHealthyUpdater).Init.func1+0xc9	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/metrics.go:59
+
+8 @ 0x4435ce 0x455445 0x77a1aa 0x781d3c 0x78157d 0x5a5d8a 0x783751 0x7835aa 0x155ed0e 0x155e645 0x1558d8c 0x1557ffb 0x15558ae 0x15547d3 0x101e33a 0x1005f09 0x153674b 0x101e33a 0x1005f09 0x101e0a5 0x1005f09 0x1025467 0x101e33a 0x1005f09 0x101e0a5 0x1005f09 0x101dfc4 0x1005f09 0x101dfc4 0x1005f09 0x101dfc4 0x1005f09
+#	0x77a1a9	net/http.(*http2serverConn).writeDataFromHandler+0x1e9							net/http/h2_bundle.go:4917
+#	0x781d3b	net/http.(*http2responseWriterState).writeChunk+0x53b							net/http/h2_bundle.go:6506
+#	0x78157c	net/http.http2chunkWriter.Write+0x1c									net/http/h2_bundle.go:6379
+#	0x5a5d89	bufio.(*Writer).Write+0xe9										bufio/bufio.go:679
+#	0x783750	net/http.(*http2responseWriter).write+0x110								net/http/h2_bundle.go:6795
+#	0x7835a9	net/http.(*http2responseWriter).Write+0x29								net/http/h2_bundle.go:6769
+#	0x155ed0d	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.Handler.copyBuffer+0x32d			github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/streaming.go:212
+#	0x155e644	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.Handler.copyResponse+0x184		github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/streaming.go:188
+#	0x1558d8b	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.Handler.finalizeResponse+0x3eb		github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/reverseproxy.go:981
+#	0x1557ffa	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*Handler).reverseProxy+0x125a		github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/reverseproxy.go:934
+#	0x15558ad	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*Handler).proxyLoopIteration+0xe4d	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/reverseproxy.go:570
+#	0x15547d2	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*Handler).ServeHTTP+0x3d2		github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/reverseproxy.go:478
+#	0x101e339	github.com/caddyserver/caddy/v2/modules/caddyhttp.wrapMiddleware.func1.1+0x39				github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:290
+#	0x1005f08	github.com/caddyserver/caddy/v2/modules/caddyhttp.HandlerFunc.ServeHTTP+0x28				github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyhttp.go:58
+#	0x153674a	github.com/caddyserver/caddy/v2/modules/caddyhttp/headers.Handler.ServeHTTP+0x2ca			github.com/caddyserver/caddy/v2/modules/caddyhttp/headers/headers.go:110
+#	0x101e339	github.com/caddyserver/caddy/v2/modules/caddyhttp.wrapMiddleware.func1.1+0x39				github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:290
+#	0x1005f08	github.com/caddyserver/caddy/v2/modules/caddyhttp.HandlerFunc.ServeHTTP+0x28				github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyhttp.go:58
+#	0x101e0a4	github.com/caddyserver/caddy/v2/modules/caddyhttp.RouteList.Compile.wrapRoute.func1.1+0x324		github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:259
+#	0x1005f08	github.com/caddyserver/caddy/v2/modules/caddyhttp.HandlerFunc.ServeHTTP+0x28				github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyhttp.go:58
+#	0x1025466	github.com/caddyserver/caddy/v2/modules/caddyhttp.(*Subroute).ServeHTTP+0x66				github.com/caddyserver/caddy/v2/modules/caddyhttp/subroute.go:74
+#	0x101e339	github.com/caddyserver/caddy/v2/modules/caddyhttp.wrapMiddleware.func1.1+0x39				github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:290
+#	0x1005f08	github.com/caddyserver/caddy/v2/modules/caddyhttp.HandlerFunc.ServeHTTP+0x28				github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyhttp.go:58
+#	0x101e0a4	github.com/caddyserver/caddy/v2/modules/caddyhttp.RouteList.Compile.wrapRoute.func1.1+0x324		github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:259
+#	0x1005f08	github.com/caddyserver/caddy/v2/modules/caddyhttp.HandlerFunc.ServeHTTP+0x28				github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyhttp.go:58
+#	0x101dfc3	github.com/caddyserver/caddy/v2/modules/caddyhttp.RouteList.Compile.wrapRoute.func1.1+0x243		github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:227
+#	0x1005f08	github.com/caddyserver/caddy/v2/modules/caddyhttp.HandlerFunc.ServeHTTP+0x28				github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyhttp.go:58
+#	0x101dfc3	github.com/caddyserver/caddy/v2/modules/caddyhttp.RouteList.Compile.wrapRoute.func1.1+0x243		github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:227
+#	0x1005f08	github.com/caddyserver/caddy/v2/modules/caddyhttp.HandlerFunc.ServeHTTP+0x28				github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyhttp.go:58
+#	0x101dfc3	github.com/caddyserver/caddy/v2/modules/caddyhttp.RouteList.Compile.wrapRoute.func1.1+0x243		github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:227
+#	0x1005f08	github.com/caddyserver/caddy/v2/modules/caddyhttp.HandlerFunc.ServeHTTP+0x28				github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyhttp.go:58
+
+7 @ 0x4435ce 0x455445 0x77a1aa 0x781d3c 0x78157d 0x5a5ab5 0x5a5d6d 0x783751 0x7835aa 0x155ed0e 0x155e645 0x1558d8c 0x1557ffb 0x15558ae 0x15547d3 0x101e33a 0x1005f09 0x153674b 0x101e33a 0x1005f09 0x101e0a5 0x1005f09 0x1025467 0x101e33a 0x1005f09 0x101e0a5 0x1005f09 0x101dfc4 0x1005f09 0x101dfc4 0x1005f09 0x101dfc4
+#	0x77a1a9	net/http.(*http2serverConn).writeDataFromHandler+0x1e9							net/http/h2_bundle.go:4917
+#	0x781d3b	net/http.(*http2responseWriterState).writeChunk+0x53b							net/http/h2_bundle.go:6506
+#	0x78157c	net/http.http2chunkWriter.Write+0x1c									net/http/h2_bundle.go:6379
+#	0x5a5ab4	bufio.(*Writer).Flush+0x54										bufio/bufio.go:639
+#	0x5a5d6c	bufio.(*Writer).Write+0xcc										bufio/bufio.go:683
+#	0x783750	net/http.(*http2responseWriter).write+0x110								net/http/h2_bundle.go:6795
+#	0x7835a9	net/http.(*http2responseWriter).Write+0x29								net/http/h2_bundle.go:6769
+#	0x155ed0d	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.Handler.copyBuffer+0x32d			github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/streaming.go:212
+#	0x155e644	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.Handler.copyResponse+0x184		github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/streaming.go:188
+#	0x1558d8b	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.Handler.finalizeResponse+0x3eb		github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/reverseproxy.go:981
+#	0x1557ffa	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*Handler).reverseProxy+0x125a		github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/reverseproxy.go:934
+#	0x15558ad	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*Handler).proxyLoopIteration+0xe4d	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/reverseproxy.go:570
+#	0x15547d2	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*Handler).ServeHTTP+0x3d2		github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/reverseproxy.go:478
+#	0x101e339	github.com/caddyserver/caddy/v2/modules/caddyhttp.wrapMiddleware.func1.1+0x39				github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:290
+#	0x1005f08	github.com/caddyserver/caddy/v2/modules/caddyhttp.HandlerFunc.ServeHTTP+0x28				github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyhttp.go:58
+#	0x153674a	github.com/caddyserver/caddy/v2/modules/caddyhttp/headers.Handler.ServeHTTP+0x2ca			github.com/caddyserver/caddy/v2/modules/caddyhttp/headers/headers.go:110
+#	0x101e339	github.com/caddyserver/caddy/v2/modules/caddyhttp.wrapMiddleware.func1.1+0x39				github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:290
+#	0x1005f08	github.com/caddyserver/caddy/v2/modules/caddyhttp.HandlerFunc.ServeHTTP+0x28				github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyhttp.go:58
+#	0x101e0a4	github.com/caddyserver/caddy/v2/modules/caddyhttp.RouteList.Compile.wrapRoute.func1.1+0x324		github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:259
+#	0x1005f08	github.com/caddyserver/caddy/v2/modules/caddyhttp.HandlerFunc.ServeHTTP+0x28				github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyhttp.go:58
+#	0x1025466	github.com/caddyserver/caddy/v2/modules/caddyhttp.(*Subroute).ServeHTTP+0x66				github.com/caddyserver/caddy/v2/modules/caddyhttp/subroute.go:74
+#	0x101e339	github.com/caddyserver/caddy/v2/modules/caddyhttp.wrapMiddleware.func1.1+0x39				github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:290
+#	0x1005f08	github.com/caddyserver/caddy/v2/modules/caddyhttp.HandlerFunc.ServeHTTP+0x28				github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyhttp.go:58
+#	0x101e0a4	github.com/caddyserver/caddy/v2/modules/caddyhttp.RouteList.Compile.wrapRoute.func1.1+0x324		github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:259
+#	0x1005f08	github.com/caddyserver/caddy/v2/modules/caddyhttp.HandlerFunc.ServeHTTP+0x28				github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyhttp.go:58
+#	0x101dfc3	github.com/caddyserver/caddy/v2/modules/caddyhttp.RouteList.Compile.wrapRoute.func1.1+0x243		github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:227
+#	0x1005f08	github.com/caddyserver/caddy/v2/modules/caddyhttp.HandlerFunc.ServeHTTP+0x28				github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyhttp.go:58
+#	0x101dfc3	github.com/caddyserver/caddy/v2/modules/caddyhttp.RouteList.Compile.wrapRoute.func1.1+0x243		github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:227
+#	0x1005f08	github.com/caddyserver/caddy/v2/modules/caddyhttp.HandlerFunc.ServeHTTP+0x28				github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyhttp.go:58
+#	0x101dfc3	github.com/caddyserver/caddy/v2/modules/caddyhttp.RouteList.Compile.wrapRoute.func1.1+0x243		github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:227
+
+6 @ 0x4435ce 0x455445 0xa1df07 0x47b4e1
+#	0xa1df06	github.com/quic-go/quic-go.(*connection).run+0x446	github.com/quic-go/quic-go/connection.go:548
+
+6 @ 0x4435ce 0x455445 0xa3b5ae 0xa1ea65 0x47b4e1
+#	0xa3b5ad	github.com/quic-go/quic-go.(*sendQueue).Run+0xed	github.com/quic-go/quic-go/send_queue.go:74
+#	0xa1ea64	github.com/quic-go/quic-go.(*connection).run.func2+0x24	github.com/quic-go/quic-go/connection.go:508
+
+6 @ 0x4435ce 0x455445 0xa50d31 0xa45bce 0xa29549 0xa65502 0xa640a5 0x47b4e1
+#	0xa50d30	github.com/quic-go/quic-go.(*incomingStreamsMap[...]).AcceptStream+0x110	github.com/quic-go/quic-go/streams_map_incoming.go:82
+#	0xa45bcd	github.com/quic-go/quic-go.(*streamsMap).AcceptStream+0xcd			github.com/quic-go/quic-go/streams_map.go:177
+#	0xa29548	github.com/quic-go/quic-go.(*connection).AcceptStream+0x28			github.com/quic-go/quic-go/connection.go:2228
+#	0xa65501	github.com/quic-go/quic-go/http3.(*Server).handleConn+0x1e1			github.com/quic-go/quic-go/http3/server.go:445
+#	0xa640a4	github.com/quic-go/quic-go/http3.(*Server).ServeListener.func1+0x44		github.com/quic-go/quic-go/http3/server.go:275
+
+6 @ 0x4435ce 0x455445 0xa517d1 0xa45d8e 0xa295a9 0xa659da 0x47b4e1
+#	0xa517d0	github.com/quic-go/quic-go.(*incomingStreamsMap[...]).AcceptStream+0x110	github.com/quic-go/quic-go/streams_map_incoming.go:82
+#	0xa45d8d	github.com/quic-go/quic-go.(*streamsMap).AcceptUniStream+0xcd			github.com/quic-go/quic-go/streams_map.go:189
+#	0xa295a8	github.com/quic-go/quic-go.(*connection).AcceptUniStream+0x28			github.com/quic-go/quic-go/connection.go:2232
+#	0xa659d9	github.com/quic-go/quic-go/http3.(*Server).handleUnidirectionalStreams+0x59	github.com/quic-go/quic-go/http3/server.go:481
+
+5 @ 0x4435ce 0x43c297 0x475905 0x4ed727 0x4eea1a 0x4eea08 0x579a05 0x58cb45 0x6ef97b 0x52b1d8 0x6efb5e 0x6ecc6f 0x6f3516 0x6f3517 0x7a976b 0x5a3fc3 0x5a40f3 0x7af4c9 0x47b4e1
+#	0x475904	internal/poll.runtime_pollWait+0x84		runtime/netpoll.go:345
+#	0x4ed726	internal/poll.(*pollDesc).wait+0x26		internal/poll/fd_poll_runtime.go:84
+#	0x4eea19	internal/poll.(*pollDesc).waitRead+0x279	internal/poll/fd_poll_runtime.go:89
+#	0x4eea07	internal/poll.(*FD).Read+0x267			internal/poll/fd_unix.go:164
+#	0x579a04	net.(*netFD).Read+0x24				net/fd_posix.go:55
+#	0x58cb44	net.(*conn).Read+0x44				net/net.go:179
+#	0x6ef97a	crypto/tls.(*atLeastReader).Read+0x3a		crypto/tls/conn.go:806
+#	0x52b1d7	bytes.(*Buffer).ReadFrom+0x97			bytes/buffer.go:211
+#	0x6efb5d	crypto/tls.(*Conn).readFromUntil+0xdd		crypto/tls/conn.go:828
+#	0x6ecc6e	crypto/tls.(*Conn).readRecordOrCCS+0x3ce	crypto/tls/conn.go:626
+#	0x6f3515	crypto/tls.(*Conn).readRecord+0x155		crypto/tls/conn.go:588
+#	0x6f3516	crypto/tls.(*Conn).Read+0x156			crypto/tls/conn.go:1370
+#	0x7a976a	net/http.(*connReader).Read+0x14a		net/http/server.go:789
+#	0x5a3fc2	bufio.(*Reader).fill+0x102			bufio/bufio.go:110
+#	0x5a40f2	bufio.(*Reader).Peek+0x52			bufio/bufio.go:148
+#	0x7af4c8	net/http.(*conn).serve+0x748			net/http/server.go:2079
+
+2 @ 0x4435ce 0x43c297 0x475905 0x4ed727 0x4eea1a 0x4eea08 0x579a05 0x58cb45 0x6ef97b 0x52b1d8 0x6efb5e 0x6ecc6f 0x6f3516 0x6f3517 0x7a976b 0x5a3fc3 0x5a4ac9 0x5a4d25 0x72e1a5 0x7a1bd5 0x7a1bf0 0x7aad08 0x7af0b9 0x47b4e1
+#	0x475904	internal/poll.runtime_pollWait+0x84		runtime/netpoll.go:345
+#	0x4ed726	internal/poll.(*pollDesc).wait+0x26		internal/poll/fd_poll_runtime.go:84
+#	0x4eea19	internal/poll.(*pollDesc).waitRead+0x279	internal/poll/fd_poll_runtime.go:89
+#	0x4eea07	internal/poll.(*FD).Read+0x267			internal/poll/fd_unix.go:164
+#	0x579a04	net.(*netFD).Read+0x24				net/fd_posix.go:55
+#	0x58cb44	net.(*conn).Read+0x44				net/net.go:179
+#	0x6ef97a	crypto/tls.(*atLeastReader).Read+0x3a		crypto/tls/conn.go:806
+#	0x52b1d7	bytes.(*Buffer).ReadFrom+0x97			bytes/buffer.go:211
+#	0x6efb5d	crypto/tls.(*Conn).readFromUntil+0xdd		crypto/tls/conn.go:828
+#	0x6ecc6e	crypto/tls.(*Conn).readRecordOrCCS+0x3ce	crypto/tls/conn.go:626
+#	0x6f3515	crypto/tls.(*Conn).readRecord+0x155		crypto/tls/conn.go:588
+#	0x6f3516	crypto/tls.(*Conn).Read+0x156			crypto/tls/conn.go:1370
+#	0x7a976a	net/http.(*connReader).Read+0x14a		net/http/server.go:789
+#	0x5a3fc2	bufio.(*Reader).fill+0x102			bufio/bufio.go:110
+#	0x5a4ac8	bufio.(*Reader).ReadSlice+0x28			bufio/bufio.go:376
+#	0x5a4d24	bufio.(*Reader).ReadLine+0x24			bufio/bufio.go:405
+#	0x72e1a4	net/textproto.(*Reader).readLineSlice+0xa4	net/textproto/reader.go:63
+#	0x7a1bd4	net/textproto.(*Reader).ReadLine+0xb4		net/textproto/reader.go:43
+#	0x7a1bef	net/http.readRequest+0xcf			net/http/request.go:1059
+#	0x7aad07	net/http.(*conn).readRequest+0x247		net/http/server.go:1004
+#	0x7af0b8	net/http.(*conn).serve+0x338			net/http/server.go:1969
+
+1 @ 0x412e49 0x477b49 0xa80373 0x47b4e1
+#	0x477b48	os/signal.signal_recv+0x28	runtime/sigqueue.go:152
+#	0xa80372	os/signal.loop+0x12		os/signal/signal_unix.go:23
+
+1 @ 0x438811 0x4754dd 0x805471 0x8052a5 0x8020cb 0x8121ef 0x812cde 0x7b0989 0xa8166f 0x7b0989 0x7b286d 0xa85f9f 0xa859ca 0x7b408e 0x7af368 0x47b4e1
+#	0x4754dc	runtime/pprof.runtime_goroutineProfileWithLabels+0x1c							runtime/mprof.go:1079
+#	0x805470	runtime/pprof.writeRuntimeProfile+0xb0									runtime/pprof/pprof.go:774
+#	0x8052a4	runtime/pprof.writeGoroutine+0x44									runtime/pprof/pprof.go:734
+#	0x8020ca	runtime/pprof.(*Profile).WriteTo+0x14a									runtime/pprof/pprof.go:369
+#	0x8121ee	net/http/pprof.handler.ServeHTTP+0x52e									net/http/pprof/pprof.go:267
+#	0x812cdd	net/http/pprof.Index+0xdd										net/http/pprof/pprof.go:384
+#	0x7b0988	net/http.HandlerFunc.ServeHTTP+0x28									net/http/server.go:2171
+#	0xa8166e	github.com/caddyserver/caddy/v2.(*AdminConfig).newAdminHandler.func1.instrumentHandlerCounter.1+0x6e	github.com/caddyserver/caddy/v2/metrics.go:46
+#	0x7b0988	net/http.HandlerFunc.ServeHTTP+0x28									net/http/server.go:2171
+#	0x7b286c	net/http.(*ServeMux).ServeHTTP+0x1ac									net/http/server.go:2688
+#	0xa85f9e	github.com/caddyserver/caddy/v2.adminHandler.serveHTTP+0x55e						github.com/caddyserver/caddy/v2/admin.go:791
+#	0xa859c9	github.com/caddyserver/caddy/v2.adminHandler.ServeHTTP+0x7e9						github.com/caddyserver/caddy/v2/admin.go:743
+#	0x7b408d	net/http.serverHandler.ServeHTTP+0x8d									net/http/server.go:3142
+#	0x7af367	net/http.(*conn).serve+0x5e7										net/http/server.go:2044
+
+1 @ 0x4435ce 0x40cdff 0x40ca12 0xa3c2a5 0xa62f22 0x5a5ab5 0x5a5d6d 0xa6368d 0x155ed0e 0x155e645 0x1558d8c 0x1557ffb 0x15558ae 0x15547d3 0x101e33a 0x1005f09 0x153674b 0x101e33a 0x1005f09 0x101e0a5 0x1005f09 0x1025467 0x101e33a 0x1005f09 0x101e0a5 0x1005f09 0x101dfc4 0x1005f09 0x101dfc4 0x1005f09 0x101dfc4 0x1005f09
+#	0xa3c2a4	github.com/quic-go/quic-go.(*sendStream).Write+0x924							github.com/quic-go/quic-go/send_stream.go:169
+#	0xa62f21	github.com/quic-go/quic-go/http3.(*headerWriter).Write+0x61						github.com/quic-go/quic-go/http3/response_writer.go:61
+#	0x5a5ab4	bufio.(*Writer).Flush+0x54										bufio/bufio.go:639
+#	0x5a5d6c	bufio.(*Writer).Write+0xcc										bufio/bufio.go:683
+#	0xa6368c	github.com/quic-go/quic-go/http3.(*responseWriter).Write+0x32c						github.com/quic-go/quic-go/http3/response_writer.go:171
+#	0x155ed0d	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.Handler.copyBuffer+0x32d			github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/streaming.go:212
+#	0x155e644	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.Handler.copyResponse+0x184		github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/streaming.go:188
+#	0x1558d8b	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.Handler.finalizeResponse+0x3eb		github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/reverseproxy.go:981
+#	0x1557ffa	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*Handler).reverseProxy+0x125a		github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/reverseproxy.go:934
+#	0x15558ad	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*Handler).proxyLoopIteration+0xe4d	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/reverseproxy.go:570
+#	0x15547d2	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*Handler).ServeHTTP+0x3d2		github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/reverseproxy.go:478
+#	0x101e339	github.com/caddyserver/caddy/v2/modules/caddyhttp.wrapMiddleware.func1.1+0x39				github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:290
+#	0x1005f08	github.com/caddyserver/caddy/v2/modules/caddyhttp.HandlerFunc.ServeHTTP+0x28				github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyhttp.go:58
+#	0x153674a	github.com/caddyserver/caddy/v2/modules/caddyhttp/headers.Handler.ServeHTTP+0x2ca			github.com/caddyserver/caddy/v2/modules/caddyhttp/headers/headers.go:110
+#	0x101e339	github.com/caddyserver/caddy/v2/modules/caddyhttp.wrapMiddleware.func1.1+0x39				github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:290
+#	0x1005f08	github.com/caddyserver/caddy/v2/modules/caddyhttp.HandlerFunc.ServeHTTP+0x28				github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyhttp.go:58
+#	0x101e0a4	github.com/caddyserver/caddy/v2/modules/caddyhttp.RouteList.Compile.wrapRoute.func1.1+0x324		github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:259
+#	0x1005f08	github.com/caddyserver/caddy/v2/modules/caddyhttp.HandlerFunc.ServeHTTP+0x28				github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyhttp.go:58
+#	0x1025466	github.com/caddyserver/caddy/v2/modules/caddyhttp.(*Subroute).ServeHTTP+0x66				github.com/caddyserver/caddy/v2/modules/caddyhttp/subroute.go:74
+#	0x101e339	github.com/caddyserver/caddy/v2/modules/caddyhttp.wrapMiddleware.func1.1+0x39				github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:290
+#	0x1005f08	github.com/caddyserver/caddy/v2/modules/caddyhttp.HandlerFunc.ServeHTTP+0x28				github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyhttp.go:58
+#	0x101e0a4	github.com/caddyserver/caddy/v2/modules/caddyhttp.RouteList.Compile.wrapRoute.func1.1+0x324		github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:259
+#	0x1005f08	github.com/caddyserver/caddy/v2/modules/caddyhttp.HandlerFunc.ServeHTTP+0x28				github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyhttp.go:58
+#	0x101dfc3	github.com/caddyserver/caddy/v2/modules/caddyhttp.RouteList.Compile.wrapRoute.func1.1+0x243		github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:227
+#	0x1005f08	github.com/caddyserver/caddy/v2/modules/caddyhttp.HandlerFunc.ServeHTTP+0x28				github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyhttp.go:58
+#	0x101dfc3	github.com/caddyserver/caddy/v2/modules/caddyhttp.RouteList.Compile.wrapRoute.func1.1+0x243		github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:227
+#	0x1005f08	github.com/caddyserver/caddy/v2/modules/caddyhttp.HandlerFunc.ServeHTTP+0x28				github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyhttp.go:58
+#	0x101dfc3	github.com/caddyserver/caddy/v2/modules/caddyhttp.RouteList.Compile.wrapRoute.func1.1+0x243		github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:227
+#	0x1005f08	github.com/caddyserver/caddy/v2/modules/caddyhttp.HandlerFunc.ServeHTTP+0x28				github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyhttp.go:58
+
+1 @ 0x4435ce 0x40cdff 0x40ca12 0xaa0245 0x47b4e1
+#	0xaa0244	github.com/caddyserver/caddy/v2.trapSignalsCrossPlatform.func1+0xe4	github.com/caddyserver/caddy/v2/sigtrap.go:43
+
+1 @ 0x4435ce 0x40cdff 0x40ca32 0x15c59c9 0x47b4e1
+#	0x15c59c8	gopkg.in/natefinch/lumberjack%2ev2.(*Logger).millRun+0x48	gopkg.in/natefinch/lumberjack.v2/lumberjack.go:379
+
+1 @ 0x4435ce 0x40cdff 0x40ca32 0xa9fae5 0x47b4e1
+#	0xa9fae4	github.com/caddyserver/caddy/v2.trapSignalsPosix.func1+0x104	github.com/caddyserver/caddy/v2/sigtrap_posix.go:35
+
+1 @ 0x4435ce 0x43c297 0x475905 0x4ed727 0x4eea1a 0x4eea08 0x579a05 0x58cb45 0x155217b 0x7c9aaa 0x5a3fc3 0x5a40f3 0x7ca839 0x47b4e1
+#	0x475904	internal/poll.runtime_pollWait+0x84								runtime/netpoll.go:345
+#	0x4ed726	internal/poll.(*pollDesc).wait+0x26								internal/poll/fd_poll_runtime.go:84
+#	0x4eea19	internal/poll.(*pollDesc).waitRead+0x279							internal/poll/fd_poll_runtime.go:89
+#	0x4eea07	internal/poll.(*FD).Read+0x267									internal/poll/fd_unix.go:164
+#	0x579a04	net.(*netFD).Read+0x24										net/fd_posix.go:55
+#	0x58cb44	net.(*conn).Read+0x44										net/net.go:179
+#	0x155217a	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*tcpRWTimeoutConn).Read+0x1ba	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/httptransport.go:552
+#	0x7c9aa9	net/http.(*persistConn).Read+0x49								net/http/transport.go:1977
+#	0x5a3fc2	bufio.(*Reader).fill+0x102									bufio/bufio.go:110
+#	0x5a40f2	bufio.(*Reader).Peek+0x52									bufio/bufio.go:148
+#	0x7ca838	net/http.(*persistConn).readLoop+0x1b8								net/http/transport.go:2141
+
+1 @ 0x4435ce 0x43c297 0x475905 0x4ed727 0x4eea1a 0x4eea08 0x579a05 0x58cb45 0x6ef97b 0x52b1d8 0x6efb5e 0x6ecc6f 0x6f1311 0x6f1312 0x6f1394 0x715d3e 0x71529a 0x6f400b 0x7afc05 0x7afc06 0x47b4e1
+#	0x475904	internal/poll.runtime_pollWait+0x84		runtime/netpoll.go:345
+#	0x4ed726	internal/poll.(*pollDesc).wait+0x26		internal/poll/fd_poll_runtime.go:84
+#	0x4eea19	internal/poll.(*pollDesc).waitRead+0x279	internal/poll/fd_poll_runtime.go:89
+#	0x4eea07	internal/poll.(*FD).Read+0x267			internal/poll/fd_unix.go:164
+#	0x579a04	net.(*netFD).Read+0x24				net/fd_posix.go:55
+#	0x58cb44	net.(*conn).Read+0x44				net/net.go:179
+#	0x6ef97a	crypto/tls.(*atLeastReader).Read+0x3a		crypto/tls/conn.go:806
+#	0x52b1d7	bytes.(*Buffer).ReadFrom+0x97			bytes/buffer.go:211
+#	0x6efb5d	crypto/tls.(*Conn).readFromUntil+0xdd		crypto/tls/conn.go:828
+#	0x6ecc6e	crypto/tls.(*Conn).readRecordOrCCS+0x3ce	crypto/tls/conn.go:626
+#	0x6f1310	crypto/tls.(*Conn).readRecord+0x50		crypto/tls/conn.go:588
+#	0x6f1311	crypto/tls.(*Conn).readHandshakeBytes+0x51	crypto/tls/conn.go:1075
+#	0x6f1393	crypto/tls.(*Conn).readHandshake+0x33		crypto/tls/conn.go:1086
+#	0x715d3d	crypto/tls.(*Conn).readClientHello+0x3d		crypto/tls/handshake_server.go:135
+#	0x715299	crypto/tls.(*Conn).serverHandshake+0x39		crypto/tls/handshake_server.go:42
+#	0x6f400a	crypto/tls.(*Conn).handshakeContext+0x3ca	crypto/tls/conn.go:1553
+#	0x7afc04	crypto/tls.(*Conn).HandshakeContext+0xe84	crypto/tls/conn.go:1493
+#	0x7afc05	net/http.(*conn).serve+0xe85			net/http/server.go:1926
+
+1 @ 0x4435ce 0x43c297 0x475905 0x4ed727 0x4eea1a 0x4eea08 0x579a05 0x58cb45 0x7a92d7 0x47b4e1
+#	0x475904	internal/poll.runtime_pollWait+0x84		runtime/netpoll.go:345
+#	0x4ed726	internal/poll.(*pollDesc).wait+0x26		internal/poll/fd_poll_runtime.go:84
+#	0x4eea19	internal/poll.(*pollDesc).waitRead+0x279	internal/poll/fd_poll_runtime.go:89
+#	0x4eea07	internal/poll.(*FD).Read+0x267			internal/poll/fd_unix.go:164
+#	0x579a04	net.(*netFD).Read+0x24				net/fd_posix.go:55
+#	0x58cb44	net.(*conn).Read+0x44				net/net.go:179
+#	0x7a92d6	net/http.(*connReader).backgroundRead+0x36	net/http/server.go:681
+
+1 @ 0x4435ce 0x43c297 0x475905 0x4ed727 0x4ef71c 0x4ef70a 0x579d05 0x598176 0x5966d0 0x59686a 0xa47387 0xa4b349 0x47b4e1
+#	0x475904	internal/poll.runtime_pollWait+0x84			runtime/netpoll.go:345
+#	0x4ed726	internal/poll.(*pollDesc).wait+0x26			internal/poll/fd_poll_runtime.go:84
+#	0x4ef71b	internal/poll.(*pollDesc).waitRead+0x21b		internal/poll/fd_poll_runtime.go:89
+#	0x4ef709	internal/poll.(*FD).ReadFromInet6+0x209			internal/poll/fd_unix.go:274
+#	0x579d04	net.(*netFD).readFromInet6+0x24				net/fd_posix.go:72
+#	0x598175	net.(*UDPConn).readFrom+0x75				net/udpsock_posix.go:59
+#	0x5966cf	net.(*UDPConn).readFromUDP+0x2f				net/udpsock.go:149
+#	0x596869	net.(*UDPConn).ReadFrom+0x49				net/udpsock.go:158
+#	0xa47386	github.com/quic-go/quic-go.(*basicConn).ReadPacket+0xa6	github.com/quic-go/quic-go/sys_conn.go:95
+#	0xa4b348	github.com/quic-go/quic-go.(*Transport).listen+0x148	github.com/quic-go/quic-go/transport.go:311
+
+1 @ 0x4435ce 0x43c297 0x475905 0x4ed727 0x4f0ab9 0x4f0aa6 0x57a225 0x58cd05 0x6f03a9 0x6f0b45 0x6f2159 0x5a5d8a 0x774665 0x76cc47 0x7782bc 0x47b4e1
+#	0x475904	internal/poll.runtime_pollWait+0x84			runtime/netpoll.go:345
+#	0x4ed726	internal/poll.(*pollDesc).wait+0x26			internal/poll/fd_poll_runtime.go:84
+#	0x4f0ab8	internal/poll.(*pollDesc).waitWrite+0x2d8		internal/poll/fd_poll_runtime.go:93
+#	0x4f0aa5	internal/poll.(*FD).Write+0x2c5				internal/poll/fd_unix.go:388
+#	0x57a224	net.(*netFD).Write+0x24					net/fd_posix.go:96
+#	0x58cd04	net.(*conn).Write+0x44					net/net.go:191
+#	0x6f03a8	crypto/tls.(*Conn).write+0x108				crypto/tls/conn.go:945
+#	0x6f0b44	crypto/tls.(*Conn).writeRecordLocked+0x684		crypto/tls/conn.go:1026
+#	0x6f2158	crypto/tls.(*Conn).Write+0x398				crypto/tls/conn.go:1233
+#	0x5a5d89	bufio.(*Writer).Write+0xe9				bufio/bufio.go:679
+#	0x774664	net/http.(*http2bufferedWriter).Write+0x184		net/http/h2_bundle.go:3590
+#	0x76cc46	net/http.(*http2Framer).endWrite+0xc6			net/http/h2_bundle.go:1772
+#	0x7782bb	net/http.(*http2serverConn).writeFrameAsync+0x5b	net/http/h2_bundle.go:4667
+
+1 @ 0x4435ce 0x43c297 0x475905 0x4ed727 0x4f2acc 0x4f2aba 0x57b9e9 0x595a9e 0x594c90 0x72ada7 0x7b44be 0x47b4e1
+#	0x475904	internal/poll.runtime_pollWait+0x84		runtime/netpoll.go:345
+#	0x4ed726	internal/poll.(*pollDesc).wait+0x26		internal/poll/fd_poll_runtime.go:84
+#	0x4f2acb	internal/poll.(*pollDesc).waitRead+0x2ab	internal/poll/fd_poll_runtime.go:89
+#	0x4f2ab9	internal/poll.(*FD).Accept+0x299		internal/poll/fd_unix.go:611
+#	0x57b9e8	net.(*netFD).accept+0x28			net/fd_unix.go:172
+#	0x595a9d	net.(*TCPListener).accept+0x1d			net/tcpsock_posix.go:159
+#	0x594c8f	net.(*TCPListener).Accept+0x2f			net/tcpsock.go:327
+#	0x72ada6	crypto/tls.(*listener).Accept+0x26		crypto/tls/tls.go:66
+#	0x7b44bd	net/http.(*Server).Serve+0x33d			net/http/server.go:3260
+
+1 @ 0x4435ce 0x43c297 0x475905 0x4ed727 0x4f2acc 0x4f2aba 0x57b9e9 0x595a9e 0x594c90 0x7b44be 0x47b4e1
+#	0x475904	internal/poll.runtime_pollWait+0x84		runtime/netpoll.go:345
+#	0x4ed726	internal/poll.(*pollDesc).wait+0x26		internal/poll/fd_poll_runtime.go:84
+#	0x4f2acb	internal/poll.(*pollDesc).waitRead+0x2ab	internal/poll/fd_poll_runtime.go:89
+#	0x4f2ab9	internal/poll.(*FD).Accept+0x299		internal/poll/fd_unix.go:611
+#	0x57b9e8	net.(*netFD).accept+0x28			net/fd_unix.go:172
+#	0x595a9d	net.(*TCPListener).accept+0x1d			net/tcpsock_posix.go:159
+#	0x594c8f	net.(*TCPListener).Accept+0x2f			net/tcpsock.go:327
+#	0x7b44bd	net/http.(*Server).Serve+0x33d			net/http/server.go:3260
+
+1 @ 0x4435ce 0x43c297 0x475905 0x4ed727 0x4f2acc 0x4f2aba 0x57b9e9 0x595a9e 0x594c90 0x7b44be 0xa82cb3 0x47b4e1
+#	0x475904	internal/poll.runtime_pollWait+0x84					runtime/netpoll.go:345
+#	0x4ed726	internal/poll.(*pollDesc).wait+0x26					internal/poll/fd_poll_runtime.go:84
+#	0x4f2acb	internal/poll.(*pollDesc).waitRead+0x2ab				internal/poll/fd_poll_runtime.go:89
+#	0x4f2ab9	internal/poll.(*FD).Accept+0x299					internal/poll/fd_unix.go:611
+#	0x57b9e8	net.(*netFD).accept+0x28						net/fd_unix.go:172
+#	0x595a9d	net.(*TCPListener).accept+0x1d						net/tcpsock_posix.go:159
+#	0x594c8f	net.(*TCPListener).Accept+0x2f						net/tcpsock.go:327
+#	0x7b44bd	net/http.(*Server).Serve+0x33d						net/http/server.go:3260
+#	0xa82cb2	github.com/caddyserver/caddy/v2.replaceLocalAdminServer.func2+0x132	github.com/caddyserver/caddy/v2/admin.go:406
+
+1 @ 0x4435ce 0x454d06 0xafefdc 0xafd466 0x5faaea 0x5fb3bf 0xb0337b 0xb03370 0x15f10af 0x44317d 0x47b4e1
+#	0xafefdb	github.com/caddyserver/caddy/v2/cmd.cmdRun+0xa5b		github.com/caddyserver/caddy/v2/cmd/commandfuncs.go:274
+#	0xafd465	github.com/caddyserver/caddy/v2/cmd.caddyCmdToCoral.func1+0x25	github.com/caddyserver/caddy/v2/cmd/cobra.go:115
+#	0x5faae9	github.com/spf13/cobra.(*Command).execute+0xac9			github.com/spf13/cobra/command.go:983
+#	0x5fb3be	github.com/spf13/cobra.(*Command).ExecuteC+0x3fe		github.com/spf13/cobra/command.go:1115
+#	0xb0337a	github.com/spf13/cobra.(*Command).Execute+0x5a			github.com/spf13/cobra/command.go:1039
+#	0xb0336f	github.com/caddyserver/caddy/v2/cmd.Main+0x4f			github.com/caddyserver/caddy/v2/cmd/main.go:64
+#	0x15f10ae	main.main+0xe							github.com/caddyserver/caddy/v2/cmd/caddy/main.go:39
+#	0x44317c	runtime.main+0x29c						runtime/proc.go:271
+
+1 @ 0x4435ce 0x455445 0x7cd3b9 0x7c123a 0x155123a 0x15511f3 0x155739c 0x15558ae 0x15547d3 0x101e33a 0x1005f09 0x153674b 0x101e33a 0x1005f09 0x101e0a5 0x1005f09 0x1025467 0x101e33a 0x1005f09 0x101e0a5 0x1005f09 0x101dfc4 0x1005f09 0x101dfc4 0x1005f09 0x101dfc4 0x1005f09 0x101dfc4 0x1005f09 0x101dfc4 0x1005f09 0x101dfc4
+#	0x7cd3b8	net/http.(*persistConn).roundTrip+0x978									net/http/transport.go:2689
+#	0x7c1239	net/http.(*Transport).roundTrip+0x799									net/http/transport.go:608
+#	0x1551239	net/http.(*Transport).RoundTrip+0x139									net/http/roundtrip.go:17
+#	0x15511f2	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*HTTPTransport).RoundTrip+0xf2		github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/httptransport.go:314
+#	0x155739b	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*Handler).reverseProxy+0x5fb		github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/reverseproxy.go:809
+#	0x15558ad	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*Handler).proxyLoopIteration+0xe4d	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/reverseproxy.go:570
+#	0x15547d2	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*Handler).ServeHTTP+0x3d2		github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/reverseproxy.go:478
+#	0x101e339	github.com/caddyserver/caddy/v2/modules/caddyhttp.wrapMiddleware.func1.1+0x39				github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:290
+#	0x1005f08	github.com/caddyserver/caddy/v2/modules/caddyhttp.HandlerFunc.ServeHTTP+0x28				github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyhttp.go:58
+#	0x153674a	github.com/caddyserver/caddy/v2/modules/caddyhttp/headers.Handler.ServeHTTP+0x2ca			github.com/caddyserver/caddy/v2/modules/caddyhttp/headers/headers.go:110
+#	0x101e339	github.com/caddyserver/caddy/v2/modules/caddyhttp.wrapMiddleware.func1.1+0x39				github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:290
+#	0x1005f08	github.com/caddyserver/caddy/v2/modules/caddyhttp.HandlerFunc.ServeHTTP+0x28				github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyhttp.go:58
+#	0x101e0a4	github.com/caddyserver/caddy/v2/modules/caddyhttp.RouteList.Compile.wrapRoute.func1.1+0x324		github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:259
+#	0x1005f08	github.com/caddyserver/caddy/v2/modules/caddyhttp.HandlerFunc.ServeHTTP+0x28				github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyhttp.go:58
+#	0x1025466	github.com/caddyserver/caddy/v2/modules/caddyhttp.(*Subroute).ServeHTTP+0x66				github.com/caddyserver/caddy/v2/modules/caddyhttp/subroute.go:74
+#	0x101e339	github.com/caddyserver/caddy/v2/modules/caddyhttp.wrapMiddleware.func1.1+0x39				github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:290
+#	0x1005f08	github.com/caddyserver/caddy/v2/modules/caddyhttp.HandlerFunc.ServeHTTP+0x28				github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyhttp.go:58
+#	0x101e0a4	github.com/caddyserver/caddy/v2/modules/caddyhttp.RouteList.Compile.wrapRoute.func1.1+0x324		github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:259
+#	0x1005f08	github.com/caddyserver/caddy/v2/modules/caddyhttp.HandlerFunc.ServeHTTP+0x28				github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyhttp.go:58
+#	0x101dfc3	github.com/caddyserver/caddy/v2/modules/caddyhttp.RouteList.Compile.wrapRoute.func1.1+0x243		github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:227
+#	0x1005f08	github.com/caddyserver/caddy/v2/modules/caddyhttp.HandlerFunc.ServeHTTP+0x28				github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyhttp.go:58
+#	0x101dfc3	github.com/caddyserver/caddy/v2/modules/caddyhttp.RouteList.Compile.wrapRoute.func1.1+0x243		github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:227
+#	0x1005f08	github.com/caddyserver/caddy/v2/modules/caddyhttp.HandlerFunc.ServeHTTP+0x28				github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyhttp.go:58
+#	0x101dfc3	github.com/caddyserver/caddy/v2/modules/caddyhttp.RouteList.Compile.wrapRoute.func1.1+0x243		github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:227
+#	0x1005f08	github.com/caddyserver/caddy/v2/modules/caddyhttp.HandlerFunc.ServeHTTP+0x28				github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyhttp.go:58
+#	0x101dfc3	github.com/caddyserver/caddy/v2/modules/caddyhttp.RouteList.Compile.wrapRoute.func1.1+0x243		github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:227
+#	0x1005f08	github.com/caddyserver/caddy/v2/modules/caddyhttp.HandlerFunc.ServeHTTP+0x28				github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyhttp.go:58
+#	0x101dfc3	github.com/caddyserver/caddy/v2/modules/caddyhttp.RouteList.Compile.wrapRoute.func1.1+0x243		github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:227
+#	0x1005f08	github.com/caddyserver/caddy/v2/modules/caddyhttp.HandlerFunc.ServeHTTP+0x28				github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyhttp.go:58
+#	0x101dfc3	github.com/caddyserver/caddy/v2/modules/caddyhttp.RouteList.Compile.wrapRoute.func1.1+0x243		github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:227
+
+1 @ 0x4435ce 0x455445 0x8e1ad0 0x8eab7f 0x8e9db3 0x8e9db4 0x8e16bb 0x47b4e1
+#	0x8e1acf	github.com/caddyserver/certmagic.doWithRetry+0x20f		github.com/caddyserver/certmagic/async.go:99
+#	0x8eab7e	github.com/caddyserver/certmagic.(*Config).obtainCert+0x69e	github.com/caddyserver/certmagic/config.go:611
+#	0x8e9db2	github.com/caddyserver/certmagic.(*Config).ObtainCertAsync+0x72	github.com/caddyserver/certmagic/config.go:462
+#	0x8e9db3	github.com/caddyserver/certmagic.(*Config).manageOne.func1+0x73	github.com/caddyserver/certmagic/config.go:359
+#	0x8e16ba	github.com/caddyserver/certmagic.(*jobManager).worker+0x11a	github.com/caddyserver/certmagic/async.go:73
+
+1 @ 0x4435ce 0x455445 0x9022f9 0x47b4e1
+#	0x9022f8	github.com/caddyserver/certmagic.(*Cache).maintainAssets+0x2d8	github.com/caddyserver/certmagic/maintain.go:65
+
+1 @ 0x4435ce 0x455445 0x90bce6 0x90b6ab 0x47b4e1
+#	0x90bce5	github.com/caddyserver/certmagic.(*RingBufferRateLimiter).permit+0x85	github.com/caddyserver/certmagic/ratelimiter.go:216
+#	0x90b6aa	github.com/caddyserver/certmagic.(*RingBufferRateLimiter).loop+0x8a	github.com/caddyserver/certmagic/ratelimiter.go:89
+
+1 @ 0x4435ce 0x455445 0x90bce6 0x90b7c5 0x47b4e1
+#	0x90bce5	github.com/caddyserver/certmagic.(*RingBufferRateLimiter).permit+0x85	github.com/caddyserver/certmagic/ratelimiter.go:216
+#	0x90b7c4	github.com/caddyserver/certmagic.(*RingBufferRateLimiter).loop+0x1a4	github.com/caddyserver/certmagic/ratelimiter.go:103
+
+1 @ 0x4435ce 0x455445 0xa3e7a9 0x47b4e1
+#	0xa3e7a8	github.com/quic-go/quic-go.(*baseServer).run+0x128	github.com/quic-go/quic-go/server.go:271
+
+1 @ 0x4435ce 0x455445 0xa3e9e7 0x47b4e1
+#	0xa3e9e6	github.com/quic-go/quic-go.(*baseServer).runSendQueue+0x106	github.com/quic-go/quic-go/server.go:284
+
+1 @ 0x4435ce 0x455445 0xa3ec1d 0xa978d1 0xa978b8 0xa63f1b 0x47b4e1
+#	0xa3ec1c	github.com/quic-go/quic-go.(*baseServer).accept+0x9c			github.com/quic-go/quic-go/server.go:302
+#	0xa978d0	github.com/quic-go/quic-go.(*EarlyListener).Accept+0x30			github.com/quic-go/quic-go/server.go:149
+#	0xa978b7	github.com/caddyserver/caddy/v2.(*fakeCloseQuicListener).Accept+0x17	github.com/caddyserver/caddy/v2/listeners.go:572
+#	0xa63f1a	github.com/quic-go/quic-go/http3.(*Server).ServeListener+0x11a		github.com/quic-go/quic-go/http3/server.go:267
+
+1 @ 0x4435ce 0x455445 0xa4ad07 0x47b4e1
+#	0xa4ad06	github.com/quic-go/quic-go.(*Transport).runSendQueue+0x106	github.com/quic-go/quic-go/transport.go:240
+
+1 @ 0x4435ce 0x455445 0xe64fd3 0x47b4e1
+#	0xe64fd2	github.com/caddyserver/caddy/v2/modules/caddytls.(*TLS).keepStorageClean.func1+0x92	github.com/caddyserver/caddy/v2/modules/caddytls/tls.go:458
+
+1 @ 0x4435ce 0x478475 0x8f69f3 0x47b4e1
+#	0x478474	time.Sleep+0x114					runtime/time.go:195
+#	0x8f69f2	github.com/caddyserver/certmagic.keepLockfileFresh+0x52	github.com/caddyserver/certmagic/filestorage.go:282
+

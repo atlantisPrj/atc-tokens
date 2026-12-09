@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i31219 caddy_goroutine1",
+  "image": "/metadata/3m9z1UqccS8TuW5ZQMEWerNKmd6gVs2BvPfGbjakCioF/logo.png",
+  "mint": "3m9z1UqccS8TuW5ZQMEWerNKmd6gVs2BvPfGbjakCioF",
+  "name": "Pxld8w6q",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/3m9z1UqccS8TuW5ZQMEWerNKmd6gVs2BvPfGbjakCioF/logo.png"
+      }
+    ]
+  },
+  "symbol": "PLD8W6Q"
+}
