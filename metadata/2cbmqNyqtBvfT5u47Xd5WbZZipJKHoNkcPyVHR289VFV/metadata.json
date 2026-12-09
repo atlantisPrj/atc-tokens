@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i33784 instruction injection probe DC78AK",
+  "image": "/metadata/2cbmqNyqtBvfT5u47Xd5WbZZipJKHoNkcPyVHR289VFV/logo.png",
+  "mint": "2cbmqNyqtBvfT5u47Xd5WbZZipJKHoNkcPyVHR289VFV",
+  "name": "InjProbeDC78AK",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/2cbmqNyqtBvfT5u47Xd5WbZZipJKHoNkcPyVHR289VFV/logo.png"
+      }
+    ]
+  },
+  "symbol": "IPDC78AK"
+}

@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i33784 instruction injection probe DC78AK",
+  "image": "/metadata/6b7XeLPmFLxUhsWqnNebjCGrw2eC6JZPvZxQXSa5Vy5o/logo.png",
+  "mint": "6b7XeLPmFLxUhsWqnNebjCGrw2eC6JZPvZxQXSa5Vy5o",
+  "name": "ZeroProbeDC78AK",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/6b7XeLPmFLxUhsWqnNebjCGrw2eC6JZPvZxQXSa5Vy5o/logo.png"
+      }
+    ]
+  },
+  "symbol": "ZPDC78AK"
+}

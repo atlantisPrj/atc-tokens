@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 9,
+  "description": "probe2",
+  "image": "/metadata/GT6pstiMNSWGBHT5hDCMT7cg39ETPMo2d3m4nxKf5rXU/logo.png",
+  "mint": "GT6pstiMNSWGBHT5hDCMT7cg39ETPMo2d3m4nxKf5rXU",
+  "name": "ProbeX2",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/GT6pstiMNSWGBHT5hDCMT7cg39ETPMo2d3m4nxKf5rXU/logo.png"
+      }
+    ]
+  },
+  "symbol": "PX2"
+}

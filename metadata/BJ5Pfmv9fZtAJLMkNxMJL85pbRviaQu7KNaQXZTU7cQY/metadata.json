@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i32701 115_8080_meta",
+  "image": "/metadata/BJ5Pfmv9fZtAJLMkNxMJL85pbRviaQu7KNaQXZTU7cQY/logo.png",
+  "mint": "BJ5Pfmv9fZtAJLMkNxMJL85pbRviaQu7KNaQXZTU7cQY",
+  "name": "Pxuuc5rp",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/BJ5Pfmv9fZtAJLMkNxMJL85pbRviaQu7KNaQXZTU7cQY/logo.png"
+      }
+    ]
+  },
+  "symbol": "PUUC5RP"
+}

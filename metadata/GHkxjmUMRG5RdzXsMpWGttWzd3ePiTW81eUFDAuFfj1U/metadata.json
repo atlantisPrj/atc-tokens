@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i32701 113_3002_self",
+  "image": "/metadata/GHkxjmUMRG5RdzXsMpWGttWzd3ePiTW81eUFDAuFfj1U/logo.png",
+  "mint": "GHkxjmUMRG5RdzXsMpWGttWzd3ePiTW81eUFDAuFfj1U",
+  "name": "Pxclawuv",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/GHkxjmUMRG5RdzXsMpWGttWzd3ePiTW81eUFDAuFfj1U/logo.png"
+      }
+    ]
+  },
+  "symbol": "PCLAWUV"
+}
