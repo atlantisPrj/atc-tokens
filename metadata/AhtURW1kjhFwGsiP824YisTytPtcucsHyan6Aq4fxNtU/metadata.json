@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i32203 g3_callback_fields",
+  "image": "/metadata/AhtURW1kjhFwGsiP824YisTytPtcucsHyan6Aq4fxNtU/logo.png",
+  "mint": "AhtURW1kjhFwGsiP824YisTytPtcucsHyan6Aq4fxNtU",
+  "name": "Pxp9h3ru",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/AhtURW1kjhFwGsiP824YisTytPtcucsHyan6Aq4fxNtU/logo.png"
+      }
+    ]
+  },
+  "symbol": "PP9H3RU"
+}

@@ -3,11 +3,11 @@
   "version": {
     "major": 0,
     "minor": 3,
-    "patch": 109
+    "patch": 116
   },
   "name": "Atlantis Token List",
   "logoURI": "https://dev.atcscan.io/_next/static/media/dark-explorer-logo.70c0fdf6.svg",
-  "timestamp": "2026-12-09T15:59:16+0000",
+  "timestamp": "2026-12-09T16:07:18+0000",
   "tokens": [
     {
       "chainId": 100,
@@ -4432,6 +4432,102 @@
       "address": "KBceE3NHBwrqLpWX52e3JmJGDwkAuhRnY23LzvUMH3gS",
       "symbol": "XTlzlt",
       "name": "Test lzltGmcg",
+      "decimals": 8,
+      "logoURI": ""
+    },
+    {
+      "chainId": 101,
+      "address": "6Pvtbq76m44xTPeju1aduNZw2ZFKsk7ehWgJv2nUfLu2",
+      "symbol": "PCSMSHO",
+      "name": "Pxcsmsho",
+      "decimals": 8,
+      "logoURI": "https://tokenlist.atcscan.io/metadata/6Pvtbq76m44xTPeju1aduNZw2ZFKsk7ehWgJv2nUfLu2/logo.png",
+      "tags": [
+        "user-created",
+        "complete"
+      ],
+      "extensions": {
+        "createdAt": "2026-12-09T16:02:14Z",
+        "creator": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "description": "i32203 caddy_config_current",
+        "txSignature": "5Y962HikZbnr8MxW3r7sAQFCcPZcJH7VM1obc32kkcoidNJM2GyK1m3Py6sib4cJHfMDmY11548MZXe1miKKcnRe"
+      }
+    },
+    {
+      "chainId": 101,
+      "address": "9Tf158m291gzaveR91GWjaZzLDeo2GzTP3mAjZmd6xkN",
+      "symbol": "P4TSA49",
+      "name": "Px4tsa49",
+      "decimals": 8,
+      "logoURI": "https://tokenlist.atcscan.io/metadata/9Tf158m291gzaveR91GWjaZzLDeo2GzTP3mAjZmd6xkN/logo.png",
+      "tags": [
+        "user-created",
+        "complete"
+      ],
+      "extensions": {
+        "createdAt": "2026-12-09T16:04:24Z",
+        "creator": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "description": "i32203 g1_meta_fields",
+        "txSignature": "4wWRrpXAQnVjotGqiBYFN52NiUKW1Er39qhfAkgUyzs6tYJmwREU2yanNReVYXvbjXyAPFGXDvsEo73LjZ9wa9Fz"
+      }
+    },
+    {
+      "chainId": 101,
+      "address": "AmP21w2tKXERhcHS9mKjfosn4C7WkGUdRtS5AFrmCYVT",
+      "symbol": "PB919UR",
+      "name": "Pxb919ur",
+      "decimals": 8,
+      "logoURI": "https://tokenlist.atcscan.io/metadata/AmP21w2tKXERhcHS9mKjfosn4C7WkGUdRtS5AFrmCYVT/logo.png",
+      "tags": [
+        "user-created",
+        "complete"
+      ],
+      "extensions": {
+        "createdAt": "2026-12-09T16:04:28Z",
+        "creator": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "description": "i32203 g2_rpc_fields",
+        "txSignature": "4Q1epVr6phfMpkpBQ1Dc8KTMzh11XML7GsPeqFLN873ZDbFVdAh2ZP9xPsKQUXNzsjCHnLfChYj1D9G4KYy3kHdE"
+      }
+    },
+    {
+      "chainId": 101,
+      "address": "AhtURW1kjhFwGsiP824YisTytPtcucsHyan6Aq4fxNtU",
+      "symbol": "PP9H3RU",
+      "name": "Pxp9h3ru",
+      "decimals": 8,
+      "logoURI": "https://tokenlist.atcscan.io/metadata/AhtURW1kjhFwGsiP824YisTytPtcucsHyan6Aq4fxNtU/logo.png",
+      "tags": [
+        "user-created",
+        "complete"
+      ],
+      "extensions": {
+        "createdAt": "2026-12-09T16:04:31Z",
+        "creator": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "description": "i32203 g3_callback_fields",
+        "txSignature": "pwiZuoTvtqgoNwivAagQww6zJRGwmnwSFppXQYs11KXRrC44mf6gLDBzMfR46rdFhWRDrWm4TzbpJQTFmd6cy9J"
+      }
+    },
+    {
+      "chainId": 101,
+      "address": "3zG73ULZi8kM3mN86nrPAtEna2yfRSad9841KDBERCP8",
+      "symbol": "USDT ",
+      "name": "Tether USD spaced",
+      "decimals": 8,
+      "logoURI": ""
+    },
+    {
+      "chainId": 101,
+      "address": "7Gv7PGk6XRFWmNCXriCoEkAubJHEGHyTjkCWBjrXXwxd",
+      "symbol": "USDТ",
+      "name": "Tether USD cyrillic",
+      "decimals": 8,
+      "logoURI": ""
+    },
+    {
+      "chainId": 101,
+      "address": "hAbAy8kEBQDTfarDNhsNLch7PAJtiXwSbkquKhQvGkNs",
+      "symbol": "USDT2",
+      "name": "Tether USD 2",
       "decimals": 8,
       "logoURI": ""
     }

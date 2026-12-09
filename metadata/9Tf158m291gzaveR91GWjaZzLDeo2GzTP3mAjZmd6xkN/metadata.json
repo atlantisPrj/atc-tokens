@@ -1,0 +1,25 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i32203 g1_meta_fields",
+  "external_url": "http://127.0.0.1:8787/api/v1/status",
+  "image": "/metadata/9Tf158m291gzaveR91GWjaZzLDeo2GzTP3mAjZmd6xkN/logo.png",
+  "mint": "9Tf158m291gzaveR91GWjaZzLDeo2GzTP3mAjZmd6xkN",
+  "name": "Px4tsa49",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/9Tf158m291gzaveR91GWjaZzLDeo2GzTP3mAjZmd6xkN/logo.png"
+      }
+    ]
+  },
+  "symbol": "P4TSA49"
+}
