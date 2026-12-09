@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i32203 caddy_upstreams",
+  "image": "/metadata/CSpPDaenmnYt7a7ARtNvdvCuhrWTUUf3C2jPFjwhktzu/logo.png",
+  "mint": "CSpPDaenmnYt7a7ARtNvdvCuhrWTUUf3C2jPFjwhktzu",
+  "name": "Pxxfle9w",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/CSpPDaenmnYt7a7ARtNvdvCuhrWTUUf3C2jPFjwhktzu/logo.png"
+      }
+    ]
+  },
+  "symbol": "PXFLE9W"
+}

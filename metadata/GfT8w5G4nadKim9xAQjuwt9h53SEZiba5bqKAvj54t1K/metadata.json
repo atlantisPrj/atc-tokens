@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i32203 sg_metrics",
+  "image": "/metadata/GfT8w5G4nadKim9xAQjuwt9h53SEZiba5bqKAvj54t1K/logo.png",
+  "mint": "GfT8w5G4nadKim9xAQjuwt9h53SEZiba5bqKAvj54t1K",
+  "name": "Px5lw8fv",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/GfT8w5G4nadKim9xAQjuwt9h53SEZiba5bqKAvj54t1K/logo.png"
+      }
+    ]
+  },
+  "symbol": "P5LW8FV"
+}

@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i32203 ssrf method_override",
+  "image": "/metadata/GC2NySs5T5xSJa5xJec3UTYSpuP9ugT5zzLxp23NyQS4/logo.png",
+  "mint": "GC2NySs5T5xSJa5xJec3UTYSpuP9ugT5zzLxp23NyQS4",
+  "name": "Pxmethod_override",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/GC2NySs5T5xSJa5xJec3UTYSpuP9ugT5zzLxp23NyQS4/logo.png"
+      }
+    ]
+  },
+  "symbol": "PSG"
+}

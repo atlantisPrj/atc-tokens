@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i32203 caddy_metrics_now",
+  "image": "/metadata/4ZDDQ6sugveo9aR4uzz5w7RmMQvzEUANNNMpv6KBgVA6/logo.png",
+  "mint": "4ZDDQ6sugveo9aR4uzz5w7RmMQvzEUANNNMpv6KBgVA6",
+  "name": "Px4qi61m",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/4ZDDQ6sugveo9aR4uzz5w7RmMQvzEUANNNMpv6KBgVA6/logo.png"
+      }
+    ]
+  },
+  "symbol": "P4QI61M"
+}

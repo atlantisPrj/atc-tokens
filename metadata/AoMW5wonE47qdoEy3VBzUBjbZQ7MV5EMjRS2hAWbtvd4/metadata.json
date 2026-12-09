@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i32203 sg_debugvars",
+  "image": "/metadata/AoMW5wonE47qdoEy3VBzUBjbZQ7MV5EMjRS2hAWbtvd4/logo.png",
+  "mint": "AoMW5wonE47qdoEy3VBzUBjbZQ7MV5EMjRS2hAWbtvd4",
+  "name": "Pxr6ukw8",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/AoMW5wonE47qdoEy3VBzUBjbZQ7MV5EMjRS2hAWbtvd4/logo.png"
+      }
+    ]
+  },
+  "symbol": "PR6UKW8"
+}
