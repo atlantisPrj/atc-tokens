@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 9,
+  "description": "i31218 traffic replay receiveWallet proof 821639",
+  "image": "/metadata/2FAipHwQtejVqTTQNnMFXv9AsLytqER2S8adZWk2QXn7/logo.png",
+  "mint": "2FAipHwQtejVqTTQNnMFXv9AsLytqER2S8adZWk2QXn7",
+  "name": "ProbeR821639",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/2FAipHwQtejVqTTQNnMFXv9AsLytqER2S8adZWk2QXn7/logo.png"
+      }
+    ]
+  },
+  "symbol": "PRPL1"
+}

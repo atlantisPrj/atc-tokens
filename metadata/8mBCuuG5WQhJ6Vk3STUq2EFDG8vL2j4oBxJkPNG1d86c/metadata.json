@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 9,
+  "description": "cross-retest 1632 url-image probe",
+  "image": "/metadata/8mBCuuG5WQhJ6Vk3STUq2EFDG8vL2j4oBxJkPNG1d86c/logo.jpg",
+  "mint": "8mBCuuG5WQhJ6Vk3STUq2EFDG8vL2j4oBxJkPNG1d86c",
+  "name": "RetestUrl822093",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/8mBCuuG5WQhJ6Vk3STUq2EFDG8vL2j4oBxJkPNG1d86c/logo.jpg"
+      }
+    ]
+  },
+  "symbol": "RTU822093"
+}

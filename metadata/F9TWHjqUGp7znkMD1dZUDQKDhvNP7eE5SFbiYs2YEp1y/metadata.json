@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 9,
+  "description": "cross-retest 1632 minimal probe",
+  "image": "/metadata/F9TWHjqUGp7znkMD1dZUDQKDhvNP7eE5SFbiYs2YEp1y/logo.png",
+  "mint": "F9TWHjqUGp7znkMD1dZUDQKDhvNP7eE5SFbiYs2YEp1y",
+  "name": "RetestCross821760",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/F9TWHjqUGp7znkMD1dZUDQKDhvNP7eE5SFbiYs2YEp1y/logo.png"
+      }
+    ]
+  },
+  "symbol": "RT821760"
+}

@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "Tether USD bridged (AtlantisChain) - official",
+  "image": "/metadata/BmedMfwQfLoqESnsE7PHs9kSyaF57bGz6UKbqaLhf6db/logo.png",
+  "mint": "BmedMfwQfLoqESnsE7PHs9kSyaF57bGz6UKbqaLhf6db",
+  "name": "Tether USD",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/BmedMfwQfLoqESnsE7PHs9kSyaF57bGz6UKbqaLhf6db/logo.png"
+      }
+    ]
+  },
+  "symbol": "USDT"
+}

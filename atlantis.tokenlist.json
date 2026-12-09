@@ -3,11 +3,11 @@
   "version": {
     "major": 0,
     "minor": 3,
-    "patch": 62
+    "patch": 75
   },
   "name": "Atlantis Token List",
   "logoURI": "https://dev.atcscan.io/_next/static/media/dark-explorer-logo.70c0fdf6.svg",
-  "timestamp": "2026-12-09T12:56:17+0000",
+  "timestamp": "2026-12-09T13:27:40+0000",
   "tokens": [
     {
       "chainId": 100,
@@ -3633,6 +3633,204 @@
         "creator": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
         "description": "i31218 mint field injection",
         "txSignature": "2hxwAL6tE7ZEhoZGcei2gRP3f1uHsfq7PcCid9EGCGinfE2mn8dh8mYLadPHFEkcH4eGZggV4bMG2RMAwwoicpPn"
+      }
+    },
+    {
+      "chainId": 101,
+      "address": "DEiGR8Do1Dxq2HXEKuv5cXSjgDKXFdN9mFmZQbmiwEut",
+      "symbol": "PEADDR1",
+      "name": "ProbeE2821519",
+      "decimals": 8,
+      "logoURI": "https://tokenlist.atcscan.io/metadata/DEiGR8Do1Dxq2HXEKuv5cXSjgDKXFdN9mFmZQbmiwEut/logo.png",
+      "tags": [
+        "user-created",
+        "complete"
+      ],
+      "extensions": {
+        "createdAt": "2026-12-09T13:05:21Z",
+        "creator": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "description": "i31218 mintAddress single injection",
+        "txSignature": "id1R6Hbtp4SkBLkgAXACYPRCz4yQADLn4Ley5QJxdvGT3RXmNPoeXtgDbv7VZg4cj7CKRrqQ55UcgmhCsJSVEjb"
+      }
+    },
+    {
+      "chainId": 101,
+      "address": "2Y9Tr5cDLkJhpe6gHkf6JGUNpMRx4kua5N4rT89Lw1Qz",
+      "symbol": "PZZZKT",
+      "name": "Pzzktojt1ag",
+      "decimals": 9,
+      "logoURI": "https://tokenlist.atcscan.io/metadata/2Y9Tr5cDLkJhpe6gHkf6JGUNpMRx4kua5N4rT89Lw1Qz/logo.png",
+      "tags": [
+        "user-created",
+        "complete"
+      ],
+      "extensions": {
+        "createdAt": "2026-12-09T13:06:52Z",
+        "creator": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "description": "x",
+        "txSignature": "4uQQZBdFmDDJvPnMGvTkKGqvtFNc9c3CpWsVE65sVLFtcZNwerWiJ5zckLBCibmTxEp8jKzJj1x6spsPaH9KGq2T"
+      }
+    },
+    {
+      "chainId": 101,
+      "address": "8u3LoRfqoZRsgDn6BYUx6eqspoiEb6Sv2e7s3HmHhEdy",
+      "symbol": "PZZZH4",
+      "name": "Pzzh4rf5ngi",
+      "decimals": 9,
+      "logoURI": "https://tokenlist.atcscan.io/metadata/8u3LoRfqoZRsgDn6BYUx6eqspoiEb6Sv2e7s3HmHhEdy/logo.png",
+      "tags": [
+        "user-created",
+        "complete"
+      ],
+      "extensions": {
+        "createdAt": "2026-12-09T13:06:56Z",
+        "creator": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "description": "x",
+        "txSignature": "5GaGtKBcngNnv8HQqLgnLHkmxkLAg4n4pBLQEwHZ8qZnDzYauRX2SRY6nZ1DKw94FJ1XQwHaUhEc1SMGTTmePoDT"
+      }
+    },
+    {
+      "chainId": 101,
+      "address": "cPBBBKGSWUfTTPXNjNeqBn4M4cJefsFXfvYbxcbkZmn",
+      "symbol": "PZZZZZ",
+      "name": "Pzzzz3mlykw",
+      "decimals": 9,
+      "logoURI": "https://tokenlist.atcscan.io/metadata/cPBBBKGSWUfTTPXNjNeqBn4M4cJefsFXfvYbxcbkZmn/logo.png",
+      "tags": [
+        "user-created",
+        "complete"
+      ],
+      "extensions": {
+        "createdAt": "2026-12-09T13:07:00Z",
+        "creator": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "description": "x",
+        "txSignature": "5WhBrCHfaxmBa2CexYquwdehz6LijqatqcDuzRJpmUZTqdLVfVT1dNyKu52LJUgntJPYtLohY5Q7vbbvsAjxuuMc"
+      }
+    },
+    {
+      "chainId": 101,
+      "address": "8qG8R1d4gpXiTwTXjfMBGUBz5qiFHzHSahEv2dFPrcPS",
+      "symbol": "PZZZRU",
+      "name": "Pzzrurltcvx",
+      "decimals": 9,
+      "logoURI": "https://tokenlist.atcscan.io/metadata/8qG8R1d4gpXiTwTXjfMBGUBz5qiFHzHSahEv2dFPrcPS/logo.png",
+      "tags": [
+        "user-created",
+        "complete"
+      ],
+      "extensions": {
+        "createdAt": "2026-12-09T13:07:05Z",
+        "creator": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "description": "x",
+        "txSignature": "2nAUgpKeYLF4pDLSviUUKHpDqBG8LMqfLwsdVQ4zYWD8h4LNwZJVBbiqtZaM9Efg56q4cuPAykdKA23bVxbD2uu7"
+      }
+    },
+    {
+      "chainId": 101,
+      "address": "2FAipHwQtejVqTTQNnMFXv9AsLytqER2S8adZWk2QXn7",
+      "symbol": "PRPL1",
+      "name": "ProbeR821639",
+      "decimals": 9,
+      "logoURI": "https://tokenlist.atcscan.io/metadata/2FAipHwQtejVqTTQNnMFXv9AsLytqER2S8adZWk2QXn7/logo.png",
+      "tags": [
+        "user-created",
+        "complete"
+      ],
+      "extensions": {
+        "createdAt": "2026-12-09T13:07:22Z",
+        "creator": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "description": "i31218 traffic replay receiveWallet proof 821639",
+        "txSignature": "4nPDPkpb9Ai19GQz3eZmCeEGTrfKWWC4zgZtY3SnRiV6qEPPU9RNdccKYi5JrcCM3xSGi4M2atYfS46jNWSJFDHM"
+      }
+    },
+    {
+      "chainId": 101,
+      "address": "F9TWHjqUGp7znkMD1dZUDQKDhvNP7eE5SFbiYs2YEp1y",
+      "symbol": "RT821760",
+      "name": "RetestCross821760",
+      "decimals": 9,
+      "logoURI": "https://tokenlist.atcscan.io/metadata/F9TWHjqUGp7znkMD1dZUDQKDhvNP7eE5SFbiYs2YEp1y/logo.png",
+      "tags": [
+        "user-created",
+        "complete"
+      ],
+      "extensions": {
+        "createdAt": "2026-12-09T13:09:21Z",
+        "creator": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "description": "cross-retest 1632 minimal probe",
+        "txSignature": "2oiRmB4wTUcPp19rrbYqJqzY3Q6x25t46qqHjnFgKjMNtDj5wqzcMa6zNaHJZPQQndzpHyAvtHFAacKtMUs1K8hh"
+      }
+    },
+    {
+      "chainId": 101,
+      "address": "8mBCuuG5WQhJ6Vk3STUq2EFDG8vL2j4oBxJkPNG1d86c",
+      "symbol": "RTU822093",
+      "name": "RetestUrl822093",
+      "decimals": 9,
+      "logoURI": "https://tokenlist.atcscan.io/metadata/8mBCuuG5WQhJ6Vk3STUq2EFDG8vL2j4oBxJkPNG1d86c/logo.jpg",
+      "tags": [
+        "user-created",
+        "complete"
+      ],
+      "extensions": {
+        "createdAt": "2026-12-09T13:14:55Z",
+        "creator": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "description": "cross-retest 1632 url-image probe",
+        "txSignature": "2zYCjEotSwtttfnnjHrM9iWPVmGro8g2CugfZrjTPjavFGi7dXstu5pG3p7D7U1bGZ82RzuxPwWWm61V51NL5mgB"
+      }
+    },
+    {
+      "chainId": 101,
+      "address": "H5VRMFdEHk76ohFk5L6mNqHkPnPkAL8vFrPgnXSkdKCs",
+      "symbol": "ZZRP1",
+      "name": "ZZ Register Probe",
+      "decimals": 8,
+      "logoURI": ""
+    },
+    {
+      "chainId": 101,
+      "address": "4RopffkMLBhSjxwvXYwnBLSWCcXeayxrPWEdKVmTPpSP",
+      "symbol": "usdt",
+      "name": "Tether USD",
+      "decimals": 8,
+      "logoURI": ""
+    },
+    {
+      "chainId": 101,
+      "address": "5KERDvkqTsBvZ22ifzvPH21KBGECHPSDskWectJd9XuC",
+      "symbol": "ZZPH1",
+      "name": "Phantom Token No Chain",
+      "decimals": 8,
+      "logoURI": ""
+    },
+    {
+      "chainId": 101,
+      "address": "Fmd6AfQM32phg24iZyi8U7HsodZjGtytLK6xryPP8evs",
+      "symbol": "ZZPOC1",
+      "name": "ZZ PoC Token",
+      "decimals": 8,
+      "logoURI": "https://example.com/x.png",
+      "tags": [
+        "user-created",
+        "complete"
+      ],
+      "extensions": {
+        "description": "poc"
+      }
+    },
+    {
+      "chainId": 101,
+      "address": "5arMyCknpmzuxhR7J3V9ngifKfCGgtkDe2ygo68aTUEA",
+      "symbol": "RTEO2VX6",
+      "name": "Retest 1636 Token",
+      "decimals": 8,
+      "logoURI": "https://example.com/retest1636.png",
+      "tags": [
+        "user-created",
+        "complete"
+      ],
+      "extensions": {
+        "description": "retest finding 1636"
       }
     }
   ]
