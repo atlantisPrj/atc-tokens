@@ -1,0 +1,16 @@
+fl=28f622
+h=api.atlantispro.io
+ip=2603:3023:65e:7000::b902
+ts=1796841960.000
+visit_scheme=https
+uag=Go-http-client/2.0
+colo=SEA
+sliver=050-tier1
+http=http/2
+loc=US
+tls=TLSv1.3
+sni=plaintext
+warp=off
+gateway=off
+rbi=off
+kex=X25519
