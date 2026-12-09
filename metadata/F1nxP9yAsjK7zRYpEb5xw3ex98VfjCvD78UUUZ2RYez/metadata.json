@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i32701 r3_118_80_t0",
+  "image": "/metadata/F1nxP9yAsjK7zRYpEb5xw3ex98VfjCvD78UUUZ2RYez/logo.png",
+  "mint": "F1nxP9yAsjK7zRYpEb5xw3ex98VfjCvD78UUUZ2RYez",
+  "name": "Pxzm5a34",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/F1nxP9yAsjK7zRYpEb5xw3ex98VfjCvD78UUUZ2RYez/logo.png"
+      }
+    ]
+  },
+  "symbol": "PZM5A34"
+}

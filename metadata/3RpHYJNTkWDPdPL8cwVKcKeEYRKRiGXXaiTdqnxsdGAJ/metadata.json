@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i32701 r4_vh_https_tokenlist_atcscan_io_t0",
+  "image": "/metadata/3RpHYJNTkWDPdPL8cwVKcKeEYRKRiGXXaiTdqnxsdGAJ/logo.png",
+  "mint": "3RpHYJNTkWDPdPL8cwVKcKeEYRKRiGXXaiTdqnxsdGAJ",
+  "name": "Px83bp0k",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/3RpHYJNTkWDPdPL8cwVKcKeEYRKRiGXXaiTdqnxsdGAJ/logo.png"
+      }
+    ]
+  },
+  "symbol": "P83BP0K"
+}

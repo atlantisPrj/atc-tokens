@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i32701 r5_lo_2019_upstreams_t0",
+  "image": "/metadata/BW3mbMaoEqxDMfSH4G9TzSS8Px3gDTmfB4oXr6X4u35U/logo.png",
+  "mint": "BW3mbMaoEqxDMfSH4G9TzSS8Px3gDTmfB4oXr6X4u35U",
+  "name": "Pxy5qkjr",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/BW3mbMaoEqxDMfSH4G9TzSS8Px3gDTmfB4oXr6X4u35U/logo.png"
+      }
+    ]
+  },
+  "symbol": "PY5QKJR"
+}

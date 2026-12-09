@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i32701 r5_lo_3000_root_t0",
+  "image": "/metadata/Fs1qMyfAbUvXny56RupXVtxMNjBpmNEfmXpVm7DSpA3J/logo.png",
+  "mint": "Fs1qMyfAbUvXny56RupXVtxMNjBpmNEfmXpVm7DSpA3J",
+  "name": "Px45vt70",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/Fs1qMyfAbUvXny56RupXVtxMNjBpmNEfmXpVm7DSpA3J/logo.png"
+      }
+    ]
+  },
+  "symbol": "P45VT70"
+}

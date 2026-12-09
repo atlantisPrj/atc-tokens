@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i32701 r5_lo_8787_setup_t0",
+  "image": "/metadata/8UUEf1XP2h9Dwfq1d6dpfb2kiXLrhNu7SNhtwqeB11WP/logo.png",
+  "mint": "8UUEf1XP2h9Dwfq1d6dpfb2kiXLrhNu7SNhtwqeB11WP",
+  "name": "Pxfpoah7",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/8UUEf1XP2h9Dwfq1d6dpfb2kiXLrhNu7SNhtwqeB11WP/logo.png"
+      }
+    ]
+  },
+  "symbol": "PFPOAH7"
+}

@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i32701 r4_vh_https_margin-api_atlantispro_io_t0",
+  "image": "/metadata/DfeSC2YHcN1yteNAq6SWzFAL5Aaruiw6mPrLjKivtG6a/logo.png",
+  "mint": "DfeSC2YHcN1yteNAq6SWzFAL5Aaruiw6mPrLjKivtG6a",
+  "name": "Pxwh9i14",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/DfeSC2YHcN1yteNAq6SWzFAL5Aaruiw6mPrLjKivtG6a/logo.png"
+      }
+    ]
+  },
+  "symbol": "PWH9I14"
+}

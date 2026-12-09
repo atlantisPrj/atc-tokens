@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i32701 r4_vh_http_www_coindh_com_t0",
+  "image": "/metadata/BK5aQ5o7PvQUfaWysdPLGz3RRfEnyBQqag7t8pJyFk9E/logo.png",
+  "mint": "BK5aQ5o7PvQUfaWysdPLGz3RRfEnyBQqag7t8pJyFk9E",
+  "name": "Pxco7170",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/BK5aQ5o7PvQUfaWysdPLGz3RRfEnyBQqag7t8pJyFk9E/logo.png"
+      }
+    ]
+  },
+  "symbol": "PCO7170"
+}

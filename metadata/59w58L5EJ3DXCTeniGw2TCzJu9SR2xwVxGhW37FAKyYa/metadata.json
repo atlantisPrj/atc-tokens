@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i32701 lo_pprof_goroutine",
+  "image": "/metadata/59w58L5EJ3DXCTeniGw2TCzJu9SR2xwVxGhW37FAKyYa/logo.png",
+  "mint": "59w58L5EJ3DXCTeniGw2TCzJu9SR2xwVxGhW37FAKyYa",
+  "name": "Pxla5vh0",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/59w58L5EJ3DXCTeniGw2TCzJu9SR2xwVxGhW37FAKyYa/logo.png"
+      }
+    ]
+  },
+  "symbol": "PLA5VH0"
+}

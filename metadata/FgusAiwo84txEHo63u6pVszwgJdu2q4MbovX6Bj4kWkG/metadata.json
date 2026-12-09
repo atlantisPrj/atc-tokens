@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i32701 r5_lo_2019_config_t0",
+  "image": "/metadata/FgusAiwo84txEHo63u6pVszwgJdu2q4MbovX6Bj4kWkG/logo.png",
+  "mint": "FgusAiwo84txEHo63u6pVszwgJdu2q4MbovX6Bj4kWkG",
+  "name": "Px2nmlvy",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/FgusAiwo84txEHo63u6pVszwgJdu2q4MbovX6Bj4kWkG/logo.png"
+      }
+    ]
+  },
+  "symbol": "P2NMLVY"
+}

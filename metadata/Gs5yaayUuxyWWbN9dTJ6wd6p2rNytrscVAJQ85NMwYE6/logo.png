@@ -1,0 +1,36 @@
+# HELP api_exchange_up 1 when at least one poll succeeded
+# TYPE api_exchange_up gauge
+api_exchange_up 1
+# HELP api_exchange_snapshot_age_seconds age of the cached snapshot
+# TYPE api_exchange_snapshot_age_seconds gauge
+api_exchange_snapshot_age_seconds 3.27579358
+# HELP api_exchange_snapshot_version monotonic snapshot version
+# TYPE api_exchange_snapshot_version counter
+api_exchange_snapshot_version 72546
+# HELP api_exchange_tokens tokens in the snapshot
+# TYPE api_exchange_tokens gauge
+api_exchange_tokens 83
+# HELP api_exchange_markets markets in the snapshot
+# TYPE api_exchange_markets gauge
+api_exchange_markets 86
+# HELP api_exchange_poll_total poll cycles
+# TYPE api_exchange_poll_total counter
+api_exchange_poll_total 72900
+# HELP api_exchange_poll_failures_total failed poll cycles
+# TYPE api_exchange_poll_failures_total counter
+api_exchange_poll_failures_total 354
+# HELP api_exchange_upstream_retries_total upstream retries
+# TYPE api_exchange_upstream_retries_total counter
+api_exchange_upstream_retries_total 753
+# HELP api_exchange_upstream_latency_seconds last successful upstream read
+# TYPE api_exchange_upstream_latency_seconds gauge
+api_exchange_upstream_latency_seconds 0.121280303
+# HELP api_exchange_ws_clients connected websocket clients
+# TYPE api_exchange_ws_clients gauge
+api_exchange_ws_clients 0
+# HELP api_exchange_poll_interval_seconds configured poll interval
+# TYPE api_exchange_poll_interval_seconds gauge
+api_exchange_poll_interval_seconds 15
+# HELP api_exchange_cache_ttl_seconds configured cache freshness window
+# TYPE api_exchange_cache_ttl_seconds gauge
+api_exchange_cache_ttl_seconds 60

@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i32701 r3_115_8080_t0",
+  "image": "/metadata/8G7rkwDh56JUg43Er1FZ8YnryDpdvGQvVffGzHSVUcvq/logo.png",
+  "mint": "8G7rkwDh56JUg43Er1FZ8YnryDpdvGQvVffGzHSVUcvq",
+  "name": "Px2cdxzk",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/8G7rkwDh56JUg43Er1FZ8YnryDpdvGQvVffGzHSVUcvq/logo.png"
+      }
+    ]
+  },
+  "symbol": "P2CDXZK"
+}

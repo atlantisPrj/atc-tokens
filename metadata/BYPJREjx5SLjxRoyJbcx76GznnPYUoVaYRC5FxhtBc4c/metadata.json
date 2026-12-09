@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i32701 base_sg_health",
+  "image": "/metadata/BYPJREjx5SLjxRoyJbcx76GznnPYUoVaYRC5FxhtBc4c/logo.png",
+  "mint": "BYPJREjx5SLjxRoyJbcx76GznnPYUoVaYRC5FxhtBc4c",
+  "name": "Pxb0fl31",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/BYPJREjx5SLjxRoyJbcx76GznnPYUoVaYRC5FxhtBc4c/logo.png"
+      }
+    ]
+  },
+  "symbol": "PB0FL31"
+}

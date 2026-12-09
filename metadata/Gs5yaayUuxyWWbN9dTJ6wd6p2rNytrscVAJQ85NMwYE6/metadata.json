@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i32701 r4_m115_metrics_t0",
+  "image": "/metadata/Gs5yaayUuxyWWbN9dTJ6wd6p2rNytrscVAJQ85NMwYE6/logo.png",
+  "mint": "Gs5yaayUuxyWWbN9dTJ6wd6p2rNytrscVAJQ85NMwYE6",
+  "name": "Pxeko8h6",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/Gs5yaayUuxyWWbN9dTJ6wd6p2rNytrscVAJQ85NMwYE6/logo.png"
+      }
+    ]
+  },
+  "symbol": "PEKO8H6"
+}

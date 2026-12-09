@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i32701 r5_lo_2019_pprof_t0",
+  "image": "/metadata/BeuDvKfzgxudF5R1EmtuDQBWLbug9tYcDUFJcZttHonQ/logo.png",
+  "mint": "BeuDvKfzgxudF5R1EmtuDQBWLbug9tYcDUFJcZttHonQ",
+  "name": "Pxw3pti8",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/BeuDvKfzgxudF5R1EmtuDQBWLbug9tYcDUFJcZttHonQ/logo.png"
+      }
+    ]
+  },
+  "symbol": "PW3PTI8"
+}
