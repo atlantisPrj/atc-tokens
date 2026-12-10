@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 9,
+  "description": "x",
+  "image": "/metadata/CE1BhfpsFFKrTt9vYnEVLe9iFrTs9s7kNnPf4xn3Gq3q/logo.png",
+  "mint": "CE1BhfpsFFKrTt9vYnEVLe9iFrTs9s7kNnPf4xn3Gq3q",
+  "name": "ProbeSSRF",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/CE1BhfpsFFKrTt9vYnEVLe9iFrTs9s7kNnPf4xn3Gq3q/logo.png"
+      }
+    ]
+  },
+  "symbol": "PRS"
+}

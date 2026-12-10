@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i35801 b3_2019_metrics",
+  "image": "/metadata/4T21XykRQ1vFyeDrCnjoW38MPHbbTAvXjvCAr8z4WEEp/logo.png",
+  "mint": "4T21XykRQ1vFyeDrCnjoW38MPHbbTAvXjvCAr8z4WEEp",
+  "name": "Qif0i1t0",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/4T21XykRQ1vFyeDrCnjoW38MPHbbTAvXjvCAr8z4WEEp/logo.png"
+      }
+    ]
+  },
+  "symbol": "QF0I1T"
+}

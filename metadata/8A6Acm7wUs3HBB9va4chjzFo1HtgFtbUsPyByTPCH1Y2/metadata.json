@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i35801 b3_3002_health",
+  "image": "/metadata/8A6Acm7wUs3HBB9va4chjzFo1HtgFtbUsPyByTPCH1Y2/logo.png",
+  "mint": "8A6Acm7wUs3HBB9va4chjzFo1HtgFtbUsPyByTPCH1Y2",
+  "name": "Qi07wblx",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/8A6Acm7wUs3HBB9va4chjzFo1HtgFtbUsPyByTPCH1Y2/logo.png"
+      }
+    ]
+  },
+  "symbol": "Q07WBL"
+}

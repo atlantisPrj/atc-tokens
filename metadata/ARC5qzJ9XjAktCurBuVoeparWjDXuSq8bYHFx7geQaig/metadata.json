@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i35801 b3_2019_goroutine",
+  "image": "/metadata/ARC5qzJ9XjAktCurBuVoeparWjDXuSq8bYHFx7geQaig/logo.png",
+  "mint": "ARC5qzJ9XjAktCurBuVoeparWjDXuSq8bYHFx7geQaig",
+  "name": "Qihar4n5",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/ARC5qzJ9XjAktCurBuVoeparWjDXuSq8bYHFx7geQaig/logo.png"
+      }
+    ]
+  },
+  "symbol": "QHAR4N"
+}

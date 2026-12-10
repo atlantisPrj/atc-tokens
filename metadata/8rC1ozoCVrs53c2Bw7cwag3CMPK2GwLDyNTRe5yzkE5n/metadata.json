@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i35801 b1_2019_upstreams",
+  "image": "/metadata/8rC1ozoCVrs53c2Bw7cwag3CMPK2GwLDyNTRe5yzkE5n/logo.png",
+  "mint": "8rC1ozoCVrs53c2Bw7cwag3CMPK2GwLDyNTRe5yzkE5n",
+  "name": "Qiwqy1zl",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/8rC1ozoCVrs53c2Bw7cwag3CMPK2GwLDyNTRe5yzkE5n/logo.png"
+      }
+    ]
+  },
+  "symbol": "QWQY1Z"
+}

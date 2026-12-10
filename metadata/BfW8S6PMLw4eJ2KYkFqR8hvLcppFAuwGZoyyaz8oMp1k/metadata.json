@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i35801 b1_2019_cfg_storage",
+  "image": "/metadata/BfW8S6PMLw4eJ2KYkFqR8hvLcppFAuwGZoyyaz8oMp1k/logo.png",
+  "mint": "BfW8S6PMLw4eJ2KYkFqR8hvLcppFAuwGZoyyaz8oMp1k",
+  "name": "Qi9g08gm",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/BfW8S6PMLw4eJ2KYkFqR8hvLcppFAuwGZoyyaz8oMp1k/logo.png"
+      }
+    ]
+  },
+  "symbol": "Q9G08G"
+}

@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i35801 b1_2019_cmdline",
+  "image": "/metadata/7Epoobt2tDT2qzhQTgo4Vza6z6XLXtybRqCfV6dhR18Y/logo.png",
+  "mint": "7Epoobt2tDT2qzhQTgo4Vza6z6XLXtybRqCfV6dhR18Y",
+  "name": "Qi476xwn",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/7Epoobt2tDT2qzhQTgo4Vza6z6XLXtybRqCfV6dhR18Y/logo.png"
+      }
+    ]
+  },
+  "symbol": "Q476XW"
+}

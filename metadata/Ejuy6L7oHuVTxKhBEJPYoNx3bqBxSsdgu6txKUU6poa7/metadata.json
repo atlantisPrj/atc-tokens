@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i35801 b4_2019_mutex",
+  "image": "/metadata/Ejuy6L7oHuVTxKhBEJPYoNx3bqBxSsdgu6txKUU6poa7/logo.png",
+  "mint": "Ejuy6L7oHuVTxKhBEJPYoNx3bqBxSsdgu6txKUU6poa7",
+  "name": "Qig4lu0b",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/Ejuy6L7oHuVTxKhBEJPYoNx3bqBxSsdgu6txKUU6poa7/logo.png"
+      }
+    ]
+  },
+  "symbol": "QG4LU0"
+}

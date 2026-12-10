@@ -1,0 +1,3561 @@
+goroutine 7180736 [running]:
+runtime/pprof.writeGoroutineStacks({0x7e3a683b7f50, 0xc002d0f308})
+	runtime/pprof/pprof.go:743 +0x6a
+runtime/pprof.writeGoroutine({0x7e3a683b7f50?, 0xc002d0f308?}, 0x41caf8?)
+	runtime/pprof/pprof.go:732 +0x25
+runtime/pprof.(*Profile).WriteTo(0x2869cc0?, {0x7e3a683b7f50?, 0xc002d0f308?}, 0xc?)
+	runtime/pprof/pprof.go:369 +0x14b
+net/http/pprof.handler.ServeHTTP({0xc000f1b901, 0x9}, {0x1c9c0f8, 0xc002d0f308}, 0xc000643440)
+	net/http/pprof/pprof.go:267 +0x52f
+net/http/pprof.Index({0x1c9c0f8, 0xc002d0f308}, 0xc000643440?)
+	net/http/pprof/pprof.go:384 +0xde
+net/http.HandlerFunc.ServeHTTP(0x1c9c008?, {0x1c9c0f8?, 0xc002d0f308?}, 0x17cfae0?)
+	net/http/server.go:2171 +0x29
+github.com/caddyserver/caddy/v2.(*AdminConfig).newAdminHandler.func1.instrumentHandlerCounter.1({0x1c9c008?, 0xc000c1b6c0?}, 0xc000643440)
+	github.com/caddyserver/caddy/v2/metrics.go:46 +0x6f
+net/http.HandlerFunc.ServeHTTP(0xc00146b4e0?, {0x1c9c008?, 0xc000c1b6c0?}, 0x72de3f?)
+	net/http/server.go:2171 +0x29
+net/http.(*ServeMux).ServeHTTP(0xc00146b450?, {0x1c9c008, 0xc000c1b6c0}, 0xc000643440)
+	net/http/server.go:2688 +0x1ad
+github.com/caddyserver/caddy/v2.adminHandler.serveHTTP({0xc00146b450, 0x0, 0x1, {0xc0008c4588, 0x3, 0x3}, 0x0}, {0x1c9c008, 0xc000c1b6c0}, 0xc000643440)
+	github.com/caddyserver/caddy/v2/admin.go:791 +0x55f
+github.com/caddyserver/caddy/v2.adminHandler.ServeHTTP({0xc00146b450, 0x0, 0x1, {0xc0008c4588, 0x3, 0x3}, 0x0}, {0x1c9c008, 0xc000c1b6c0}, 0xc000643440)
+	github.com/caddyserver/caddy/v2/admin.go:743 +0x7ea
+net/http.serverHandler.ServeHTTP({0xc003425920?}, {0x1c9c008?, 0xc000c1b6c0?}, 0x6?)
+	net/http/server.go:3142 +0x8e
+net/http.(*conn).serve(0xc0006457a0, {0x1c9e810, 0xc0005fe360})
+	net/http/server.go:2044 +0x5e8
+created by net/http.(*Server).Serve in goroutine 167084
+	net/http/server.go:3290 +0x4b4
+
+goroutine 1 [select (no cases), 1119 minutes]:
+github.com/caddyserver/caddy/v2/cmd.cmdRun({0x0?})
+	github.com/caddyserver/caddy/v2/cmd/commandfuncs.go:274 +0xa5c
+github.com/caddyserver/caddy/v2/cmd.caddyCmdToCoral.func1(0xc000160500?, {0x1926242?, 0x4?, 0x1926222?})
+	github.com/caddyserver/caddy/v2/cmd/cobra.go:115 +0x26
+github.com/spf13/cobra.(*Command).execute(0xc000286608, {0xc0005691d0, 0x3, 0x3})
+	github.com/spf13/cobra/command.go:983 +0xaca
+github.com/spf13/cobra.(*Command).ExecuteC(0x288e5a0)
+	github.com/spf13/cobra/command.go:1115 +0x3ff
+github.com/spf13/cobra.(*Command).Execute(...)
+	github.com/spf13/cobra/command.go:1039
+github.com/caddyserver/caddy/v2/cmd.Main()
+	github.com/caddyserver/caddy/v2/cmd/main.go:64 +0x5b
+main.main()
+	github.com/caddyserver/caddy/v2/cmd/caddy/main.go:39 +0xf
+
+goroutine 44 [select, 1119 minutes]:
+github.com/caddyserver/certmagic.(*RingBufferRateLimiter).permit(0xc00013ce10)
+	github.com/caddyserver/certmagic/ratelimiter.go:216 +0x86
+github.com/caddyserver/certmagic.(*RingBufferRateLimiter).loop(0xc00013ce10)
+	github.com/caddyserver/certmagic/ratelimiter.go:89 +0x8b
+created by github.com/caddyserver/certmagic.NewRateLimiter in goroutine 1
+	github.com/caddyserver/certmagic/ratelimiter.go:45 +0x13c
+
+goroutine 60 [chan receive, 1119 minutes]:
+github.com/caddyserver/caddy/v2.trapSignalsCrossPlatform.func1()
+	github.com/caddyserver/caddy/v2/sigtrap.go:43 +0xe5
+created by github.com/caddyserver/caddy/v2.trapSignalsCrossPlatform in goroutine 1
+	github.com/caddyserver/caddy/v2/sigtrap.go:38 +0x1a
+
+goroutine 61 [chan receive, 1119 minutes]:
+github.com/caddyserver/caddy/v2.trapSignalsPosix.func1()
+	github.com/caddyserver/caddy/v2/sigtrap_posix.go:35 +0x105
+created by github.com/caddyserver/caddy/v2.trapSignalsPosix in goroutine 1
+	github.com/caddyserver/caddy/v2/sigtrap_posix.go:31 +0x1a
+
+goroutine 45 [syscall, 1119 minutes]:
+os/signal.signal_recv()
+	runtime/sigqueue.go:152 +0x29
+os/signal.loop()
+	os/signal/signal_unix.go:23 +0x13
+created by os/signal.Notify.func1.1 in goroutine 60
+	os/signal/signal.go:151 +0x1f
+
+goroutine 7173201 [IO wait, 1 minutes]:
+internal/poll.runtime_pollWait(0x7e3a685f0cc0, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc001b92a80?, 0xc000e00000?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc001b92a80, {0xc000e00000, 0x240, 0x240})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc001b92a80, {0xc000e00000?, 0x7e3a6872b558?, 0xc001709f50?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc00013a0a0, {0xc000e00000?, 0xc002167390?, 0x4144a5?})
+	net/net.go:179 +0x45
+crypto/tls.(*atLeastReader).Read(0xc001709f50, {0xc000e00000?, 0xc000561880?, 0xc001709f50?})
+	crypto/tls/conn.go:806 +0x3b
+bytes.(*Buffer).ReadFrom(0xc0000050b0, {0x1c916a0, 0xc001709f50})
+	bytes/buffer.go:211 +0x98
+crypto/tls.(*Conn).readFromUntil(0xc000004e08, {0x1c8efa0, 0xc00013a0a0}, 0x0?)
+	crypto/tls/conn.go:828 +0xde
+crypto/tls.(*Conn).readRecordOrCCS(0xc000004e08, 0x0)
+	crypto/tls/conn.go:626 +0x3cf
+crypto/tls.(*Conn).readRecord(...)
+	crypto/tls/conn.go:588
+crypto/tls.(*Conn).readHandshakeBytes(0xc000004e08, 0x4)
+	crypto/tls/conn.go:1075 +0x51
+crypto/tls.(*Conn).readHandshake(0xc000004e08, {0x0, 0x0})
+	crypto/tls/conn.go:1086 +0x34
+crypto/tls.(*Conn).readClientHello(0xc000004e08, {0x1c9e848, 0xc002a02960})
+	crypto/tls/handshake_server.go:135 +0x3e
+crypto/tls.(*Conn).serverHandshake(0xc000004e08, {0x1c9e848, 0xc002a02960})
+	crypto/tls/handshake_server.go:42 +0x3a
+crypto/tls.(*Conn).handshakeContext(0xc000004e08, {0x1c9e810, 0xc000880360})
+	crypto/tls/conn.go:1553 +0x3cb
+crypto/tls.(*Conn).HandshakeContext(...)
+	crypto/tls/conn.go:1493
+net/http.(*conn).serve(0xc001834870, {0x1c9e810, 0xc00069b0e0})
+	net/http/server.go:1926 +0xe85
+created by net/http.(*Server).Serve in goroutine 167304
+	net/http/server.go:3290 +0x4b4
+
+goroutine 7045793 [IO wait, 3 minutes]:
+internal/poll.runtime_pollWait(0x7e3ab0453c70, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc001c40280?, 0xc000e00480?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc001c40280, {0xc000e00480, 0x240, 0x240})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc001c40280, {0xc000e00480?, 0x7e3a60fc1d08?, 0xc0008c5518?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc001b14008, {0xc000e00480?, 0xc000ca5788?, 0x41447b?})
+	net/net.go:179 +0x45
+crypto/tls.(*atLeastReader).Read(0xc0008c5518, {0xc000e00480?, 0x0?, 0xc0008c5518?})
+	crypto/tls/conn.go:806 +0x3b
+bytes.(*Buffer).ReadFrom(0xc000b0e630, {0x1c916a0, 0xc0008c5518})
+	bytes/buffer.go:211 +0x98
+crypto/tls.(*Conn).readFromUntil(0xc000b0e388, {0x1c8efa0, 0xc001b14008}, 0xc000ca57d0?)
+	crypto/tls/conn.go:828 +0xde
+crypto/tls.(*Conn).readRecordOrCCS(0xc000b0e388, 0x0)
+	crypto/tls/conn.go:626 +0x3cf
+crypto/tls.(*Conn).readRecord(...)
+	crypto/tls/conn.go:588
+crypto/tls.(*Conn).Read(0xc000b0e388, {0xc001222000, 0x1000, 0x2911940?})
+	crypto/tls/conn.go:1370 +0x156
+net/http.(*connReader).Read(0xc002081800, {0xc001222000, 0x1000, 0x1000})
+	net/http/server.go:789 +0x14b
+bufio.(*Reader).fill(0xc0034231a0)
+	bufio/bufio.go:110 +0x103
+bufio.(*Reader).Peek(0xc0034231a0, 0x4)
+	bufio/bufio.go:148 +0x53
+net/http.(*conn).serve(0xc001ade360, {0x1c9e810, 0xc00069b0e0})
+	net/http/server.go:2079 +0x749
+created by net/http.(*Server).Serve in goroutine 167304
+	net/http/server.go:3290 +0x4b4
+
+goroutine 7173063 [IO wait, 1 minutes]:
+internal/poll.runtime_pollWait(0x7e3a683aa370, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc001b93a80?, 0xc000863000?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc001b93a80, {0xc000863000, 0x1000, 0x1000})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc001b93a80, {0xc000863000?, 0x0?, 0xc000602e00?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc000ee2148, {0xc000863000?, 0x0?, 0xc00087c000?})
+	net/net.go:179 +0x45
+net/http.(*persistConn).Read(0xc000f41e60, {0xc000863000?, 0xc000e28d20?, 0xc0025e4d38?})
+	net/http/transport.go:1977 +0x4a
+bufio.(*Reader).fill(0xc00285c2a0)
+	bufio/bufio.go:110 +0x103
+bufio.(*Reader).Peek(0xc00285c2a0, 0x1)
+	bufio/bufio.go:148 +0x53
+net/http.(*persistConn).readLoop(0xc000f41e60)
+	net/http/transport.go:2141 +0x1b9
+created by net/http.(*Transport).dialConn in goroutine 7173091
+	net/http/transport.go:1799 +0x152f
+
+goroutine 102 [IO wait, 1 minutes]:
+internal/poll.runtime_pollWait(0x7e3a68764510, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc000376280?, 0xc000952600?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).ReadFromInet6(0xc000376280, {0xc000952600, 0x5ac, 0x5ac}, 0xc00081bc00)
+	internal/poll/fd_unix.go:274 +0x21c
+net.(*netFD).readFromInet6(0xc000376280, {0xc000952600?, 0xc002a00058?, 0x11?}, 0x30?)
+	net/fd_posix.go:72 +0x25
+net.(*UDPConn).readFrom(0xc001dd1e00?, {0xc000952600?, 0x0?, 0xc001dd1e00?}, 0xc001dd1e00)
+	net/udpsock_posix.go:59 +0x76
+net.(*UDPConn).readFromUDP(0xc000148688, {0xc000952600?, 0x0?, 0x0?}, 0xc00081bd70?)
+	net/udpsock.go:149 +0x30
+net.(*UDPConn).ReadFrom(0xc000148688, {0xc000952600, 0x5ac, 0x5ac})
+	net/udpsock.go:158 +0x4a
+github.com/quic-go/quic-go.(*basicConn).ReadPacket(0xc0006627b0)
+	github.com/quic-go/quic-go/sys_conn.go:95 +0xa7
+github.com/quic-go/quic-go.(*Transport).listen(0xc0002fb770, {0x1ca3bf8, 0xc0006627b0})
+	github.com/quic-go/quic-go/transport.go:311 +0x149
+created by github.com/quic-go/quic-go.(*Transport).init.func1 in goroutine 1
+	github.com/quic-go/quic-go/transport.go:215 +0x38c
+
+goroutine 103 [select, 1119 minutes]:
+github.com/quic-go/quic-go.(*Transport).runSendQueue(0xc0002fb770)
+	github.com/quic-go/quic-go/transport.go:240 +0x107
+created by github.com/quic-go/quic-go.(*Transport).init.func1 in goroutine 1
+	github.com/quic-go/quic-go/transport.go:216 +0x3c8
+
+goroutine 104 [select, 1 minutes]:
+github.com/quic-go/quic-go.(*baseServer).run(0xc000160300)
+	github.com/quic-go/quic-go/server.go:271 +0x129
+created by github.com/quic-go/quic-go.newServer in goroutine 1
+	github.com/quic-go/quic-go/server.go:257 +0x416
+
+goroutine 105 [select, 54 minutes]:
+github.com/quic-go/quic-go.(*baseServer).runSendQueue(0xc000160300)
+	github.com/quic-go/quic-go/server.go:284 +0x107
+created by github.com/quic-go/quic-go.newServer in goroutine 1
+	github.com/quic-go/quic-go/server.go:258 +0x456
+
+goroutine 167284 [select]:
+github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*metricsUpstreamsHealthyUpdater).Init.func1()
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/metrics.go:59 +0xca
+created by github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*metricsUpstreamsHealthyUpdater).Init in goroutine 167078
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/metrics.go:46 +0x4f
+
+goroutine 7181240 [select]:
+net/http.(*persistConn).writeLoop(0xc0007d6b40)
+	net/http/transport.go:2458 +0xf0
+created by net/http.(*Transport).dialConn in goroutine 7179704
+	net/http/transport.go:1800 +0x1585
+
+goroutine 7181178 [select]:
+net/http.(*persistConn).writeLoop(0xc0017d4120)
+	net/http/transport.go:2458 +0xf0
+created by net/http.(*Transport).dialConn in goroutine 7181093
+	net/http/transport.go:1800 +0x1585
+
+goroutine 167288 [select]:
+github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*metricsUpstreamsHealthyUpdater).Init.func1()
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/metrics.go:59 +0xca
+created by github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*metricsUpstreamsHealthyUpdater).Init in goroutine 167078
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/metrics.go:46 +0x4f
+
+goroutine 7172509 [select, 1 minutes]:
+net/http.(*http2serverConn).serve(0xc000a356c0)
+	net/http/h2_bundle.go:4754 +0x897
+net/http.(*http2Server).ServeConn(0xc001e30a50, {0x1ca6cf8, 0xc001220008}, 0xc001bafb30)
+	net/http/h2_bundle.go:4342 +0xbad
+net/http.http2ConfigureServer.func1(0xc0002fbc20, 0xc001220008, {0x1c8f6c0, 0xc0000ec6a0})
+	net/http/h2_bundle.go:4132 +0x125
+net/http.(*conn).serve(0xc000c24000, {0x1c9e810, 0xc00069b0e0})
+	net/http/server.go:1952 +0x12f3
+created by net/http.(*Server).Serve in goroutine 167304
+	net/http/server.go:3290 +0x4b4
+
+goroutine 7169269 [select, 2 minutes]:
+net/http.(*http2serverConn).serve(0xc000b38820)
+	net/http/h2_bundle.go:4754 +0x897
+net/http.(*http2Server).ServeConn(0xc001e30a50, {0x1ca6cf8, 0xc000a94708}, 0xc000bafb30)
+	net/http/h2_bundle.go:4342 +0xbad
+net/http.http2ConfigureServer.func1(0xc0002fbc20, 0xc000a94708, {0x1c8f6c0, 0xc000535ec0})
+	net/http/h2_bundle.go:4132 +0x125
+net/http.(*conn).serve(0xc00292a750, {0x1c9e810, 0xc00069b0e0})
+	net/http/server.go:1952 +0x12f3
+created by net/http.(*Server).Serve in goroutine 167304
+	net/http/server.go:3290 +0x4b4
+
+goroutine 7181666 [IO wait]:
+internal/poll.runtime_pollWait(0x7e3a60e43578, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc000c39b80?, 0xc00102a000?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc000c39b80, {0xc00102a000, 0x1000, 0x1000})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc000c39b80, {0xc00102a000?, 0x414825?, 0x18?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc000148780, {0xc00102a000?, 0xc000a3bcf8?, 0x41447b?})
+	net/net.go:179 +0x45
+net/http.(*persistConn).Read(0xc002966480, {0xc00102a000?, 0x40bc25?, 0x60?})
+	net/http/transport.go:1977 +0x4a
+bufio.(*Reader).fill(0xc001ba8000)
+	bufio/bufio.go:110 +0x103
+bufio.(*Reader).Peek(0xc001ba8000, 0x1)
+	bufio/bufio.go:148 +0x53
+net/http.(*persistConn).readLoop(0xc002966480)
+	net/http/transport.go:2141 +0x1b9
+created by net/http.(*Transport).dialConn in goroutine 7181620
+	net/http/transport.go:1799 +0x152f
+
+goroutine 7181604 [IO wait]:
+internal/poll.runtime_pollWait(0x7e3a60142288, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc000cc1d80?, 0xc001004000?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc000cc1d80, {0xc001004000, 0x1000, 0x1000})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc000cc1d80, {0xc001004000?, 0x0?, 0xc000a00c40?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc000148708, {0xc001004000?, 0x0?, 0xc000ccf500?})
+	net/net.go:179 +0x45
+net/http.(*persistConn).Read(0xc0007b86c0, {0xc001004000?, 0xc001cabaa0?, 0xc001879d38?})
+	net/http/transport.go:1977 +0x4a
+bufio.(*Reader).fill(0xc002faede0)
+	bufio/bufio.go:110 +0x103
+bufio.(*Reader).Peek(0xc002faede0, 0x1)
+	bufio/bufio.go:148 +0x53
+net/http.(*persistConn).readLoop(0xc0007b86c0)
+	net/http/transport.go:2141 +0x1b9
+created by net/http.(*Transport).dialConn in goroutine 7181589
+	net/http/transport.go:1799 +0x152f
+
+goroutine 7164244 [IO wait, 2 minutes]:
+internal/poll.runtime_pollWait(0x7e3a684c16e0, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc0023a4e80?, 0xc000803200?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc0023a4e80, {0xc000803200, 0x240, 0x240})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc0023a4e80, {0xc000803200?, 0x7e3a684f14f8?, 0xc002a1ef48?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc0014dc0a0, {0xc000803200?, 0xc00198d390?, 0x41447b?})
+	net/net.go:179 +0x45
+crypto/tls.(*atLeastReader).Read(0xc002a1ef48, {0xc000803200?, 0x0?, 0xc002a1ef48?})
+	crypto/tls/conn.go:806 +0x3b
+bytes.(*Buffer).ReadFrom(0xc000b9cd30, {0x1c916a0, 0xc002a1ef48})
+	bytes/buffer.go:211 +0x98
+crypto/tls.(*Conn).readFromUntil(0xc000b9ca88, {0x1c8efa0, 0xc0014dc0a0}, 0x0?)
+	crypto/tls/conn.go:828 +0xde
+crypto/tls.(*Conn).readRecordOrCCS(0xc000b9ca88, 0x0)
+	crypto/tls/conn.go:626 +0x3cf
+crypto/tls.(*Conn).readRecord(...)
+	crypto/tls/conn.go:588
+crypto/tls.(*Conn).readHandshakeBytes(0xc000b9ca88, 0x4)
+	crypto/tls/conn.go:1075 +0x51
+crypto/tls.(*Conn).readHandshake(0xc000b9ca88, {0x0, 0x0})
+	crypto/tls/conn.go:1086 +0x34
+crypto/tls.(*Conn).readClientHello(0xc000b9ca88, {0x1c9e848, 0xc00066b630})
+	crypto/tls/handshake_server.go:135 +0x3e
+crypto/tls.(*Conn).serverHandshake(0xc000b9ca88, {0x1c9e848, 0xc00066b630})
+	crypto/tls/handshake_server.go:42 +0x3a
+crypto/tls.(*Conn).handshakeContext(0xc000b9ca88, {0x1c9e810, 0xc003425e90})
+	crypto/tls/conn.go:1553 +0x3cb
+crypto/tls.(*Conn).HandshakeContext(...)
+	crypto/tls/conn.go:1493
+net/http.(*conn).serve(0xc00137cea0, {0x1c9e810, 0xc00069b0e0})
+	net/http/server.go:1926 +0xe85
+created by net/http.(*Server).Serve in goroutine 167304
+	net/http/server.go:3290 +0x4b4
+
+goroutine 462 [select, 355 minutes]:
+github.com/caddyserver/certmagic.(*RingBufferRateLimiter).permit(0xc001214640)
+	github.com/caddyserver/certmagic/ratelimiter.go:216 +0x86
+github.com/caddyserver/certmagic.(*RingBufferRateLimiter).loop(0xc001214640)
+	github.com/caddyserver/certmagic/ratelimiter.go:103 +0x1a5
+created by github.com/caddyserver/certmagic.NewRateLimiter in goroutine 156
+	github.com/caddyserver/certmagic/ratelimiter.go:45 +0x13c
+
+goroutine 167292 [select]:
+github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*metricsUpstreamsHealthyUpdater).Init.func1()
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/metrics.go:59 +0xca
+created by github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*metricsUpstreamsHealthyUpdater).Init in goroutine 167078
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/metrics.go:46 +0x4f
+
+goroutine 7181270 [IO wait]:
+internal/poll.runtime_pollWait(0x7e3a682e38e8, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc0015a8280?, 0xc002983000?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc0015a8280, {0xc002983000, 0x1000, 0x1000})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc0015a8280, {0xc002983000?, 0x0?, 0xc000dac8c0?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc000ed2058, {0xc002983000?, 0xc00055eb00?, 0xc000ae1a40?})
+	net/net.go:179 +0x45
+net/http.(*persistConn).Read(0xc0017ff680, {0xc002983000?, 0xc00157c480?, 0xc0017f2d38?})
+	net/http/transport.go:1977 +0x4a
+bufio.(*Reader).fill(0xc003814fc0)
+	bufio/bufio.go:110 +0x103
+bufio.(*Reader).Peek(0xc003814fc0, 0x1)
+	bufio/bufio.go:148 +0x53
+net/http.(*persistConn).readLoop(0xc0017ff680)
+	net/http/transport.go:2141 +0x1b9
+created by net/http.(*Transport).dialConn in goroutine 7179370
+	net/http/transport.go:1799 +0x152f
+
+goroutine 167293 [select]:
+github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*metricsUpstreamsHealthyUpdater).Init.func1()
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/metrics.go:59 +0xca
+created by github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*metricsUpstreamsHealthyUpdater).Init in goroutine 167078
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/metrics.go:46 +0x4f
+
+goroutine 7181384 [select]:
+net/http.(*persistConn).writeLoop(0xc0027847e0)
+	net/http/transport.go:2458 +0xf0
+created by net/http.(*Transport).dialConn in goroutine 7181203
+	net/http/transport.go:1800 +0x1585
+
+goroutine 7171107 [IO wait, 1 minutes]:
+internal/poll.runtime_pollWait(0x7e3a68317c98, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc0015a9a00?, 0xc001bca480?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc0015a9a00, {0xc001bca480, 0x240, 0x240})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc0015a9a00, {0xc001bca480?, 0x7e3a685f7a60?, 0xc002d05890?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc001c34048, {0xc001bca480?, 0xc002627a58?, 0x41447b?})
+	net/net.go:179 +0x45
+crypto/tls.(*atLeastReader).Read(0xc002d05890, {0xc001bca480?, 0x0?, 0xc002d05890?})
+	crypto/tls/conn.go:806 +0x3b
+bytes.(*Buffer).ReadFrom(0xc001fa17b0, {0x1c916a0, 0xc002d05890})
+	bytes/buffer.go:211 +0x98
+crypto/tls.(*Conn).readFromUntil(0xc001fa1508, {0x1c8efa0, 0xc001c34048}, 0xc002627aa0?)
+	crypto/tls/conn.go:828 +0xde
+crypto/tls.(*Conn).readRecordOrCCS(0xc001fa1508, 0x0)
+	crypto/tls/conn.go:626 +0x3cf
+crypto/tls.(*Conn).readRecord(...)
+	crypto/tls/conn.go:588
+crypto/tls.(*Conn).Read(0xc001fa1508, {0xc0005e7700, 0x9, 0x455e65?})
+	crypto/tls/conn.go:1370 +0x156
+io.ReadAtLeast({0x7e3a6839f880, 0xc001fa1508}, {0xc0005e7700, 0x9, 0x9}, 0x9)
+	io/io.go:335 +0x90
+io.ReadFull(...)
+	io/io.go:354
+net/http.http2readFrameHeader({0xc0005e7700, 0x9, 0x0?}, {0x7e3a6839f880?, 0xc001fa1508?})
+	net/http/h2_bundle.go:1638 +0x65
+net/http.(*http2Framer).ReadFrame(0xc0005e76c0)
+	net/http/h2_bundle.go:1902 +0x85
+net/http.(*http2serverConn).readFrames(0xc000a35ba0)
+	net/http/h2_bundle.go:4634 +0x87
+created by net/http.(*http2serverConn).serve in goroutine 7171087
+	net/http/h2_bundle.go:4746 +0x56a
+
+goroutine 7150756 [IO wait, 4 minutes]:
+internal/poll.runtime_pollWait(0x7e3a6830cc10, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc002117980?, 0xc0017df800?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc002117980, {0xc0017df800, 0x800, 0x800})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc002117980, {0xc0017df800?, 0x7e3a6829ef08?, 0xc001e270c8?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc002780078, {0xc0017df800?, 0xc001532a58?, 0x41447b?})
+	net/net.go:179 +0x45
+crypto/tls.(*atLeastReader).Read(0xc001e270c8, {0xc0017df800?, 0x0?, 0xc001e270c8?})
+	crypto/tls/conn.go:806 +0x3b
+bytes.(*Buffer).ReadFrom(0xc000a95eb0, {0x1c916a0, 0xc001e270c8})
+	bytes/buffer.go:211 +0x98
+crypto/tls.(*Conn).readFromUntil(0xc000a95c08, {0x1c8efa0, 0xc002780078}, 0xc001532aa0?)
+	crypto/tls/conn.go:828 +0xde
+crypto/tls.(*Conn).readRecordOrCCS(0xc000a95c08, 0x0)
+	crypto/tls/conn.go:626 +0x3cf
+crypto/tls.(*Conn).readRecord(...)
+	crypto/tls/conn.go:588
+crypto/tls.(*Conn).Read(0xc000a95c08, {0xc001a2bb60, 0x9, 0x455946?})
+	crypto/tls/conn.go:1370 +0x156
+io.ReadAtLeast({0x7e3a6839f880, 0xc000a95c08}, {0xc001a2bb60, 0x9, 0x9}, 0x9)
+	io/io.go:335 +0x90
+io.ReadFull(...)
+	io/io.go:354
+net/http.http2readFrameHeader({0xc001a2bb60, 0x9, 0x0?}, {0x7e3a6839f880?, 0xc000a95c08?})
+	net/http/h2_bundle.go:1638 +0x65
+net/http.(*http2Framer).ReadFrame(0xc001a2bb20)
+	net/http/h2_bundle.go:1902 +0x85
+net/http.(*http2serverConn).readFrames(0xc000a34b60)
+	net/http/h2_bundle.go:4634 +0x87
+created by net/http.(*http2serverConn).serve in goroutine 7150748
+	net/http/h2_bundle.go:4746 +0x56a
+
+goroutine 259947 [select]:
+net/http.(*http2serverConn).serve(0xc00060f040)
+	net/http/h2_bundle.go:4754 +0x897
+net/http.(*http2Server).ServeConn(0xc001e30a50, {0x1ca6cf8, 0xc001026008}, 0xc0028bdb30)
+	net/http/h2_bundle.go:4342 +0xbad
+net/http.http2ConfigureServer.func1(0xc0002fbc20, 0xc001026008, {0x1c8f6c0, 0xc001f344c0})
+	net/http/h2_bundle.go:4132 +0x125
+net/http.(*conn).serve(0xc001e7aea0, {0x1c9e810, 0xc00069b0e0})
+	net/http/server.go:1952 +0x12f3
+created by net/http.(*Server).Serve in goroutine 167304
+	net/http/server.go:3290 +0x4b4
+
+goroutine 7149607 [select, 5 minutes]:
+net/http.(*http2serverConn).serve(0xc0009251e0)
+	net/http/h2_bundle.go:4754 +0x897
+net/http.(*http2Server).ServeConn(0xc001e30a50, {0x1ca6cf8, 0xc000b0fc08}, 0xc0013e1b30)
+	net/http/h2_bundle.go:4342 +0xbad
+net/http.http2ConfigureServer.func1(0xc0002fbc20, 0xc000b0fc08, {0x1c8f6c0, 0xc001aa7d80})
+	net/http/h2_bundle.go:4132 +0x125
+net/http.(*conn).serve(0xc002586240, {0x1c9e810, 0xc00069b0e0})
+	net/http/server.go:1952 +0x12f3
+created by net/http.(*Server).Serve in goroutine 167304
+	net/http/server.go:3290 +0x4b4
+
+goroutine 167300 [select]:
+github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*metricsUpstreamsHealthyUpdater).Init.func1()
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/metrics.go:59 +0xca
+created by github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*metricsUpstreamsHealthyUpdater).Init in goroutine 167078
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/metrics.go:46 +0x4f
+
+goroutine 7181273 [IO wait]:
+internal/poll.runtime_pollWait(0x7e3a68467c18, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc002298200?, 0xc002987000?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc002298200, {0xc002987000, 0x1000, 0x1000})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc002298200, {0xc002987000?, 0x0?, 0xc001122380?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc000ed2068, {0xc002987000?, 0x0?, 0xc000df4e00?})
+	net/net.go:179 +0x45
+net/http.(*persistConn).Read(0xc0029619e0, {0xc002987000?, 0xc00157c5a0?, 0xc00320ad38?})
+	net/http/transport.go:1977 +0x4a
+bufio.(*Reader).fill(0xc003815080)
+	bufio/bufio.go:110 +0x103
+bufio.(*Reader).Peek(0xc003815080, 0x1)
+	bufio/bufio.go:148 +0x53
+net/http.(*persistConn).readLoop(0xc0029619e0)
+	net/http/transport.go:2141 +0x1b9
+created by net/http.(*Transport).dialConn in goroutine 7178926
+	net/http/transport.go:1799 +0x152f
+
+goroutine 7181596 [select]:
+net/http.(*persistConn).writeLoop(0xc000666480)
+	net/http/transport.go:2458 +0xf0
+created by net/http.(*Transport).dialConn in goroutine 7181510
+	net/http/transport.go:1800 +0x1585
+
+goroutine 7181722 [select]:
+net/http.(*persistConn).roundTrip(0xc002b8dd40, 0xc000b09bc0)
+	net/http/transport.go:2689 +0x979
+net/http.(*Transport).roundTrip(0xc0001c7900, 0xc001881680)
+	net/http/transport.go:608 +0x79a
+net/http.(*Transport).RoundTrip(...)
+	net/http/roundtrip.go:17
+github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*HTTPTransport).RoundTrip(0xc00057da40, 0xc001881680)
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/httptransport.go:314 +0x13a
+github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*Handler).reverseProxy(0xc000925a00, {0x1c9bfa8, 0xc001c34220}, 0xc001881320, 0xc0018810e0, 0xc00139b1a0, {0xc00221b680, {0x19249f2, 0x3}, {0xc00174f458, ...}, ...}, ...)
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/reverseproxy.go:809 +0x5fc
+github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*Handler).proxyLoopIteration(0xc000925a00, 0xc001881320, 0xc0018810e0, {0x1c9bfa8, 0xc001c34220}, {0x0, 0x0}, {0xc2be99e79a577f2b, 0x3d165d624a8e, 0x2911940}, ...)
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/reverseproxy.go:570 +0xe4e
+github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*Handler).ServeHTTP(0xc000925a00, {0x1c9bfa8, 0xc001c34220}, 0xc0018810e0, {0x1c92580, 0x1a4f9c8})
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/reverseproxy.go:478 +0x3d3
+github.com/caddyserver/caddy/v2/modules/caddyhttp.wrapMiddleware.func1.1({0x1c9bfa8?, 0xc001c34220?}, 0x0?)
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:290 +0x3a
+github.com/caddyserver/caddy/v2/modules/caddyhttp.HandlerFunc.ServeHTTP(0x0?, {0x1c9bfa8?, 0xc001c34220?}, 0x0?)
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyhttp.go:58 +0x29
+github.com/caddyserver/caddy/v2/modules/caddyhttp/headers.Handler.ServeHTTP({0x0?, 0xc001a1f980?}, {0x1c9bfa8, 0xc001c34220}, 0xc0018810e0, {0x1c92580, 0xc00295c8a0})
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/headers/headers.go:110 +0x2cb
+github.com/caddyserver/caddy/v2/modules/caddyhttp.wrapMiddleware.func1.1({0x1c9bfa8?, 0xc001c34220?}, 0xc002993860?)
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:290 +0x3a
+github.com/caddyserver/caddy/v2/modules/caddyhttp.HandlerFunc.ServeHTTP(0x1c92580?, {0x1c9bfa8?, 0xc001c34220?}, 0xc0018810e0?)
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyhttp.go:58 +0x29
+github.com/caddyserver/caddy/v2/modules/caddyhttp.RouteList.Compile.wrapRoute.func1.1({0x1c9bfa8, 0xc001c34220}, 0xc0018810e0)
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:259 +0x325
+github.com/caddyserver/caddy/v2/modules/caddyhttp.HandlerFunc.ServeHTTP(0xc002901ef0?, {0x1c9bfa8?, 0xc001c34220?}, 0x1c92580?)
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyhttp.go:58 +0x29
+github.com/caddyserver/caddy/v2/modules/caddyhttp.(*Subroute).ServeHTTP(0xc002788f80, {0x1c9bfa8, 0xc001c34220}, 0xc0018810e0, {0x1c92580, 0x1a4f9c8})
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/subroute.go:74 +0x67
+github.com/caddyserver/caddy/v2/modules/caddyhttp.wrapMiddleware.func1.1({0x1c9bfa8?, 0xc001c34220?}, 0xc002788f80?)
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:290 +0x3a
+github.com/caddyserver/caddy/v2/modules/caddyhttp.HandlerFunc.ServeHTTP(0x1c92580?, {0x1c9bfa8?, 0xc001c34220?}, 0xc0018810e0?)
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyhttp.go:58 +0x29
+github.com/caddyserver/caddy/v2/modules/caddyhttp.RouteList.Compile.wrapRoute.func1.1({0x1c9bfa8, 0xc001c34220}, 0xc0018810e0)
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:259 +0x325
+github.com/caddyserver/caddy/v2/modules/caddyhttp.HandlerFunc.ServeHTTP(0x1c9e810?, {0x1c9bfa8?, 0xc001c34220?}, 0xe?)
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyhttp.go:58 +0x29
+github.com/caddyserver/caddy/v2/modules/caddyhttp.RouteList.Compile.wrapRoute.func1.1({0x1c9bfa8, 0xc001c34220}, 0xc0018810e0)
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:227 +0x244
+github.com/caddyserver/caddy/v2/modules/caddyhttp.HandlerFunc.ServeHTTP(0x1c9e810?, {0x1c9bfa8?, 0xc001c34220?}, 0xe?)
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyhttp.go:58 +0x29
+github.com/caddyserver/caddy/v2/modules/caddyhttp.RouteList.Compile.wrapRoute.func1.1({0x1c9bfa8, 0xc001c34220}, 0xc0018810e0)
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:227 +0x244
+github.com/caddyserver/caddy/v2/modules/caddyhttp.HandlerFunc.ServeHTTP(0x1c9e810?, {0x1c9bfa8?, 0xc001c34220?}, 0xe?)
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyhttp.go:58 +0x29
+github.com/caddyserver/caddy/v2/modules/caddyhttp.RouteList.Compile.wrapRoute.func1.1({0x1c9bfa8, 0xc001c34220}, 0xc0018810e0)
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:227 +0x244
+github.com/caddyserver/caddy/v2/modules/caddyhttp.HandlerFunc.ServeHTTP(0x1c9e810?, {0x1c9bfa8?, 0xc001c34220?}, 0xe?)
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyhttp.go:58 +0x29
+github.com/caddyserver/caddy/v2/modules/caddyhttp.RouteList.Compile.wrapRoute.func1.1({0x1c9bfa8, 0xc001c34220}, 0xc0018810e0)
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:227 +0x244
+github.com/caddyserver/caddy/v2/modules/caddyhttp.HandlerFunc.ServeHTTP(0x1c9e810?, {0x1c9bfa8?, 0xc001c34220?}, 0xe?)
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyhttp.go:58 +0x29
+github.com/caddyserver/caddy/v2/modules/caddyhttp.RouteList.Compile.wrapRoute.func1.1({0x1c9bfa8, 0xc001c34220}, 0xc0018810e0)
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:227 +0x244
+github.com/caddyserver/caddy/v2/modules/caddyhttp.HandlerFunc.ServeHTTP(0x1c9e810?, {0x1c9bfa8?, 0xc001c34220?}, 0xe?)
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyhttp.go:58 +0x29
+github.com/caddyserver/caddy/v2/modules/caddyhttp.RouteList.Compile.wrapRoute.func1.1({0x1c9bfa8, 0xc001c34220}, 0xc0018810e0)
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:227 +0x244
+github.com/caddyserver/caddy/v2/modules/caddyhttp.HandlerFunc.ServeHTTP(0x1c9e810?, {0x1c9bfa8?, 0xc001c34220?}, 0xe?)
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyhttp.go:58 +0x29
+github.com/caddyserver/caddy/v2/modules/caddyhttp.RouteList.Compile.wrapRoute.func1.1({0x1c9bfa8, 0xc001c34220}, 0xc0018810e0)
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/routes.go:227 +0x244
+github.com/caddyserver/caddy/v2/modules/caddyhttp.HandlerFunc.ServeHTTP(0x14?, {0x1c9bfa8?, 0xc001c34220?}, 0x18?)
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyhttp.go:58 +0x29
+github.com/caddyserver/caddy/v2/modules/caddyhttp.(*Server).enforcementHandler(0x414825?, {0x1c9bfa8?, 0xc001c34220?}, 0xc00182b588?, {0x1c92580?, 0xc001d1c940?})
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/server.go:373 +0x24b
+github.com/caddyserver/caddy/v2/modules/caddyhttp.(*App).Provision.(*Server).wrapPrimaryRoute.func1({0x1c9bfa8?, 0xc001c34220?}, 0x4de64f?)
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/server.go:349 +0x35
+github.com/caddyserver/caddy/v2/modules/caddyhttp.HandlerFunc.ServeHTTP(0xc00146bad0?, {0x1c9bfa8?, 0xc001c34220?}, 0xc0018810e0?)
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyhttp.go:58 +0x29
+github.com/caddyserver/caddy/v2/modules/caddyhttp.(*Server).ServeHTTP(0xc0004f4788, {0x1c9bfa8, 0xc001c34220}, 0xc0018810e0)
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/server.go:285 +0x9e2
+net/http.serverHandler.ServeHTTP({0xc0019a4540?}, {0x1c9bfa8?, 0xc001c34220?}, 0xc001f65d60?)
+	net/http/server.go:3142 +0x8e
+net/http.initALPNRequest.ServeHTTP({{0x1c9e810?, 0xc00236bc50?}, 0xc001842008?, {0xc0002fbc20?}}, {0x1c9bfa8, 0xc001c34220}, 0xc001880ea0)
+	net/http/server.go:3750 +0x231
+net/http.(*http2serverConn).runHandler(0x44b71d?, 0xc001f65fd0?, 0x7c8f65?, 0xc0026078c0?)
+	net/http/h2_bundle.go:6184 +0xbb
+created by net/http.(*http2serverConn).scheduleHandler in goroutine 7181685
+	net/http/h2_bundle.go:6119 +0x21d
+
+goroutine 44239 [chan receive, 1111 minutes]:
+gopkg.in/natefinch/lumberjack%2ev2.(*Logger).millRun(...)
+	gopkg.in/natefinch/lumberjack.v2/lumberjack.go:379
+created by gopkg.in/natefinch/lumberjack%2ev2.(*Logger).mill.func1 in goroutine 44237
+	gopkg.in/natefinch/lumberjack.v2/lumberjack.go:390 +0x96
+
+goroutine 7168927 [select, 2 minutes]:
+net/http.(*http2serverConn).serve(0xc000b381a0)
+	net/http/h2_bundle.go:4754 +0x897
+net/http.(*http2Server).ServeConn(0xc001e30a50, {0x1ca6cf8, 0xc000b0ee08}, 0xc001ccfb30)
+	net/http/h2_bundle.go:4342 +0xbad
+net/http.http2ConfigureServer.func1(0xc0002fbc20, 0xc000b0ee08, {0x1c8f6c0, 0xc002803f20})
+	net/http/h2_bundle.go:4132 +0x125
+net/http.(*conn).serve(0xc000975680, {0x1c9e810, 0xc00069b0e0})
+	net/http/server.go:1952 +0x12f3
+created by net/http.(*Server).Serve in goroutine 167304
+	net/http/server.go:3290 +0x4b4
+
+goroutine 7181466 [IO wait]:
+internal/poll.runtime_pollWait(0x7e3a686fe718, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc001be5880?, 0xc001b0fb00?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc001be5880, {0xc001b0fb00, 0x240, 0x240})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc001be5880, {0xc001b0fb00?, 0x7e3a686de148?, 0xc00031dda0?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc001c34088, {0xc001b0fb00?, 0xc000f6b340?, 0x41447b?})
+	net/net.go:179 +0x45
+crypto/tls.(*atLeastReader).Read(0xc00031dda0, {0xc001b0fb00?, 0x0?, 0xc00031dda0?})
+	crypto/tls/conn.go:806 +0x3b
+bytes.(*Buffer).ReadFrom(0xc000c9f0b0, {0x1c916a0, 0xc00031dda0})
+	bytes/buffer.go:211 +0x98
+crypto/tls.(*Conn).readFromUntil(0xc000c9ee08, {0x1c8efa0, 0xc001c34088}, 0xc000f6b388?)
+	crypto/tls/conn.go:828 +0xde
+crypto/tls.(*Conn).readRecordOrCCS(0xc000c9ee08, 0x0)
+	crypto/tls/conn.go:626 +0x3cf
+crypto/tls.(*Conn).readRecord(...)
+	crypto/tls/conn.go:588
+crypto/tls.(*Conn).Read(0xc000c9ee08, {0xc000a74000, 0x1000, 0xc001581808?})
+	crypto/tls/conn.go:1370 +0x156
+net/http.(*connReader).Read(0xc001dd09c0, {0xc000a74000, 0x1000, 0x1000})
+	net/http/server.go:789 +0x14b
+bufio.(*Reader).fill(0xc0024c7680)
+	bufio/bufio.go:110 +0x103
+bufio.(*Reader).ReadSlice(0xc0024c7680, 0xa)
+	bufio/bufio.go:376 +0x29
+bufio.(*Reader).ReadLine(0xc0024c7680)
+	bufio/bufio.go:405 +0x25
+net/textproto.(*Reader).readLineSlice(0xc00069a0c0, 0xffffffffffffffff)
+	net/textproto/reader.go:63 +0xa5
+net/textproto.(*Reader).ReadLine(...)
+	net/textproto/reader.go:43
+net/http.readRequest(0xc0024c7680)
+	net/http/request.go:1059 +0xb5
+net/http.(*conn).readRequest(0xc000c24ab0, {0x1c9e848, 0xc000886b40})
+	net/http/server.go:1004 +0x248
+net/http.(*conn).serve(0xc000c24ab0, {0x1c9e810, 0xc00069b0e0})
+	net/http/server.go:1969 +0x339
+created by net/http.(*Server).Serve in goroutine 167304
+	net/http/server.go:3290 +0x4b4
+
+goroutine 7181519 [IO wait]:
+internal/poll.runtime_pollWait(0x7e3a6830c738, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc001ded200?, 0xc000c7e000?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc001ded200, {0xc000c7e000, 0x1000, 0x1000})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc001ded200, {0xc000c7e000?, 0x0?, 0xc001123180?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc001b88108, {0xc000c7e000?, 0x0?, 0xc0028a3c00?})
+	net/net.go:179 +0x45
+net/http.(*persistConn).Read(0xc0007b9d40, {0xc000c7e000?, 0xc001cabe00?, 0xc003160d38?})
+	net/http/transport.go:1977 +0x4a
+bufio.(*Reader).fill(0xc0018bb920)
+	bufio/bufio.go:110 +0x103
+bufio.(*Reader).Peek(0xc0018bb920, 0x1)
+	bufio/bufio.go:148 +0x53
+net/http.(*persistConn).readLoop(0xc0007b9d40)
+	net/http/transport.go:2141 +0x1b9
+created by net/http.(*Transport).dialConn in goroutine 7181593
+	net/http/transport.go:1799 +0x152f
+
+goroutine 3323879 [IO wait, 616 minutes]:
+internal/poll.runtime_pollWait(0x7e3a6831f270, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc001b35000?, 0xc001bca240?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc001b35000, {0xc001bca240, 0x240, 0x240})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc001b35000, {0xc001bca240?, 0x7e3a684f6118?, 0xc0012fabd0?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc001ac21d8, {0xc001bca240?, 0xc001fb3390?, 0x41447b?})
+	net/net.go:179 +0x45
+crypto/tls.(*atLeastReader).Read(0xc0012fabd0, {0xc001bca240?, 0x0?, 0xc0012fabd0?})
+	crypto/tls/conn.go:806 +0x3b
+bytes.(*Buffer).ReadFrom(0xc00133e9b0, {0x1c916a0, 0xc0012fabd0})
+	bytes/buffer.go:211 +0x98
+crypto/tls.(*Conn).readFromUntil(0xc00133e708, {0x1c8efa0, 0xc001ac21d8}, 0xc001b85bc0?)
+	crypto/tls/conn.go:828 +0xde
+crypto/tls.(*Conn).readRecordOrCCS(0xc00133e708, 0x0)
+	crypto/tls/conn.go:626 +0x3cf
+crypto/tls.(*Conn).readRecord(...)
+	crypto/tls/conn.go:588
+crypto/tls.(*Conn).readHandshakeBytes(0xc00133e708, 0x4)
+	crypto/tls/conn.go:1075 +0x51
+crypto/tls.(*Conn).readHandshake(0xc00133e708, {0x0, 0x0})
+	crypto/tls/conn.go:1086 +0x34
+crypto/tls.(*Conn).readClientHello(0xc00133e708, {0x1c9e848, 0xc001ea7360})
+	crypto/tls/handshake_server.go:135 +0x3e
+crypto/tls.(*Conn).serverHandshake(0xc00133e708, {0x1c9e848, 0xc001ea7360})
+	crypto/tls/handshake_server.go:42 +0x3a
+crypto/tls.(*Conn).handshakeContext(0xc00133e708, {0x1c9e810, 0xc0031567b0})
+	crypto/tls/conn.go:1553 +0x3cb
+crypto/tls.(*Conn).HandshakeContext(...)
+	crypto/tls/conn.go:1493
+net/http.(*conn).serve(0xc001ac5560, {0x1c9e810, 0xc00069b0e0})
+	net/http/server.go:1926 +0xe85
+created by net/http.(*Server).Serve in goroutine 167304
+	net/http/server.go:3290 +0x4b4
+
+goroutine 7181306 [IO wait]:
+internal/poll.runtime_pollWait(0x7e3a683a06a8, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc0017dcd80?, 0xc00294a000?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc0017dcd80, {0xc00294a000, 0x1000, 0x1000})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc0017dcd80, {0xc00294a000?, 0x0?, 0xc0011236c0?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc00013a338, {0xc00294a000?, 0x0?, 0xc0014acc40?})
+	net/net.go:179 +0x45
+net/http.(*persistConn).Read(0xc001c24ea0, {0xc00294a000?, 0xc00067c3c0?, 0xc003163d38?})
+	net/http/transport.go:1977 +0x4a
+bufio.(*Reader).fill(0xc002b9aae0)
+	bufio/bufio.go:110 +0x103
+bufio.(*Reader).Peek(0xc002b9aae0, 0x1)
+	bufio/bufio.go:148 +0x53
+net/http.(*persistConn).readLoop(0xc001c24ea0)
+	net/http/transport.go:2141 +0x1b9
+created by net/http.(*Transport).dialConn in goroutine 7181173
+	net/http/transport.go:1799 +0x152f
+
+goroutine 7172367 [IO wait, 1 minutes]:
+internal/poll.runtime_pollWait(0x7e3a684c17d8, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc002eb4500?, 0xc000712d80?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc002eb4500, {0xc000712d80, 0x240, 0x240})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc002eb4500, {0xc000712d80?, 0x7e3a60ebac88?, 0xc001024780?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc0007820b0, {0xc000712d80?, 0xc00170da58?, 0x41447b?})
+	net/net.go:179 +0x45
+crypto/tls.(*atLeastReader).Read(0xc001024780, {0xc000712d80?, 0x0?, 0xc001024780?})
+	crypto/tls/conn.go:806 +0x3b
+bytes.(*Buffer).ReadFrom(0xc001f27430, {0x1c916a0, 0xc001024780})
+	bytes/buffer.go:211 +0x98
+crypto/tls.(*Conn).readFromUntil(0xc001f27188, {0x1c8efa0, 0xc0007820b0}, 0xc00170daa0?)
+	crypto/tls/conn.go:828 +0xde
+crypto/tls.(*Conn).readRecordOrCCS(0xc001f27188, 0x0)
+	crypto/tls/conn.go:626 +0x3cf
+crypto/tls.(*Conn).readRecord(...)
+	crypto/tls/conn.go:588
+crypto/tls.(*Conn).Read(0xc001f27188, {0xc000610200, 0x9, 0x455946?})
+	crypto/tls/conn.go:1370 +0x156
+io.ReadAtLeast({0x7e3a6839f880, 0xc001f27188}, {0xc000610200, 0x9, 0x9}, 0x9)
+	io/io.go:335 +0x90
+io.ReadFull(...)
+	io/io.go:354
+net/http.http2readFrameHeader({0xc000610200, 0x9, 0x0?}, {0x7e3a6839f880?, 0xc001f27188?})
+	net/http/h2_bundle.go:1638 +0x65
+net/http.(*http2Framer).ReadFrame(0xc0006101c0)
+	net/http/h2_bundle.go:1902 +0x85
+net/http.(*http2serverConn).readFrames(0xc002018ea0)
+	net/http/h2_bundle.go:4634 +0x87
+created by net/http.(*http2serverConn).serve in goroutine 7172490
+	net/http/h2_bundle.go:4746 +0x56a
+
+goroutine 167296 [select]:
+github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*metricsUpstreamsHealthyUpdater).Init.func1()
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/metrics.go:59 +0xca
+created by github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*metricsUpstreamsHealthyUpdater).Init in goroutine 167078
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/metrics.go:46 +0x4f
+
+goroutine 7108156 [IO wait, 3 minutes]:
+internal/poll.runtime_pollWait(0x7e3a60f3f280, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc00165e580?, 0xc00245b800?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc00165e580, {0xc00245b800, 0x800, 0x800})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc00165e580, {0xc00245b800?, 0x7e3a68565658?, 0xc0011b3d88?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc0014b0218, {0xc00245b800?, 0xc0009d3a58?, 0x41447b?})
+	net/net.go:179 +0x45
+crypto/tls.(*atLeastReader).Read(0xc0011b3d88, {0xc00245b800?, 0x0?, 0xc0011b3d88?})
+	crypto/tls/conn.go:806 +0x3b
+bytes.(*Buffer).ReadFrom(0xc000e7d7b0, {0x1c916a0, 0xc0011b3d88})
+	bytes/buffer.go:211 +0x98
+crypto/tls.(*Conn).readFromUntil(0xc000e7d508, {0x1c8efa0, 0xc0014b0218}, 0xc0009d3aa0?)
+	crypto/tls/conn.go:828 +0xde
+crypto/tls.(*Conn).readRecordOrCCS(0xc000e7d508, 0x0)
+	crypto/tls/conn.go:626 +0x3cf
+crypto/tls.(*Conn).readRecord(...)
+	crypto/tls/conn.go:588
+crypto/tls.(*Conn).Read(0xc000e7d508, {0xc0002d0900, 0x9, 0x455946?})
+	crypto/tls/conn.go:1370 +0x156
+io.ReadAtLeast({0x7e3a6839f880, 0xc000e7d508}, {0xc0002d0900, 0x9, 0x9}, 0x9)
+	io/io.go:335 +0x90
+io.ReadFull(...)
+	io/io.go:354
+net/http.http2readFrameHeader({0xc0002d0900, 0x9, 0x0?}, {0x7e3a6839f880?, 0xc000e7d508?})
+	net/http/h2_bundle.go:1638 +0x65
+net/http.(*http2Framer).ReadFrame(0xc0002d08c0)
+	net/http/h2_bundle.go:1902 +0x85
+net/http.(*http2serverConn).readFrames(0xc0001a0680)
+	net/http/h2_bundle.go:4634 +0x87
+created by net/http.(*http2serverConn).serve in goroutine 7108141
+	net/http/h2_bundle.go:4746 +0x56a
+
+goroutine 167291 [select]:
+github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*metricsUpstreamsHealthyUpdater).Init.func1()
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/metrics.go:59 +0xca
+created by github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*metricsUpstreamsHealthyUpdater).Init in goroutine 167078
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/metrics.go:46 +0x4f
+
+goroutine 7173067 [select, 1 minutes]:
+net/http.(*persistConn).writeLoop(0xc001416360)
+	net/http/transport.go:2458 +0xf0
+created by net/http.(*Transport).dialConn in goroutine 7172988
+	net/http/transport.go:1800 +0x1585
+
+goroutine 7108141 [select, 3 minutes]:
+net/http.(*http2serverConn).serve(0xc0001a0680)
+	net/http/h2_bundle.go:4754 +0x897
+net/http.(*http2Server).ServeConn(0xc001e30a50, {0x1ca6cf8, 0xc000e7d508}, 0xc00143fb30)
+	net/http/h2_bundle.go:4342 +0xbad
+net/http.http2ConfigureServer.func1(0xc0002fbc20, 0xc000e7d508, {0x1c8f6c0, 0xc001793320})
+	net/http/h2_bundle.go:4132 +0x125
+net/http.(*conn).serve(0xc0020687e0, {0x1c9e810, 0xc00069b0e0})
+	net/http/server.go:1952 +0x12f3
+created by net/http.(*Server).Serve in goroutine 167304
+	net/http/server.go:3290 +0x4b4
+
+goroutine 7181239 [IO wait]:
+internal/poll.runtime_pollWait(0x7e3a6830c548, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc000241800?, 0xc002928000?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc000241800, {0xc002928000, 0x1000, 0x1000})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc000241800, {0xc002928000?, 0x0?, 0xc0018d4700?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc00013a1b0, {0xc002928000?, 0x0?, 0xc001426a80?})
+	net/net.go:179 +0x45
+net/http.(*persistConn).Read(0xc0007d6b40, {0xc002928000?, 0xc001ec9920?, 0xc0022d0d38?})
+	net/http/transport.go:1977 +0x4a
+bufio.(*Reader).fill(0xc002b9a2a0)
+	bufio/bufio.go:110 +0x103
+bufio.(*Reader).Peek(0xc002b9a2a0, 0x1)
+	bufio/bufio.go:148 +0x53
+net/http.(*persistConn).readLoop(0xc0007d6b40)
+	net/http/transport.go:2141 +0x1b9
+created by net/http.(*Transport).dialConn in goroutine 7179704
+	net/http/transport.go:1799 +0x152f
+
+goroutine 167086 [select, 5 minutes]:
+github.com/caddyserver/certmagic.(*Cache).maintainAssets(0xc00137b030, 0x0)
+	github.com/caddyserver/certmagic/maintain.go:65 +0x2d9
+created by github.com/caddyserver/certmagic.NewCache in goroutine 167078
+	github.com/caddyserver/certmagic/cache.go:126 +0x1f6
+
+goroutine 167301 [select]:
+github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*metricsUpstreamsHealthyUpdater).Init.func1()
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/metrics.go:59 +0xca
+created by github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*metricsUpstreamsHealthyUpdater).Init in goroutine 167078
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/metrics.go:46 +0x4f
+
+goroutine 7181383 [IO wait]:
+internal/poll.runtime_pollWait(0x7e3a60f3f378, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc002298580?, 0xc0029c5000?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc002298580, {0xc0029c5000, 0x1000, 0x1000})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc002298580, {0xc0029c5000?, 0x0?, 0xc001627dc0?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc000ed2190, {0xc0029c5000?, 0x0?, 0xc00191a8c0?})
+	net/net.go:179 +0x45
+net/http.(*persistConn).Read(0xc0027847e0, {0xc0029c5000?, 0xc00157d680?, 0xc00262cd38?})
+	net/http/transport.go:1977 +0x4a
+bufio.(*Reader).fill(0xc003815e00)
+	bufio/bufio.go:110 +0x103
+bufio.(*Reader).Peek(0xc003815e00, 0x1)
+	bufio/bufio.go:148 +0x53
+net/http.(*persistConn).readLoop(0xc0027847e0)
+	net/http/transport.go:2141 +0x1b9
+created by net/http.(*Transport).dialConn in goroutine 7181203
+	net/http/transport.go:1799 +0x152f
+
+goroutine 7181647 [IO wait]:
+internal/poll.runtime_pollWait(0x7e3a684c1018, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc000c39880?, 0xc001132000?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc000c39880, {0xc001132000, 0x1000, 0x1000})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc000c39880, {0xc001132000?, 0x414825?, 0x18?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc001b88160, {0xc001132000?, 0xc0022e0cf8?, 0x41447b?})
+	net/net.go:179 +0x45
+net/http.(*persistConn).Read(0xc00150cb40, {0xc001132000?, 0x40bc25?, 0x60?})
+	net/http/transport.go:1977 +0x4a
+bufio.(*Reader).fill(0xc001d9a480)
+	bufio/bufio.go:110 +0x103
+bufio.(*Reader).Peek(0xc001d9a480, 0x1)
+	bufio/bufio.go:148 +0x53
+net/http.(*persistConn).readLoop(0xc00150cb40)
+	net/http/transport.go:2141 +0x1b9
+created by net/http.(*Transport).dialConn in goroutine 7181583
+	net/http/transport.go:1799 +0x152f
+
+goroutine 7155522 [IO wait]:
+internal/poll.runtime_pollWait(0x7e3a60f3f188, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc002522200?, 0xc00148c000?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc002522200, {0xc00148c000, 0x1000, 0x1000})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc002522200, {0xc00148c000?, 0xc002960fc0?, 0x2911940?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc0001487d0, {0xc00148c000?, 0x2911940?, 0x2911940?})
+	net/net.go:179 +0x45
+github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*tcpRWTimeoutConn).Read(0xc00293e2e0?, {0xc00148c000?, 0x1000?, 0x1000?})
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/httptransport.go:552 +0x1bb
+net/http.(*persistConn).Read(0xc002960fc0, {0xc00148c000?, 0xc0012a1aa0?, 0xc002615d38?})
+	net/http/transport.go:1977 +0x4a
+bufio.(*Reader).fill(0xc0024bc900)
+	bufio/bufio.go:110 +0x103
+bufio.(*Reader).Peek(0xc0024bc900, 0x1)
+	bufio/bufio.go:148 +0x53
+net/http.(*persistConn).readLoop(0xc002960fc0)
+	net/http/transport.go:2141 +0x1b9
+created by net/http.(*Transport).dialConn in goroutine 7155498
+	net/http/transport.go:1799 +0x152f
+
+goroutine 167089 [select]:
+github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*metricsUpstreamsHealthyUpdater).Init.func1()
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/metrics.go:59 +0xca
+created by github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*metricsUpstreamsHealthyUpdater).Init in goroutine 167078
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/metrics.go:46 +0x4f
+
+goroutine 7181520 [select]:
+net/http.(*persistConn).writeLoop(0xc0007b9d40)
+	net/http/transport.go:2458 +0xf0
+created by net/http.(*Transport).dialConn in goroutine 7181593
+	net/http/transport.go:1800 +0x1585
+
+goroutine 7180405 [select]:
+net/http.(*persistConn).writeLoop(0xc001416fc0)
+	net/http/transport.go:2458 +0xf0
+created by net/http.(*Transport).dialConn in goroutine 7180340
+	net/http/transport.go:1800 +0x1585
+
+goroutine 7181290 [select]:
+net/http.(*persistConn).writeLoop(0xc001c24480)
+	net/http/transport.go:2458 +0xf0
+created by net/http.(*Transport).dialConn in goroutine 7181171
+	net/http/transport.go:1800 +0x1585
+
+goroutine 7181380 [select]:
+net/http.(*persistConn).writeLoop(0xc0017ffc20)
+	net/http/transport.go:2458 +0xf0
+created by net/http.(*Transport).dialConn in goroutine 7179372
+	net/http/transport.go:1800 +0x1585
+
+goroutine 7173064 [select, 1 minutes]:
+net/http.(*persistConn).writeLoop(0xc000f41e60)
+	net/http/transport.go:2458 +0xf0
+created by net/http.(*Transport).dialConn in goroutine 7173091
+	net/http/transport.go:1800 +0x1585
+
+goroutine 167326 [select, 1095 minutes]:
+github.com/caddyserver/caddy/v2/modules/caddytls.(*TLS).keepStorageClean.func1()
+	github.com/caddyserver/caddy/v2/modules/caddytls/tls.go:458 +0x93
+created by github.com/caddyserver/caddy/v2/modules/caddytls.(*TLS).keepStorageClean in goroutine 167078
+	github.com/caddyserver/caddy/v2/modules/caddytls/tls.go:450 +0xe5
+
+goroutine 7179529 [IO wait]:
+internal/poll.runtime_pollWait(0x7e3a68467170, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc00127c500?, 0xc0009b6000?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc00127c500, {0xc0009b6000, 0x1000, 0x1000})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc00127c500, {0xc0009b6000?, 0x0?, 0xc00014e8c0?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc000ed2050, {0xc0009b6000?, 0xc001699d00?, 0xc001b22e00?})
+	net/net.go:179 +0x45
+net/http.(*persistConn).Read(0xc001881440, {0xc0009b6000?, 0xc000e28a20?, 0xc0023cbd38?})
+	net/http/transport.go:1977 +0x4a
+bufio.(*Reader).fill(0xc0026325a0)
+	bufio/bufio.go:110 +0x103
+bufio.(*Reader).Peek(0xc0026325a0, 0x1)
+	bufio/bufio.go:148 +0x53
+net/http.(*persistConn).readLoop(0xc001881440)
+	net/http/transport.go:2141 +0x1b9
+created by net/http.(*Transport).dialConn in goroutine 7176316
+	net/http/transport.go:1799 +0x152f
+
+goroutine 7180828 [select]:
+net/http.(*persistConn).writeLoop(0xc001dae5a0)
+	net/http/transport.go:2458 +0xf0
+created by net/http.(*Transport).dialConn in goroutine 7180782
+	net/http/transport.go:1800 +0x1585
+
+goroutine 167282 [select]:
+github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*metricsUpstreamsHealthyUpdater).Init.func1()
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/metrics.go:59 +0xca
+created by github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*metricsUpstreamsHealthyUpdater).Init in goroutine 167078
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/metrics.go:46 +0x4f
+
+goroutine 7181605 [select]:
+net/http.(*persistConn).writeLoop(0xc0007b86c0)
+	net/http/transport.go:2458 +0xf0
+created by net/http.(*Transport).dialConn in goroutine 7181589
+	net/http/transport.go:1800 +0x1585
+
+goroutine 7163969 [IO wait, 2 minutes]:
+internal/poll.runtime_pollWait(0x7e3a6037f1f8, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc0023a4a00?, 0xc001234000?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc0023a4a00, {0xc001234000, 0x240, 0x240})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc0023a4a00, {0xc001234000?, 0x7e3a684f14f8?, 0xc002a1eba0?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc0014dc088, {0xc001234000?, 0xc001ccb390?, 0x41447b?})
+	net/net.go:179 +0x45
+crypto/tls.(*atLeastReader).Read(0xc002a1eba0, {0xc001234000?, 0x0?, 0xc002a1eba0?})
+	crypto/tls/conn.go:806 +0x3b
+bytes.(*Buffer).ReadFrom(0xc000e05eb0, {0x1c916a0, 0xc002a1eba0})
+	bytes/buffer.go:211 +0x98
+crypto/tls.(*Conn).readFromUntil(0xc000e05c08, {0x1c8efa0, 0xc0014dc088}, 0x0?)
+	crypto/tls/conn.go:828 +0xde
+crypto/tls.(*Conn).readRecordOrCCS(0xc000e05c08, 0x0)
+	crypto/tls/conn.go:626 +0x3cf
+crypto/tls.(*Conn).readRecord(...)
+	crypto/tls/conn.go:588
+crypto/tls.(*Conn).readHandshakeBytes(0xc000e05c08, 0x4)
+	crypto/tls/conn.go:1075 +0x51
+crypto/tls.(*Conn).readHandshake(0xc000e05c08, {0x0, 0x0})
+	crypto/tls/conn.go:1086 +0x34
+crypto/tls.(*Conn).readClientHello(0xc000e05c08, {0x1c9e848, 0xc00066aeb0})
+	crypto/tls/handshake_server.go:135 +0x3e
+crypto/tls.(*Conn).serverHandshake(0xc000e05c08, {0x1c9e848, 0xc00066aeb0})
+	crypto/tls/handshake_server.go:42 +0x3a
+crypto/tls.(*Conn).handshakeContext(0xc000e05c08, {0x1c9e810, 0xc003425200})
+	crypto/tls/conn.go:1553 +0x3cb
+crypto/tls.(*Conn).HandshakeContext(...)
+	crypto/tls/conn.go:1493
+net/http.(*conn).serve(0xc00137cbd0, {0x1c9e810, 0xc00069b0e0})
+	net/http/server.go:1926 +0xe85
+created by net/http.(*Server).Serve in goroutine 167304
+	net/http/server.go:3290 +0x4b4
+
+goroutine 7167885 [IO wait, 2 minutes]:
+internal/poll.runtime_pollWait(0x7e3ab043f720, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc002298900?, 0xc001316000?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc002298900, {0xc001316000, 0x240, 0x240})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc002298900, {0xc001316000?, 0x7e3a604c0a48?, 0xc00294f380?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc000d0e150, {0xc001316000?, 0xc00264da58?, 0x41447b?})
+	net/net.go:179 +0x45
+crypto/tls.(*atLeastReader).Read(0xc00294f380, {0xc001316000?, 0x0?, 0xc00294f380?})
+	crypto/tls/conn.go:806 +0x3b
+bytes.(*Buffer).ReadFrom(0xc0012ef0b0, {0x1c916a0, 0xc00294f380})
+	bytes/buffer.go:211 +0x98
+crypto/tls.(*Conn).readFromUntil(0xc0012eee08, {0x1c8efa0, 0xc000d0e150}, 0xc00264daa0?)
+	crypto/tls/conn.go:828 +0xde
+crypto/tls.(*Conn).readRecordOrCCS(0xc0012eee08, 0x0)
+	crypto/tls/conn.go:626 +0x3cf
+crypto/tls.(*Conn).readRecord(...)
+	crypto/tls/conn.go:588
+crypto/tls.(*Conn).Read(0xc0012eee08, {0xc0007af0e0, 0x9, 0x455946?})
+	crypto/tls/conn.go:1370 +0x156
+io.ReadAtLeast({0x7e3a6839f880, 0xc0012eee08}, {0xc0007af0e0, 0x9, 0x9}, 0x9)
+	io/io.go:335 +0x90
+io.ReadFull(...)
+	io/io.go:354
+net/http.http2readFrameHeader({0xc0007af0e0, 0x9, 0x0?}, {0x7e3a6839f880?, 0xc0012eee08?})
+	net/http/h2_bundle.go:1638 +0x65
+net/http.(*http2Framer).ReadFrame(0xc0007af0a0)
+	net/http/h2_bundle.go:1902 +0x85
+net/http.(*http2serverConn).readFrames(0xc000a35040)
+	net/http/h2_bundle.go:4634 +0x87
+created by net/http.(*http2serverConn).serve in goroutine 7167926
+	net/http/h2_bundle.go:4746 +0x56a
+
+goroutine 7181667 [select]:
+net/http.(*persistConn).writeLoop(0xc002966480)
+	net/http/transport.go:2458 +0xf0
+created by net/http.(*Transport).dialConn in goroutine 7181620
+	net/http/transport.go:1800 +0x1585
+
+goroutine 7166823 [select, 2 minutes]:
+net/http.(*http2serverConn).serve(0xc000a34ea0)
+	net/http/h2_bundle.go:4754 +0x897
+net/http.(*http2Server).ServeConn(0xc001e30a50, {0x1ca6cf8, 0xc001328388}, 0xc0013abb30)
+	net/http/h2_bundle.go:4342 +0xbad
+net/http.http2ConfigureServer.func1(0xc0002fbc20, 0xc001328388, {0x1c8f6c0, 0xc00042bf40})
+	net/http/h2_bundle.go:4132 +0x125
+net/http.(*conn).serve(0xc0012f4360, {0x1c9e810, 0xc00069b0e0})
+	net/http/server.go:1952 +0x12f3
+created by net/http.(*Server).Serve in goroutine 167304
+	net/http/server.go:3290 +0x4b4
+
+goroutine 7181653 [select]:
+net/http.(*persistConn).writeLoop(0xc00150d9e0)
+	net/http/transport.go:2458 +0xf0
+created by net/http.(*Transport).dialConn in goroutine 7181618
+	net/http/transport.go:1800 +0x1585
+
+goroutine 7166791 [IO wait, 2 minutes]:
+internal/poll.runtime_pollWait(0x7e3a683176c8, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc000bd0300?, 0xc000b786c0?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc000bd0300, {0xc000b786c0, 0x240, 0x240})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc000bd0300, {0xc000b786c0?, 0x7e3a686f7cd0?, 0xc0024c2900?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc000d0e040, {0xc000b786c0?, 0xc001ec3a58?, 0x41447b?})
+	net/net.go:179 +0x45
+crypto/tls.(*atLeastReader).Read(0xc0024c2900, {0xc000b786c0?, 0x0?, 0xc0024c2900?})
+	crypto/tls/conn.go:806 +0x3b
+bytes.(*Buffer).ReadFrom(0xc001328630, {0x1c916a0, 0xc0024c2900})
+	bytes/buffer.go:211 +0x98
+crypto/tls.(*Conn).readFromUntil(0xc001328388, {0x1c8efa0, 0xc000d0e040}, 0xc001ec3aa0?)
+	crypto/tls/conn.go:828 +0xde
+crypto/tls.(*Conn).readRecordOrCCS(0xc001328388, 0x0)
+	crypto/tls/conn.go:626 +0x3cf
+crypto/tls.(*Conn).readRecord(...)
+	crypto/tls/conn.go:588
+crypto/tls.(*Conn).Read(0xc001328388, {0xc0006117e0, 0x9, 0x455e65?})
+	crypto/tls/conn.go:1370 +0x156
+io.ReadAtLeast({0x7e3a6839f880, 0xc001328388}, {0xc0006117e0, 0x9, 0x9}, 0x9)
+	io/io.go:335 +0x90
+io.ReadFull(...)
+	io/io.go:354
+net/http.http2readFrameHeader({0xc0006117e0, 0x9, 0x0?}, {0x7e3a6839f880?, 0xc001328388?})
+	net/http/h2_bundle.go:1638 +0x65
+net/http.(*http2Framer).ReadFrame(0xc0006117a0)
+	net/http/h2_bundle.go:1902 +0x85
+net/http.(*http2serverConn).readFrames(0xc000a34ea0)
+	net/http/h2_bundle.go:4634 +0x87
+created by net/http.(*http2serverConn).serve in goroutine 7166823
+	net/http/h2_bundle.go:4746 +0x56a
+
+goroutine 7179760 [select]:
+net/http.(*persistConn).writeLoop(0xc001d1e240)
+	net/http/transport.go:2458 +0xf0
+created by net/http.(*Transport).dialConn in goroutine 7175498
+	net/http/transport.go:1800 +0x1585
+
+goroutine 7181595 [IO wait]:
+internal/poll.runtime_pollWait(0x7e3a68468c90, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc002354280?, 0xc000fd2000?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc002354280, {0xc000fd2000, 0x1000, 0x1000})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc002354280, {0xc000fd2000?, 0x0?, 0xc00179ba40?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc001392140, {0xc000fd2000?, 0x0?, 0xc000ccf880?})
+	net/net.go:179 +0x45
+net/http.(*persistConn).Read(0xc000666480, {0xc000fd2000?, 0xc002101860?, 0xc00292dd38?})
+	net/http/transport.go:1977 +0x4a
+bufio.(*Reader).fill(0xc00293d440)
+	bufio/bufio.go:110 +0x103
+bufio.(*Reader).Peek(0xc00293d440, 0x1)
+	bufio/bufio.go:148 +0x53
+net/http.(*persistConn).readLoop(0xc000666480)
+	net/http/transport.go:2141 +0x1b9
+created by net/http.(*Transport).dialConn in goroutine 7181510
+	net/http/transport.go:1799 +0x152f
+
+goroutine 167285 [select]:
+github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*metricsUpstreamsHealthyUpdater).Init.func1()
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/metrics.go:59 +0xca
+created by github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*metricsUpstreamsHealthyUpdater).Init in goroutine 167078
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/metrics.go:46 +0x4f
+
+goroutine 167305 [IO wait]:
+internal/poll.runtime_pollWait(0x7e3a683a03c0, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0x11?, 0x1?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Accept(0xc002882480)
+	internal/poll/fd_unix.go:611 +0x2ac
+net.(*netFD).accept(0xc002882480)
+	net/fd_unix.go:172 +0x29
+net.(*TCPListener).accept(0xc001d1ca00)
+	net/tcpsock_posix.go:159 +0x1e
+net.(*TCPListener).Accept(0xc001d1ca00)
+	net/tcpsock.go:327 +0x30
+net/http.(*Server).Serve(0xc0002fbd10, {0x1c9bd68, 0xc001d1ca00})
+	net/http/server.go:3260 +0x33e
+created by github.com/caddyserver/caddy/v2/modules/caddyhttp.(*App).Start in goroutine 167078
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/app.go:462 +0x1aaf
+
+goroutine 167286 [select]:
+github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*metricsUpstreamsHealthyUpdater).Init.func1()
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/metrics.go:59 +0xca
+created by github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*metricsUpstreamsHealthyUpdater).Init in goroutine 167078
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/metrics.go:46 +0x4f
+
+goroutine 7181671 [IO wait]:
+internal/poll.runtime_pollWait(0x7e3a685f3098, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc002354600?, 0xc001030000?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc002354600, {0xc001030000, 0x1000, 0x1000})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc002354600, {0xc001030000?, 0x414825?, 0x18?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc0001487a8, {0xc001030000?, 0xc00253ecf8?, 0x41447b?})
+	net/net.go:179 +0x45
+net/http.(*persistConn).Read(0xc000667d40, {0xc001030000?, 0x40bc25?, 0x60?})
+	net/http/transport.go:1977 +0x4a
+bufio.(*Reader).fill(0xc001ba86c0)
+	bufio/bufio.go:110 +0x103
+bufio.(*Reader).Peek(0xc001ba86c0, 0x1)
+	bufio/bufio.go:148 +0x53
+net/http.(*persistConn).readLoop(0xc000667d40)
+	net/http/transport.go:2141 +0x1b9
+created by net/http.(*Transport).dialConn in goroutine 7181514
+	net/http/transport.go:1799 +0x152f
+
+goroutine 7170669 [IO wait, 1 minutes]:
+internal/poll.runtime_pollWait(0x7e3a683bb090, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc002299680?, 0xc000802b40?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc002299680, {0xc000802b40, 0x240, 0x240})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc002299680, {0xc000802b40?, 0x7e3a685f7a60?, 0xc002d04a68?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc001c340c0, {0xc000802b40?, 0xc003485a58?, 0x41447b?})
+	net/net.go:179 +0x45
+crypto/tls.(*atLeastReader).Read(0xc002d04a68, {0xc000802b40?, 0x0?, 0xc002d04a68?})
+	crypto/tls/conn.go:806 +0x3b
+bytes.(*Buffer).ReadFrom(0xc000e7c630, {0x1c916a0, 0xc002d04a68})
+	bytes/buffer.go:211 +0x98
+crypto/tls.(*Conn).readFromUntil(0xc000e7c388, {0x1c8efa0, 0xc001c340c0}, 0xc003485aa0?)
+	crypto/tls/conn.go:828 +0xde
+crypto/tls.(*Conn).readRecordOrCCS(0xc000e7c388, 0x0)
+	crypto/tls/conn.go:626 +0x3cf
+crypto/tls.(*Conn).readRecord(...)
+	crypto/tls/conn.go:588
+crypto/tls.(*Conn).Read(0xc000e7c388, {0xc002099e00, 0x9, 0x455946?})
+	crypto/tls/conn.go:1370 +0x156
+io.ReadAtLeast({0x7e3a6839f880, 0xc000e7c388}, {0xc002099e00, 0x9, 0x9}, 0x9)
+	io/io.go:335 +0x90
+io.ReadFull(...)
+	io/io.go:354
+net/http.http2readFrameHeader({0xc002099e00, 0x9, 0x0?}, {0x7e3a6839f880?, 0xc000e7c388?})
+	net/http/h2_bundle.go:1638 +0x65
+net/http.(*http2Framer).ReadFrame(0xc002099dc0)
+	net/http/h2_bundle.go:1902 +0x85
+net/http.(*http2serverConn).readFrames(0xc000a34000)
+	net/http/h2_bundle.go:4634 +0x87
+created by net/http.(*http2serverConn).serve in goroutine 7170697
+	net/http/h2_bundle.go:4746 +0x56a
+
+goroutine 165836 [sleep]:
+time.Sleep(0x12a05f200)
+	runtime/time.go:195 +0x115
+github.com/caddyserver/certmagic.keepLockfileFresh({0xc0007f0230, 0x4e})
+	github.com/caddyserver/certmagic/filestorage.go:282 +0x53
+created by github.com/caddyserver/certmagic.createLockfile in goroutine 167306
+	github.com/caddyserver/certmagic/filestorage.go:260 +0x6f
+
+goroutine 7174743 [IO wait, 1 minutes]:
+internal/poll.runtime_pollWait(0x7e3ab0452720, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc00127c800?, 0xc000ff9200?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc00127c800, {0xc000ff9200, 0x240, 0x240})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc00127c800, {0xc000ff9200?, 0x7e3a6829ef08?, 0xc001e26ab0?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc0007820e0, {0xc000ff9200?, 0xc002279a58?, 0x41447b?})
+	net/net.go:179 +0x45
+crypto/tls.(*atLeastReader).Read(0xc001e26ab0, {0xc000ff9200?, 0x0?, 0xc001e26ab0?})
+	crypto/tls/conn.go:806 +0x3b
+bytes.(*Buffer).ReadFrom(0xc000e05b30, {0x1c916a0, 0xc001e26ab0})
+	bytes/buffer.go:211 +0x98
+crypto/tls.(*Conn).readFromUntil(0xc000e05888, {0x1c8efa0, 0xc0007820e0}, 0xc002279aa0?)
+	crypto/tls/conn.go:828 +0xde
+crypto/tls.(*Conn).readRecordOrCCS(0xc000e05888, 0x0)
+	crypto/tls/conn.go:626 +0x3cf
+crypto/tls.(*Conn).readRecord(...)
+	crypto/tls/conn.go:588
+crypto/tls.(*Conn).Read(0xc000e05888, {0xc0015c2200, 0x9, 0x455e65?})
+	crypto/tls/conn.go:1370 +0x156
+io.ReadAtLeast({0x7e3a6839f880, 0xc000e05888}, {0xc0015c2200, 0x9, 0x9}, 0x9)
+	io/io.go:335 +0x90
+io.ReadFull(...)
+	io/io.go:354
+net/http.http2readFrameHeader({0xc0015c2200, 0x9, 0x0?}, {0x7e3a6839f880?, 0xc000e05888?})
+	net/http/h2_bundle.go:1638 +0x65
+net/http.(*http2Framer).ReadFrame(0xc0015c21c0)
+	net/http/h2_bundle.go:1902 +0x85
+net/http.(*http2serverConn).readFrames(0xc000b38ea0)
+	net/http/h2_bundle.go:4634 +0x87
+created by net/http.(*http2serverConn).serve in goroutine 7174761
+	net/http/h2_bundle.go:4746 +0x56a
+
+goroutine 7181680 [IO wait]:
+internal/poll.runtime_pollWait(0x7e3ab0452ee0, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc001814900?, 0xc003425931?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc001814900, {0xc003425931, 0x1, 0x1})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc001814900, {0xc003425931?, 0xc0026e7f48?, 0x477850?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc000a92080, {0xc003425931?, 0xc001fa0880?, 0xc002688158?})
+	net/net.go:179 +0x45
+net/http.(*connReader).backgroundRead(0xc003425920)
+	net/http/server.go:681 +0x37
+created by net/http.(*connReader).startBackgroundRead in goroutine 7180736
+	net/http/server.go:677 +0xba
+
+goroutine 7181672 [select]:
+net/http.(*persistConn).writeLoop(0xc000667d40)
+	net/http/transport.go:2458 +0xf0
+created by net/http.(*Transport).dialConn in goroutine 7181514
+	net/http/transport.go:1800 +0x1585
+
+goroutine 7181669 [select]:
+net/http.(*persistConn).writeLoop(0xc00018cfc0)
+	net/http/transport.go:2458 +0xf0
+created by net/http.(*Transport).dialConn in goroutine 7181597
+	net/http/transport.go:1800 +0x1585
+
+goroutine 7180387 [select]:
+net/http.(*persistConn).writeLoop(0xc002426a20)
+	net/http/transport.go:2458 +0xf0
+created by net/http.(*Transport).dialConn in goroutine 7180256
+	net/http/transport.go:1800 +0x1585
+
+goroutine 7168928 [IO wait, 2 minutes]:
+internal/poll.runtime_pollWait(0x7e3a682e2078, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc001be5a00?, 0xc000c166c0?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc001be5a00, {0xc000c166c0, 0x240, 0x240})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc001be5a00, {0xc000c166c0?, 0x7e3a6856a180?, 0xc001d85b90?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc000148850, {0xc000c166c0?, 0xc00182fa58?, 0x41447b?})
+	net/net.go:179 +0x45
+crypto/tls.(*atLeastReader).Read(0xc001d85b90, {0xc000c166c0?, 0x0?, 0xc001d85b90?})
+	crypto/tls/conn.go:806 +0x3b
+bytes.(*Buffer).ReadFrom(0xc000b0f0b0, {0x1c916a0, 0xc001d85b90})
+	bytes/buffer.go:211 +0x98
+crypto/tls.(*Conn).readFromUntil(0xc000b0ee08, {0x1c8efa0, 0xc000148850}, 0xc00182faa0?)
+	crypto/tls/conn.go:828 +0xde
+crypto/tls.(*Conn).readRecordOrCCS(0xc000b0ee08, 0x0)
+	crypto/tls/conn.go:626 +0x3cf
+crypto/tls.(*Conn).readRecord(...)
+	crypto/tls/conn.go:588
+crypto/tls.(*Conn).Read(0xc000b0ee08, {0xc000c1a900, 0x9, 0x455946?})
+	crypto/tls/conn.go:1370 +0x156
+io.ReadAtLeast({0x7e3a6839f880, 0xc000b0ee08}, {0xc000c1a900, 0x9, 0x9}, 0x9)
+	io/io.go:335 +0x90
+io.ReadFull(...)
+	io/io.go:354
+net/http.http2readFrameHeader({0xc000c1a900, 0x9, 0x0?}, {0x7e3a6839f880?, 0xc000b0ee08?})
+	net/http/h2_bundle.go:1638 +0x65
+net/http.(*http2Framer).ReadFrame(0xc000c1a8c0)
+	net/http/h2_bundle.go:1902 +0x85
+net/http.(*http2serverConn).readFrames(0xc000b381a0)
+	net/http/h2_bundle.go:4634 +0x87
+created by net/http.(*http2serverConn).serve in goroutine 7168927
+	net/http/h2_bundle.go:4746 +0x56a
+
+goroutine 7181177 [IO wait]:
+internal/poll.runtime_pollWait(0x7e3a60141bc0, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc001e6f880?, 0xc0026c5000?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc001e6f880, {0xc0026c5000, 0x1000, 0x1000})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc001e6f880, {0xc0026c5000?, 0x0?, 0xc001e65a40?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc00258e000, {0xc0026c5000?, 0x0?, 0xc001399880?})
+	net/net.go:179 +0x45
+net/http.(*persistConn).Read(0xc0017d4120, {0xc0026c5000?, 0xc00205a0c0?, 0xc0027bcd38?})
+	net/http/transport.go:1977 +0x4a
+bufio.(*Reader).fill(0xc0036e2180)
+	bufio/bufio.go:110 +0x103
+bufio.(*Reader).Peek(0xc0036e2180, 0x1)
+	bufio/bufio.go:148 +0x53
+net/http.(*persistConn).readLoop(0xc0017d4120)
+	net/http/transport.go:2141 +0x1b9
+created by net/http.(*Transport).dialConn in goroutine 7181093
+	net/http/transport.go:1799 +0x152f
+
+goroutine 167287 [select]:
+github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*metricsUpstreamsHealthyUpdater).Init.func1()
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/metrics.go:59 +0xca
+created by github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*metricsUpstreamsHealthyUpdater).Init in goroutine 167078
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/metrics.go:46 +0x4f
+
+goroutine 7180386 [IO wait]:
+internal/poll.runtime_pollWait(0x7e3a684c0a48, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc001bee700?, 0xc000ade000?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc001bee700, {0xc000ade000, 0x1000, 0x1000})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc001bee700, {0xc000ade000?, 0x0?, 0xc001b39c00?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc00097c128, {0xc000ade000?, 0xc00242af00?, 0xc00031b340?})
+	net/net.go:179 +0x45
+net/http.(*persistConn).Read(0xc002426a20, {0xc000ade000?, 0xc002787320?, 0xc002e1bd38?})
+	net/http/transport.go:1977 +0x4a
+bufio.(*Reader).fill(0xc001ecc1e0)
+	bufio/bufio.go:110 +0x103
+bufio.(*Reader).Peek(0xc001ecc1e0, 0x1)
+	bufio/bufio.go:148 +0x53
+net/http.(*persistConn).readLoop(0xc002426a20)
+	net/http/transport.go:2141 +0x1b9
+created by net/http.(*Transport).dialConn in goroutine 7180256
+	net/http/transport.go:1799 +0x152f
+
+goroutine 167302 [select]:
+github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*metricsUpstreamsHealthyUpdater).Init.func1()
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/metrics.go:59 +0xca
+created by github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*metricsUpstreamsHealthyUpdater).Init in goroutine 167078
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/metrics.go:46 +0x4f
+
+goroutine 7152433 [select, 4 minutes]:
+net/http.(*http2serverConn).serve(0xc000a351e0)
+	net/http/h2_bundle.go:4754 +0x897
+net/http.(*http2Server).ServeConn(0xc001e30a50, {0x1ca6cf8, 0xc000943888}, 0xc001609b30)
+	net/http/h2_bundle.go:4342 +0xbad
+net/http.http2ConfigureServer.func1(0xc0002fbc20, 0xc000943888, {0x1c8f6c0, 0xc000ca8420})
+	net/http/h2_bundle.go:4132 +0x125
+net/http.(*conn).serve(0xc00253ad80, {0x1c9e810, 0xc00069b0e0})
+	net/http/server.go:1952 +0x12f3
+created by net/http.(*Server).Serve in goroutine 167304
+	net/http/server.go:3290 +0x4b4
+
+goroutine 167299 [select]:
+github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*metricsUpstreamsHealthyUpdater).Init.func1()
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/metrics.go:59 +0xca
+created by github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*metricsUpstreamsHealthyUpdater).Init in goroutine 167078
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/metrics.go:46 +0x4f
+
+goroutine 7181363 [IO wait]:
+internal/poll.runtime_pollWait(0x7e3a685f06f0, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc00165e980?, 0xc001be6000?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc00165e980, {0xc001be6000, 0x1000, 0x1000})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc00165e980, {0xc001be6000?, 0x0?, 0xc0016a2000?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc0014dc020, {0xc001be6000?, 0xc0001a8800?, 0xc001780380?})
+	net/net.go:179 +0x45
+net/http.(*persistConn).Read(0xc001371320, {0xc001be6000?, 0xc001390ae0?, 0xc00227ad38?})
+	net/http/transport.go:1977 +0x4a
+bufio.(*Reader).fill(0xc003497680)
+	bufio/bufio.go:110 +0x103
+bufio.(*Reader).Peek(0xc003497680, 0x1)
+	bufio/bufio.go:148 +0x53
+net/http.(*persistConn).readLoop(0xc001371320)
+	net/http/transport.go:2141 +0x1b9
+created by net/http.(*Transport).dialConn in goroutine 7181112
+	net/http/transport.go:1799 +0x152f
+
+goroutine 167297 [select]:
+github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*metricsUpstreamsHealthyUpdater).Init.func1()
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/metrics.go:59 +0xca
+created by github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*metricsUpstreamsHealthyUpdater).Init in goroutine 167078
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/metrics.go:46 +0x4f
+
+goroutine 7171662 [select, 1 minutes]:
+net/http.(*http2serverConn).serve(0xc002018b60)
+	net/http/h2_bundle.go:4754 +0x897
+net/http.(*http2Server).ServeConn(0xc001e30a50, {0x1ca6cf8, 0xc001aaaa88}, 0xc001bb7b30)
+	net/http/h2_bundle.go:4342 +0xbad
+net/http.http2ConfigureServer.func1(0xc0002fbc20, 0xc001aaaa88, {0x1c8f6c0, 0xc0006f7c80})
+	net/http/h2_bundle.go:4132 +0x125
+net/http.(*conn).serve(0xc000a61c20, {0x1c9e810, 0xc00069b0e0})
+	net/http/server.go:1952 +0x12f3
+created by net/http.(*Server).Serve in goroutine 167304
+	net/http/server.go:3290 +0x4b4
+
+goroutine 7181274 [select]:
+net/http.(*persistConn).writeLoop(0xc0029619e0)
+	net/http/transport.go:2458 +0xf0
+created by net/http.(*Transport).dialConn in goroutine 7178926
+	net/http/transport.go:1800 +0x1585
+
+goroutine 7173169 [IO wait, 1 minutes]:
+internal/poll.runtime_pollWait(0x7e3a60142478, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc002298f80?, 0xc000eb7b00?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc002298f80, {0xc000eb7b00, 0x240, 0x240})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc002298f80, {0xc000eb7b00?, 0x7e3a6829ef08?, 0xc001e27308?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc002780030, {0xc000eb7b00?, 0xc000eeba58?, 0x41447b?})
+	net/net.go:179 +0x45
+crypto/tls.(*atLeastReader).Read(0xc001e27308, {0xc000eb7b00?, 0x0?, 0xc001e27308?})
+	crypto/tls/conn.go:806 +0x3b
+bytes.(*Buffer).ReadFrom(0xc001aaa630, {0x1c916a0, 0xc001e27308})
+	bytes/buffer.go:211 +0x98
+crypto/tls.(*Conn).readFromUntil(0xc001aaa388, {0x1c8efa0, 0xc002780030}, 0xc000eebaa0?)
+	crypto/tls/conn.go:828 +0xde
+crypto/tls.(*Conn).readRecordOrCCS(0xc001aaa388, 0x0)
+	crypto/tls/conn.go:626 +0x3cf
+crypto/tls.(*Conn).readRecord(...)
+	crypto/tls/conn.go:588
+crypto/tls.(*Conn).Read(0xc001aaa388, {0xc00171a4a0, 0x9, 0x455946?})
+	crypto/tls/conn.go:1370 +0x156
+io.ReadAtLeast({0x7e3a6839f880, 0xc001aaa388}, {0xc00171a4a0, 0x9, 0x9}, 0x9)
+	io/io.go:335 +0x90
+io.ReadFull(...)
+	io/io.go:354
+net/http.http2readFrameHeader({0xc00171a4a0, 0x9, 0x0?}, {0x7e3a6839f880?, 0xc001aaa388?})
+	net/http/h2_bundle.go:1638 +0x65
+net/http.(*http2Framer).ReadFrame(0xc00171a460)
+	net/http/h2_bundle.go:1902 +0x85
+net/http.(*http2serverConn).readFrames(0xc000b38b60)
+	net/http/h2_bundle.go:4634 +0x87
+created by net/http.(*http2serverConn).serve in goroutine 7173398
+	net/http/h2_bundle.go:4746 +0x56a
+
+goroutine 7151184 [IO wait, 4 minutes]:
+internal/poll.runtime_pollWait(0x7e3a6831fe10, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc0024cea00?, 0xc000dcc800?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc0024cea00, {0xc000dcc800, 0x800, 0x800})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc0024cea00, {0xc000dcc800?, 0x7e3a6872a658?, 0xc0005760d8?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc0011ba000, {0xc000dcc800?, 0xc000e4aa58?, 0x41447b?})
+	net/net.go:179 +0x45
+crypto/tls.(*atLeastReader).Read(0xc0005760d8, {0xc000dcc800?, 0x0?, 0xc0005760d8?})
+	crypto/tls/conn.go:806 +0x3b
+bytes.(*Buffer).ReadFrom(0xc001f269b0, {0x1c916a0, 0xc0005760d8})
+	bytes/buffer.go:211 +0x98
+crypto/tls.(*Conn).readFromUntil(0xc001f26708, {0x1c8efa0, 0xc0011ba000}, 0xc000e4aaa0?)
+	crypto/tls/conn.go:828 +0xde
+crypto/tls.(*Conn).readRecordOrCCS(0xc001f26708, 0x0)
+	crypto/tls/conn.go:626 +0x3cf
+crypto/tls.(*Conn).readRecord(...)
+	crypto/tls/conn.go:588
+crypto/tls.(*Conn).Read(0xc001f26708, {0xc000c1a200, 0x9, 0x455946?})
+	crypto/tls/conn.go:1370 +0x156
+io.ReadAtLeast({0x7e3a6839f880, 0xc001f26708}, {0xc000c1a200, 0x9, 0x9}, 0x9)
+	io/io.go:335 +0x90
+io.ReadFull(...)
+	io/io.go:354
+net/http.http2readFrameHeader({0xc000c1a200, 0x9, 0x0?}, {0x7e3a6839f880?, 0xc001f26708?})
+	net/http/h2_bundle.go:1638 +0x65
+net/http.(*http2Framer).ReadFrame(0xc000c1a1c0)
+	net/http/h2_bundle.go:1902 +0x85
+net/http.(*http2serverConn).readFrames(0xc0020189c0)
+	net/http/h2_bundle.go:4634 +0x87
+created by net/http.(*http2serverConn).serve in goroutine 7151651
+	net/http/h2_bundle.go:4746 +0x56a
+
+goroutine 7166275 [select, 2 minutes]:
+net/http.(*http2serverConn).serve(0xc000a341a0)
+	net/http/h2_bundle.go:4754 +0x897
+net/http.(*http2Server).ServeConn(0xc001e30a50, {0x1ca6cf8, 0xc001c3a388}, 0xc000f71b30)
+	net/http/h2_bundle.go:4342 +0xbad
+net/http.http2ConfigureServer.func1(0xc0002fbc20, 0xc001c3a388, {0x1c8f6c0, 0xc001792220})
+	net/http/h2_bundle.go:4132 +0x125
+net/http.(*conn).serve(0xc000d48090, {0x1c9e810, 0xc00069b0e0})
+	net/http/server.go:1952 +0x12f3
+created by net/http.(*Server).Serve in goroutine 167304
+	net/http/server.go:3290 +0x4b4
+
+goroutine 7171923 [select, 1 minutes]:
+net/http.(*http2serverConn).serve(0xc002018d00)
+	net/http/h2_bundle.go:4754 +0x897
+net/http.(*http2Server).ServeConn(0xc001e30a50, {0x1ca6cf8, 0xc001c2e388}, 0xc001ae7b30)
+	net/http/h2_bundle.go:4342 +0xbad
+net/http.http2ConfigureServer.func1(0xc0002fbc20, 0xc001c2e388, {0x1c8f6c0, 0xc001d2d3e0})
+	net/http/h2_bundle.go:4132 +0x125
+net/http.(*conn).serve(0xc001e7a3f0, {0x1c9e810, 0xc00069b0e0})
+	net/http/server.go:1952 +0x12f3
+created by net/http.(*Server).Serve in goroutine 167304
+	net/http/server.go:3290 +0x4b4
+
+goroutine 167295 [select]:
+github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*metricsUpstreamsHealthyUpdater).Init.func1()
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/metrics.go:59 +0xca
+created by github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*metricsUpstreamsHealthyUpdater).Init in goroutine 167078
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/metrics.go:46 +0x4f
+
+goroutine 7181699 [select]:
+net/http.(*persistConn).writeLoop(0xc002966d80)
+	net/http/transport.go:2458 +0xf0
+created by net/http.(*Transport).dialConn in goroutine 7181622
+	net/http/transport.go:1800 +0x1585
+
+goroutine 167306 [select, 13 minutes]:
+github.com/caddyserver/certmagic.doWithRetry({0x1c9e848, 0xc0026aef00}, 0xc001696150, 0xc001af3af0)
+	github.com/caddyserver/certmagic/async.go:99 +0x210
+github.com/caddyserver/certmagic.(*Config).obtainCert(0xc001e40210, {0x1c9e848, 0xc0026aef00}, {0xc001f1ee10, 0x16}, 0x0)
+	github.com/caddyserver/certmagic/config.go:611 +0x69f
+github.com/caddyserver/certmagic.(*Config).ObtainCertAsync(...)
+	github.com/caddyserver/certmagic/config.go:462
+github.com/caddyserver/certmagic.(*Config).manageOne.func1()
+	github.com/caddyserver/certmagic/config.go:359 +0x73
+github.com/caddyserver/certmagic.(*jobManager).worker(0x2882340)
+	github.com/caddyserver/certmagic/async.go:73 +0x11b
+created by github.com/caddyserver/certmagic.(*jobManager).Submit in goroutine 167078
+	github.com/caddyserver/certmagic/async.go:50 +0x279
+
+goroutine 7094197 [IO wait]:
+internal/poll.runtime_pollWait(0x7e3a6830cff0, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc0017dd080?, 0xc0004fe000?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc0017dd080, {0xc0004fe000, 0x1000, 0x1000})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc0017dd080, {0xc0004fe000?, 0x0?, 0xc0008d48c0?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc000d0e0a0, {0xc0004fe000?, 0x7b7100?, 0xc0013b88c0?})
+	net/net.go:179 +0x45
+net/http.(*persistConn).Read(0xc000f46480, {0xc0004fe000?, 0xc003036d80?, 0xc00263cd38?})
+	net/http/transport.go:1977 +0x4a
+bufio.(*Reader).fill(0xc0021b7e60)
+	bufio/bufio.go:110 +0x103
+bufio.(*Reader).Peek(0xc0021b7e60, 0x1)
+	bufio/bufio.go:148 +0x53
+net/http.(*persistConn).readLoop(0xc000f46480)
+	net/http/transport.go:2141 +0x1b9
+created by net/http.(*Transport).dialConn in goroutine 7094195
+	net/http/transport.go:1799 +0x152f
+
+goroutine 7180145 [select]:
+net/http.(*persistConn).writeLoop(0xc002b8dd40)
+	net/http/transport.go:2458 +0xf0
+created by net/http.(*Transport).dialConn in goroutine 7180142
+	net/http/transport.go:1800 +0x1585
+
+goroutine 7181361 [IO wait]:
+internal/poll.runtime_pollWait(0x7e3a682e2648, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc001dec600?, 0xc0029bd000?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc001dec600, {0xc0029bd000, 0x1000, 0x1000})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc001dec600, {0xc0029bd000?, 0x0?, 0xc000d97500?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc000ed2170, {0xc0029bd000?, 0xc002d10500?, 0xc002bbfc00?})
+	net/net.go:179 +0x45
+net/http.(*persistConn).Read(0xc001adc000, {0xc0029bd000?, 0xc00157d560?, 0xc00244ed38?})
+	net/http/transport.go:1977 +0x4a
+bufio.(*Reader).fill(0xc003815ce0)
+	bufio/bufio.go:110 +0x103
+bufio.(*Reader).Peek(0xc003815ce0, 0x1)
+	bufio/bufio.go:148 +0x53
+net/http.(*persistConn).readLoop(0xc001adc000)
+	net/http/transport.go:2141 +0x1b9
+created by net/http.(*Transport).dialConn in goroutine 7181187
+	net/http/transport.go:1799 +0x152f
+
+goroutine 7178151 [select]:
+net/http.(*persistConn).writeLoop(0xc0017ff200)
+	net/http/transport.go:2458 +0xf0
+created by net/http.(*Transport).dialConn in goroutine 7178148
+	net/http/transport.go:1800 +0x1585
+
+goroutine 167088 [select]:
+github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*metricsUpstreamsHealthyUpdater).Init.func1()
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/metrics.go:59 +0xca
+created by github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*metricsUpstreamsHealthyUpdater).Init in goroutine 167078
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/metrics.go:46 +0x4f
+
+goroutine 7181677 [IO wait]:
+internal/poll.runtime_pollWait(0x7e3a6037fab0, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc002117280?, 0xc001316fc0?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc002117280, {0xc001316fc0, 0x240, 0x240})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc002117280, {0xc001316fc0?, 0x7e3a680e8d38?, 0xc002d0f2c0?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc000a921d0, {0xc001316fc0?, 0xc00266da58?, 0x41447b?})
+	net/net.go:179 +0x45
+crypto/tls.(*atLeastReader).Read(0xc002d0f2c0, {0xc001316fc0?, 0x0?, 0xc002d0f2c0?})
+	crypto/tls/conn.go:806 +0x3b
+bytes.(*Buffer).ReadFrom(0xc0018437b0, {0x1c916a0, 0xc002d0f2c0})
+	bytes/buffer.go:211 +0x98
+crypto/tls.(*Conn).readFromUntil(0xc001843508, {0x1c8efa0, 0xc000a921d0}, 0xc00266daa0?)
+	crypto/tls/conn.go:828 +0xde
+crypto/tls.(*Conn).readRecordOrCCS(0xc001843508, 0x0)
+	crypto/tls/conn.go:626 +0x3cf
+crypto/tls.(*Conn).readRecord(...)
+	crypto/tls/conn.go:588
+crypto/tls.(*Conn).Read(0xc001843508, {0xc0010e79a0, 0x9, 0x455e65?})
+	crypto/tls/conn.go:1370 +0x156
+io.ReadAtLeast({0x7e3a6839f880, 0xc001843508}, {0xc0010e79a0, 0x9, 0x9}, 0x9)
+	io/io.go:335 +0x90
+io.ReadFull(...)
+	io/io.go:354
+net/http.http2readFrameHeader({0xc0010e79a0, 0x9, 0x0?}, {0x7e3a6839f880?, 0xc001843508?})
+	net/http/h2_bundle.go:1638 +0x65
+net/http.(*http2Framer).ReadFrame(0xc0010e7960)
+	net/http/h2_bundle.go:1902 +0x85
+net/http.(*http2serverConn).readFrames(0xc0005d6000)
+	net/http/h2_bundle.go:4634 +0x87
+created by net/http.(*http2serverConn).serve in goroutine 7181686
+	net/http/h2_bundle.go:4746 +0x56a
+
+goroutine 7150748 [select, 4 minutes]:
+net/http.(*http2serverConn).serve(0xc000a34b60)
+	net/http/h2_bundle.go:4754 +0x897
+net/http.(*http2Server).ServeConn(0xc001e30a50, {0x1ca6cf8, 0xc000a95c08}, 0xc001ae3b30)
+	net/http/h2_bundle.go:4342 +0xbad
+net/http.http2ConfigureServer.func1(0xc0002fbc20, 0xc000a95c08, {0x1c8f6c0, 0xc000ffdf60})
+	net/http/h2_bundle.go:4132 +0x125
+net/http.(*conn).serve(0xc00228ed80, {0x1c9e810, 0xc00069b0e0})
+	net/http/server.go:1952 +0x12f3
+created by net/http.(*Server).Serve in goroutine 167304
+	net/http/server.go:3290 +0x4b4
+
+goroutine 259948 [IO wait]:
+internal/poll.runtime_pollWait(0x7e3a684c0c38, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc002eb4280?, 0xc00014c000?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc002eb4280, {0xc00014c000, 0x2000, 0x2000})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc002eb4280, {0xc00014c000?, 0x7e3a605c6458?, 0xc0018e25b8?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc00281c038, {0xc00014c000?, 0xc001ec1a58?, 0x41447b?})
+	net/net.go:179 +0x45
+crypto/tls.(*atLeastReader).Read(0xc0018e25b8, {0xc00014c000?, 0x0?, 0xc0018e25b8?})
+	crypto/tls/conn.go:806 +0x3b
+bytes.(*Buffer).ReadFrom(0xc0010262b0, {0x1c916a0, 0xc0018e25b8})
+	bytes/buffer.go:211 +0x98
+crypto/tls.(*Conn).readFromUntil(0xc001026008, {0x1c8efa0, 0xc00281c038}, 0xc001ec1aa0?)
+	crypto/tls/conn.go:828 +0xde
+crypto/tls.(*Conn).readRecordOrCCS(0xc001026008, 0x0)
+	crypto/tls/conn.go:626 +0x3cf
+crypto/tls.(*Conn).readRecord(...)
+	crypto/tls/conn.go:588
+crypto/tls.(*Conn).Read(0xc001026008, {0xc0006bc040, 0x9, 0x455946?})
+	crypto/tls/conn.go:1370 +0x156
+io.ReadAtLeast({0x7e3a6839f880, 0xc001026008}, {0xc0006bc040, 0x9, 0x9}, 0x9)
+	io/io.go:335 +0x90
+io.ReadFull(...)
+	io/io.go:354
+net/http.http2readFrameHeader({0xc0006bc040, 0x9, 0x0?}, {0x7e3a6839f880?, 0xc001026008?})
+	net/http/h2_bundle.go:1638 +0x65
+net/http.(*http2Framer).ReadFrame(0xc0006bc000)
+	net/http/h2_bundle.go:1902 +0x85
+net/http.(*http2serverConn).readFrames(0xc00060f040)
+	net/http/h2_bundle.go:4634 +0x87
+created by net/http.(*http2serverConn).serve in goroutine 259947
+	net/http/h2_bundle.go:4746 +0x56a
+
+goroutine 7181655 [select]:
+net/http.(*persistConn).writeLoop(0xc002318000)
+	net/http/transport.go:2458 +0xf0
+created by net/http.(*Transport).dialConn in goroutine 7181628
+	net/http/transport.go:1800 +0x1585
+
+goroutine 7179759 [IO wait]:
+internal/poll.runtime_pollWait(0x7e3a684bf9d0, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc00165e480?, 0xc00161c000?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc00165e480, {0xc00161c000, 0x1000, 0x1000})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc00165e480, {0xc00161c000?, 0x0?, 0xc001b3c000?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc001df8050, {0xc00161c000?, 0xc0026bfd00?, 0xc000516380?})
+	net/net.go:179 +0x45
+net/http.(*persistConn).Read(0xc001d1e240, {0xc00161c000?, 0xc001d991a0?, 0xc002653d38?})
+	net/http/transport.go:1977 +0x4a
+bufio.(*Reader).fill(0xc00293c9c0)
+	bufio/bufio.go:110 +0x103
+bufio.(*Reader).Peek(0xc00293c9c0, 0x1)
+	bufio/bufio.go:148 +0x53
+net/http.(*persistConn).readLoop(0xc001d1e240)
+	net/http/transport.go:2141 +0x1b9
+created by net/http.(*Transport).dialConn in goroutine 7175498
+	net/http/transport.go:1799 +0x152f
+
+goroutine 167290 [select]:
+github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*metricsUpstreamsHealthyUpdater).Init.func1()
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/metrics.go:59 +0xca
+created by github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*metricsUpstreamsHealthyUpdater).Init in goroutine 167078
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/metrics.go:46 +0x4f
+
+goroutine 7166262 [IO wait]:
+internal/poll.runtime_pollWait(0x7e3a682a3bf0, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc0023a5180?, 0xc001bf0000?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc0023a5180, {0xc001bf0000, 0x1000, 0x1000})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc0023a5180, {0xc001bf0000?, 0x0?, 0xc000455c00?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc00281c1c0, {0xc001bf0000?, 0x7b7100?, 0xc000cce700?})
+	net/net.go:179 +0x45
+net/http.(*persistConn).Read(0xc0015278c0, {0xc001bf0000?, 0xc002787c80?, 0xc002f20d38?})
+	net/http/transport.go:1977 +0x4a
+bufio.(*Reader).fill(0xc0026d64e0)
+	bufio/bufio.go:110 +0x103
+bufio.(*Reader).Peek(0xc0026d64e0, 0x1)
+	bufio/bufio.go:148 +0x53
+net/http.(*persistConn).readLoop(0xc0015278c0)
+	net/http/transport.go:2141 +0x1b9
+created by net/http.(*Transport).dialConn in goroutine 7166278
+	net/http/transport.go:1799 +0x152f
+
+goroutine 7181379 [IO wait]:
+internal/poll.runtime_pollWait(0x7e3a680f7018, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc0015a8500?, 0xc0029bf000?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc0015a8500, {0xc0029bf000, 0x1000, 0x1000})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc0015a8500, {0xc0029bf000?, 0x0?, 0xc000de3500?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc000ed2180, {0xc0029bf000?, 0x0?, 0xc00093afc0?})
+	net/net.go:179 +0x45
+net/http.(*persistConn).Read(0xc0017ffc20, {0xc0029bf000?, 0xc00157d5c0?, 0xc0017c2d38?})
+	net/http/transport.go:1977 +0x4a
+bufio.(*Reader).fill(0xc003815d40)
+	bufio/bufio.go:110 +0x103
+bufio.(*Reader).Peek(0xc003815d40, 0x1)
+	bufio/bufio.go:148 +0x53
+net/http.(*persistConn).readLoop(0xc0017ffc20)
+	net/http/transport.go:2141 +0x1b9
+created by net/http.(*Transport).dialConn in goroutine 7179372
+	net/http/transport.go:1799 +0x152f
+
+goroutine 7166251 [IO wait, 2 minutes]:
+internal/poll.runtime_pollWait(0x7e3a60142668, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc0023a4c80?, 0xc0011fa240?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc0023a4c80, {0xc0011fa240, 0x240, 0x240})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc0023a4c80, {0xc0011fa240?, 0x7e3a6829e008?, 0xc00121ddd0?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc002a060a8, {0xc0011fa240?, 0xc00218ca58?, 0x41447b?})
+	net/net.go:179 +0x45
+crypto/tls.(*atLeastReader).Read(0xc00121ddd0, {0xc0011fa240?, 0x0?, 0xc00121ddd0?})
+	crypto/tls/conn.go:806 +0x3b
+bytes.(*Buffer).ReadFrom(0xc001c3a630, {0x1c916a0, 0xc00121ddd0})
+	bytes/buffer.go:211 +0x98
+crypto/tls.(*Conn).readFromUntil(0xc001c3a388, {0x1c8efa0, 0xc002a060a8}, 0xc00218caa0?)
+	crypto/tls/conn.go:828 +0xde
+crypto/tls.(*Conn).readRecordOrCCS(0xc001c3a388, 0x0)
+	crypto/tls/conn.go:626 +0x3cf
+crypto/tls.(*Conn).readRecord(...)
+	crypto/tls/conn.go:588
+crypto/tls.(*Conn).Read(0xc001c3a388, {0xc001889d20, 0x9, 0x455946?})
+	crypto/tls/conn.go:1370 +0x156
+io.ReadAtLeast({0x7e3a6839f880, 0xc001c3a388}, {0xc001889d20, 0x9, 0x9}, 0x9)
+	io/io.go:335 +0x90
+io.ReadFull(...)
+	io/io.go:354
+net/http.http2readFrameHeader({0xc001889d20, 0x9, 0x0?}, {0x7e3a6839f880?, 0xc001c3a388?})
+	net/http/h2_bundle.go:1638 +0x65
+net/http.(*http2Framer).ReadFrame(0xc001889ce0)
+	net/http/h2_bundle.go:1902 +0x85
+net/http.(*http2serverConn).readFrames(0xc000a341a0)
+	net/http/h2_bundle.go:4634 +0x87
+created by net/http.(*http2serverConn).serve in goroutine 7166275
+	net/http/h2_bundle.go:4746 +0x56a
+
+goroutine 167084 [IO wait]:
+internal/poll.runtime_pollWait(0x7e3a6831ed98, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0x10?, 0x1?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Accept(0xc001b50480)
+	internal/poll/fd_unix.go:611 +0x2ac
+net.(*netFD).accept(0xc001b50480)
+	net/fd_unix.go:172 +0x29
+net.(*TCPListener).accept(0xc001876dc0)
+	net/tcpsock_posix.go:159 +0x1e
+net.(*TCPListener).Accept(0xc001876dc0)
+	net/tcpsock.go:327 +0x30
+net/http.(*Server).Serve(0xc0002fbb30, {0x1c9bd68, 0xc001876dc0})
+	net/http/server.go:3260 +0x33e
+github.com/caddyserver/caddy/v2.replaceLocalAdminServer.func2()
+	github.com/caddyserver/caddy/v2/admin.go:406 +0x133
+created by github.com/caddyserver/caddy/v2.replaceLocalAdminServer in goroutine 167078
+	github.com/caddyserver/caddy/v2/admin.go:402 +0x4b2
+
+goroutine 7180827 [IO wait]:
+internal/poll.runtime_pollWait(0x7e3a684bfdb0, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc0016b4380?, 0xc00147a000?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc0016b4380, {0xc00147a000, 0x1000, 0x1000})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc0016b4380, {0xc00147a000?, 0x0?, 0xc00196fc00?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc00097c2b0, {0xc00147a000?, 0x0?, 0xc00031b880?})
+	net/net.go:179 +0x45
+net/http.(*persistConn).Read(0xc001dae5a0, {0xc00147a000?, 0xc0000fc960?, 0xc000a3dd38?})
+	net/http/transport.go:1977 +0x4a
+bufio.(*Reader).fill(0xc002b88840)
+	bufio/bufio.go:110 +0x103
+bufio.(*Reader).Peek(0xc002b88840, 0x1)
+	bufio/bufio.go:148 +0x53
+net/http.(*persistConn).readLoop(0xc001dae5a0)
+	net/http/transport.go:2141 +0x1b9
+created by net/http.(*Transport).dialConn in goroutine 7180782
+	net/http/transport.go:1799 +0x152f
+
+goroutine 7168501 [IO wait, 2 minutes]:
+internal/poll.runtime_pollWait(0x7e3a684c0f20, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc001c40500?, 0xc001d02480?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc001c40500, {0xc001d02480, 0x240, 0x240})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc001c40500, {0xc001d02480?, 0x7e3a6869ea08?, 0xc001340b70?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc000d0e048, {0xc001d02480?, 0xc0017bda58?, 0x41447b?})
+	net/net.go:179 +0x45
+crypto/tls.(*atLeastReader).Read(0xc001340b70, {0xc001d02480?, 0x0?, 0xc001340b70?})
+	crypto/tls/conn.go:806 +0x3b
+bytes.(*Buffer).ReadFrom(0xc00133e2b0, {0x1c916a0, 0xc001340b70})
+	bytes/buffer.go:211 +0x98
+crypto/tls.(*Conn).readFromUntil(0xc00133e008, {0x1c8efa0, 0xc000d0e048}, 0xc0017bdaa0?)
+	crypto/tls/conn.go:828 +0xde
+crypto/tls.(*Conn).readRecordOrCCS(0xc00133e008, 0x0)
+	crypto/tls/conn.go:626 +0x3cf
+crypto/tls.(*Conn).readRecord(...)
+	crypto/tls/conn.go:588
+crypto/tls.(*Conn).Read(0xc00133e008, {0xc00146c200, 0x9, 0x455946?})
+	crypto/tls/conn.go:1370 +0x156
+io.ReadAtLeast({0x7e3a6839f880, 0xc00133e008}, {0xc00146c200, 0x9, 0x9}, 0x9)
+	io/io.go:335 +0x90
+io.ReadFull(...)
+	io/io.go:354
+net/http.http2readFrameHeader({0xc00146c200, 0x9, 0x0?}, {0x7e3a6839f880?, 0xc00133e008?})
+	net/http/h2_bundle.go:1638 +0x65
+net/http.(*http2Framer).ReadFrame(0xc00146c1c0)
+	net/http/h2_bundle.go:1902 +0x85
+net/http.(*http2serverConn).readFrames(0xc000a35a00)
+	net/http/h2_bundle.go:4634 +0x87
+created by net/http.(*http2serverConn).serve in goroutine 7168303
+	net/http/h2_bundle.go:4746 +0x56a
+
+goroutine 7181301 [select]:
+net/http.(*persistConn).writeLoop(0xc001c24000)
+	net/http/transport.go:2458 +0xf0
+created by net/http.(*Transport).dialConn in goroutine 7180913
+	net/http/transport.go:1800 +0x1585
+
+goroutine 7180404 [IO wait]:
+internal/poll.runtime_pollWait(0x7e3a683175d0, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc001be4e00?, 0xc0011ca000?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc001be4e00, {0xc0011ca000, 0x1000, 0x1000})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc001be4e00, {0xc0011ca000?, 0x0?, 0xc0009b9500?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc0000d0548, {0xc0011ca000?, 0x0?, 0xc001626700?})
+	net/net.go:179 +0x45
+net/http.(*persistConn).Read(0xc001416fc0, {0xc0011ca000?, 0xc001d3c9c0?, 0xc00152fd38?})
+	net/http/transport.go:1977 +0x4a
+bufio.(*Reader).fill(0xc002f14ba0)
+	bufio/bufio.go:110 +0x103
+bufio.(*Reader).Peek(0xc002f14ba0, 0x1)
+	bufio/bufio.go:148 +0x53
+net/http.(*persistConn).readLoop(0xc001416fc0)
+	net/http/transport.go:2141 +0x1b9
+created by net/http.(*Transport).dialConn in goroutine 7180340
+	net/http/transport.go:1799 +0x152f
+
+goroutine 3021722 [IO wait]:
+internal/poll.runtime_pollWait(0x7e3a68763c58, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc001e6e400?, 0xc000f7e900?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc001e6e400, {0xc000f7e900, 0x480, 0x480})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc001e6e400, {0xc000f7e900?, 0x7e3a686f7cd0?, 0xc0024c2180?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc00281c018, {0xc000f7e900?, 0xc0028cda58?, 0x41447b?})
+	net/net.go:179 +0x45
+crypto/tls.(*atLeastReader).Read(0xc0024c2180, {0xc000f7e900?, 0x0?, 0xc0024c2180?})
+	crypto/tls/conn.go:806 +0x3b
+bytes.(*Buffer).ReadFrom(0xc001fa02b0, {0x1c916a0, 0xc0024c2180})
+	bytes/buffer.go:211 +0x98
+crypto/tls.(*Conn).readFromUntil(0xc001fa0008, {0x1c8efa0, 0xc00281c018}, 0xc0028cdaa0?)
+	crypto/tls/conn.go:828 +0xde
+crypto/tls.(*Conn).readRecordOrCCS(0xc001fa0008, 0x0)
+	crypto/tls/conn.go:626 +0x3cf
+crypto/tls.(*Conn).readRecord(...)
+	crypto/tls/conn.go:588
+crypto/tls.(*Conn).Read(0xc001fa0008, {0xc00115aba0, 0x9, 0x455946?})
+	crypto/tls/conn.go:1370 +0x156
+io.ReadAtLeast({0x7e3a6839f880, 0xc001fa0008}, {0xc00115aba0, 0x9, 0x9}, 0x9)
+	io/io.go:335 +0x90
+io.ReadFull(...)
+	io/io.go:354
+net/http.http2readFrameHeader({0xc00115aba0, 0x9, 0x0?}, {0x7e3a6839f880?, 0xc001fa0008?})
+	net/http/h2_bundle.go:1638 +0x65
+net/http.(*http2Framer).ReadFrame(0xc00115ab60)
+	net/http/h2_bundle.go:1902 +0x85
+net/http.(*http2serverConn).readFrames(0xc000a34820)
+	net/http/h2_bundle.go:4634 +0x87
+created by net/http.(*http2serverConn).serve in goroutine 3021719
+	net/http/h2_bundle.go:4746 +0x56a
+
+goroutine 7173066 [IO wait, 1 minutes]:
+internal/poll.runtime_pollWait(0x7e3a60f3e9c8, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc001b50a80?, 0xc000922000?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc001b50a80, {0xc000922000, 0x1000, 0x1000})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc001b50a80, {0xc000922000?, 0x0?, 0xc000b48c40?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc000ee2170, {0xc000922000?, 0x0?, 0xc00087c000?})
+	net/net.go:179 +0x45
+net/http.(*persistConn).Read(0xc001416360, {0xc000922000?, 0xc000e29500?, 0xc001ce9d38?})
+	net/http/transport.go:1977 +0x4a
+bufio.(*Reader).fill(0xc00285c420)
+	bufio/bufio.go:110 +0x103
+bufio.(*Reader).Peek(0xc00285c420, 0x1)
+	bufio/bufio.go:148 +0x53
+net/http.(*persistConn).readLoop(0xc001416360)
+	net/http/transport.go:2141 +0x1b9
+created by net/http.(*Transport).dialConn in goroutine 7172988
+	net/http/transport.go:1799 +0x152f
+
+goroutine 7180920 [IO wait]:
+internal/poll.runtime_pollWait(0x7e3a60142858, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc001814480?, 0xc000abf000?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc001814480, {0xc000abf000, 0x800, 0x800})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc001814480, {0xc000abf000?, 0x7e3a686f7cd0?, 0xc0024c3c68?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc000a92010, {0xc000abf000?, 0xc002a90a58?, 0x41447b?})
+	net/net.go:179 +0x45
+crypto/tls.(*atLeastReader).Read(0xc0024c3c68, {0xc000abf000?, 0x0?, 0xc0024c3c68?})
+	crypto/tls/conn.go:806 +0x3b
+bytes.(*Buffer).ReadFrom(0xc000b0f7b0, {0x1c916a0, 0xc0024c3c68})
+	bytes/buffer.go:211 +0x98
+crypto/tls.(*Conn).readFromUntil(0xc000b0f508, {0x1c8efa0, 0xc000a92010}, 0xc002a90aa0?)
+	crypto/tls/conn.go:828 +0xde
+crypto/tls.(*Conn).readRecordOrCCS(0xc000b0f508, 0x0)
+	crypto/tls/conn.go:626 +0x3cf
+crypto/tls.(*Conn).readRecord(...)
+	crypto/tls/conn.go:588
+crypto/tls.(*Conn).Read(0xc000b0f508, {0xc00171a2e0, 0x9, 0x455946?})
+	crypto/tls/conn.go:1370 +0x156
+io.ReadAtLeast({0x7e3a6839f880, 0xc000b0f508}, {0xc00171a2e0, 0x9, 0x9}, 0x9)
+	io/io.go:335 +0x90
+io.ReadFull(...)
+	io/io.go:354
+net/http.http2readFrameHeader({0xc00171a2e0, 0x9, 0x0?}, {0x7e3a6839f880?, 0xc000b0f508?})
+	net/http/h2_bundle.go:1638 +0x65
+net/http.(*http2Framer).ReadFrame(0xc00171a2a0)
+	net/http/h2_bundle.go:1902 +0x85
+net/http.(*http2serverConn).readFrames(0xc000b38340)
+	net/http/h2_bundle.go:4634 +0x87
+created by net/http.(*http2serverConn).serve in goroutine 7180733
+	net/http/h2_bundle.go:4746 +0x56a
+
+goroutine 7150225 [IO wait, 4 minutes]:
+internal/poll.runtime_pollWait(0x7e3ab04532c0, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc0026a0a00?, 0xc000eb1000?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc0026a0a00, {0xc000eb1000, 0x800, 0x800})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc0026a0a00, {0xc000eb1000?, 0x7e3a68260628?, 0xc00160c240?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc000148ca8, {0xc000eb1000?, 0xc001ab2a58?, 0x41447b?})
+	net/net.go:179 +0x45
+crypto/tls.(*atLeastReader).Read(0xc00160c240, {0xc000eb1000?, 0x0?, 0xc00160c240?})
+	crypto/tls/conn.go:806 +0x3b
+bytes.(*Buffer).ReadFrom(0xc0012b9eb0, {0x1c916a0, 0xc00160c240})
+	bytes/buffer.go:211 +0x98
+crypto/tls.(*Conn).readFromUntil(0xc0012b9c08, {0x1c8efa0, 0xc000148ca8}, 0xc001ab2aa0?)
+	crypto/tls/conn.go:828 +0xde
+crypto/tls.(*Conn).readRecordOrCCS(0xc0012b9c08, 0x0)
+	crypto/tls/conn.go:626 +0x3cf
+crypto/tls.(*Conn).readRecord(...)
+	crypto/tls/conn.go:588
+crypto/tls.(*Conn).Read(0xc0012b9c08, {0xc0020989e0, 0x9, 0x455946?})
+	crypto/tls/conn.go:1370 +0x156
+io.ReadAtLeast({0x7e3a6839f880, 0xc0012b9c08}, {0xc0020989e0, 0x9, 0x9}, 0x9)
+	io/io.go:335 +0x90
+io.ReadFull(...)
+	io/io.go:354
+net/http.http2readFrameHeader({0xc0020989e0, 0x9, 0x0?}, {0x7e3a6839f880?, 0xc0012b9c08?})
+	net/http/h2_bundle.go:1638 +0x65
+net/http.(*http2Framer).ReadFrame(0xc0020989a0)
+	net/http/h2_bundle.go:1902 +0x85
+net/http.(*http2serverConn).readFrames(0xc000a34d00)
+	net/http/h2_bundle.go:4634 +0x87
+created by net/http.(*http2serverConn).serve in goroutine 7150228
+	net/http/h2_bundle.go:4746 +0x56a
+
+goroutine 7180733 [select]:
+net/http.(*http2serverConn).serve(0xc000b38340)
+	net/http/h2_bundle.go:4754 +0x897
+net/http.(*http2Server).ServeConn(0xc001e30a50, {0x1ca6cf8, 0xc000b0f508}, 0xc000f5bb30)
+	net/http/h2_bundle.go:4342 +0xbad
+net/http.http2ConfigureServer.func1(0xc0002fbc20, 0xc000b0f508, {0x1c8f6c0, 0xc002788860})
+	net/http/h2_bundle.go:4132 +0x125
+net/http.(*conn).serve(0xc000645290, {0x1c9e810, 0xc00069b0e0})
+	net/http/server.go:1952 +0x12f3
+created by net/http.(*Server).Serve in goroutine 167304
+	net/http/server.go:3290 +0x4b4
+
+goroutine 7167316 [IO wait]:
+internal/poll.runtime_pollWait(0x7e3a68467078, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc000260b00?, 0xc000e48a80?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc000260b00, {0xc000e48a80, 0xa80, 0xa80})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc000260b00, {0xc000e48a80?, 0x7e3a680ec6b8?, 0xc001a1e558?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc001392050, {0xc000e48a80?, 0xc00218ba58?, 0x41447b?})
+	net/net.go:179 +0x45
+crypto/tls.(*atLeastReader).Read(0xc001a1e558, {0xc000e48a80?, 0x0?, 0xc001a1e558?})
+	crypto/tls/conn.go:806 +0x3b
+bytes.(*Buffer).ReadFrom(0xc001cf1eb0, {0x1c916a0, 0xc001a1e558})
+	bytes/buffer.go:211 +0x98
+crypto/tls.(*Conn).readFromUntil(0xc001cf1c08, {0x1c8efa0, 0xc001392050}, 0xc00218baa0?)
+	crypto/tls/conn.go:828 +0xde
+crypto/tls.(*Conn).readRecordOrCCS(0xc001cf1c08, 0x0)
+	crypto/tls/conn.go:626 +0x3cf
+crypto/tls.(*Conn).readRecord(...)
+	crypto/tls/conn.go:588
+crypto/tls.(*Conn).Read(0xc001cf1c08, {0xc000849000, 0x9, 0x455946?})
+	crypto/tls/conn.go:1370 +0x156
+io.ReadAtLeast({0x7e3a6839f880, 0xc001cf1c08}, {0xc000849000, 0x9, 0x9}, 0x9)
+	io/io.go:335 +0x90
+io.ReadFull(...)
+	io/io.go:354
+net/http.http2readFrameHeader({0xc000849000, 0x9, 0x0?}, {0x7e3a6839f880?, 0xc001cf1c08?})
+	net/http/h2_bundle.go:1638 +0x65
+net/http.(*http2Framer).ReadFrame(0xc000848fc0)
+	net/http/h2_bundle.go:1902 +0x85
+net/http.(*http2serverConn).readFrames(0xc000a35380)
+	net/http/h2_bundle.go:4634 +0x87
+created by net/http.(*http2serverConn).serve in goroutine 7166941
+	net/http/h2_bundle.go:4746 +0x56a
+
+goroutine 7181636 [IO wait]:
+internal/poll.runtime_pollWait(0x7e3a684682e0, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc0015a9a80?, 0xc001110000?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc0015a9a80, {0xc001110000, 0x1000, 0x1000})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc0015a9a80, {0xc001110000?, 0x0?, 0xc001436fc0?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc001b88118, {0xc001110000?, 0x0?, 0xc000a008c0?})
+	net/net.go:179 +0x45
+net/http.(*persistConn).Read(0xc00091fd40, {0xc001110000?, 0xc002101740?, 0xc00262ad38?})
+	net/http/transport.go:1977 +0x4a
+bufio.(*Reader).fill(0xc0018bbe00)
+	bufio/bufio.go:110 +0x103
+bufio.(*Reader).Peek(0xc0018bbe00, 0x1)
+	bufio/bufio.go:148 +0x53
+net/http.(*persistConn).readLoop(0xc00091fd40)
+	net/http/transport.go:2141 +0x1b9
+created by net/http.(*Transport).dialConn in goroutine 7181563
+	net/http/transport.go:1799 +0x152f
+
+goroutine 7181289 [IO wait]:
+internal/poll.runtime_pollWait(0x7e3a684c0858, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc0017dcc00?, 0xc0029ab000?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc0017dcc00, {0xc0029ab000, 0x1000, 0x1000})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc0017dcc00, {0xc0029ab000?, 0x0?, 0xc001cb3340?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc000ed20e8, {0xc0029ab000?, 0x0?, 0xc00196f180?})
+	net/net.go:179 +0x45
+net/http.(*persistConn).Read(0xc001c24480, {0xc0029ab000?, 0xc00157cc60?, 0xc002824d38?})
+	net/http/transport.go:1977 +0x4a
+bufio.(*Reader).fill(0xc0038155c0)
+	bufio/bufio.go:110 +0x103
+bufio.(*Reader).Peek(0xc0038155c0, 0x1)
+	bufio/bufio.go:148 +0x53
+net/http.(*persistConn).readLoop(0xc001c24480)
+	net/http/transport.go:2141 +0x1b9
+created by net/http.(*Transport).dialConn in goroutine 7181171
+	net/http/transport.go:1799 +0x152f
+
+goroutine 167303 [select, 1 minutes]:
+github.com/quic-go/quic-go.(*baseServer).accept(0xc000160300, {0x1c9e848, 0xc002282690})
+	github.com/quic-go/quic-go/server.go:302 +0x9d
+github.com/quic-go/quic-go.(*EarlyListener).Accept(...)
+	github.com/quic-go/quic-go/server.go:149
+github.com/caddyserver/caddy/v2.(*fakeCloseQuicListener).Accept(0xc000f96600, {0x1c9e7d8?, 0x29746a0?})
+	github.com/caddyserver/caddy/v2/listeners.go:572 +0x31
+github.com/quic-go/quic-go/http3.(*Server).ServeListener(0xc001e408f0, {0x1c9c128, 0xc000f96600})
+	github.com/quic-go/quic-go/http3/server.go:267 +0x11b
+created by github.com/caddyserver/caddy/v2/modules/caddyhttp.(*Server).serveHTTP3 in goroutine 167078
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/server.go:538 +0x516
+
+goroutine 167298 [select]:
+github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*metricsUpstreamsHealthyUpdater).Init.func1()
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/metrics.go:59 +0xca
+created by github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*metricsUpstreamsHealthyUpdater).Init in goroutine 167078
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/metrics.go:46 +0x4f
+
+goroutine 7181165 [select]:
+net/http.(*persistConn).writeLoop(0xc001bdb8c0)
+	net/http/transport.go:2458 +0xf0
+created by net/http.(*Transport).dialConn in goroutine 7175503
+	net/http/transport.go:1800 +0x1585
+
+goroutine 7169659 [IO wait, 1 minutes]:
+internal/poll.runtime_pollWait(0x7e3a6830c928, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc000261480?, 0xc001234b40?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc000261480, {0xc001234b40, 0x240, 0x240})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc000261480, {0xc001234b40?, 0x7e3a68260628?, 0xc00160de00?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc000de40e8, {0xc001234b40?, 0xc001e57a58?, 0x41447b?})
+	net/net.go:179 +0x45
+crypto/tls.(*atLeastReader).Read(0xc00160de00, {0xc001234b40?, 0x0?, 0xc00160de00?})
+	crypto/tls/conn.go:806 +0x3b
+bytes.(*Buffer).ReadFrom(0xc001aaad30, {0x1c916a0, 0xc00160de00})
+	bytes/buffer.go:211 +0x98
+crypto/tls.(*Conn).readFromUntil(0xc001aaaa88, {0x1c8efa0, 0xc000de40e8}, 0xc001e57aa0?)
+	crypto/tls/conn.go:828 +0xde
+crypto/tls.(*Conn).readRecordOrCCS(0xc001aaaa88, 0x0)
+	crypto/tls/conn.go:626 +0x3cf
+crypto/tls.(*Conn).readRecord(...)
+	crypto/tls/conn.go:588
+crypto/tls.(*Conn).Read(0xc001aaaa88, {0xc00062b540, 0x9, 0x455e65?})
+	crypto/tls/conn.go:1370 +0x156
+io.ReadAtLeast({0x7e3a6839f880, 0xc001aaaa88}, {0xc00062b540, 0x9, 0x9}, 0x9)
+	io/io.go:335 +0x90
+io.ReadFull(...)
+	io/io.go:354
+net/http.http2readFrameHeader({0xc00062b540, 0x9, 0x0?}, {0x7e3a6839f880?, 0xc001aaaa88?})
+	net/http/h2_bundle.go:1638 +0x65
+net/http.(*http2Framer).ReadFrame(0xc00062b500)
+	net/http/h2_bundle.go:1902 +0x85
+net/http.(*http2serverConn).readFrames(0xc002018b60)
+	net/http/h2_bundle.go:4634 +0x87
+created by net/http.(*http2serverConn).serve in goroutine 7171662
+	net/http/h2_bundle.go:4746 +0x56a
+
+goroutine 3021719 [select]:
+net/http.(*http2serverConn).serve(0xc000a34820)
+	net/http/h2_bundle.go:4754 +0x897
+net/http.(*http2Server).ServeConn(0xc001e30a50, {0x1ca6cf8, 0xc001fa0008}, 0xc0013b1b30)
+	net/http/h2_bundle.go:4342 +0xbad
+net/http.http2ConfigureServer.func1(0xc0002fbc20, 0xc001fa0008, {0x1c8f6c0, 0xc000b26820})
+	net/http/h2_bundle.go:4132 +0x125
+net/http.(*conn).serve(0xc0005381b0, {0x1c9e810, 0xc00069b0e0})
+	net/http/server.go:1952 +0x12f3
+created by net/http.(*Server).Serve in goroutine 167304
+	net/http/server.go:3290 +0x4b4
+
+goroutine 7181397 [IO wait]:
+internal/poll.runtime_pollWait(0x7e3a683179b0, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc001dec800?, 0xc0029d9000?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc001dec800, {0xc0029d9000, 0x1000, 0x1000})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc001dec800, {0xc0029d9000?, 0x0?, 0xc000ffea80?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc000ed21c8, {0xc0029d9000?, 0x0?, 0xc00132afc0?})
+	net/net.go:179 +0x45
+net/http.(*persistConn).Read(0xc001adca20, {0xc0029d9000?, 0xc00157d920?, 0xc0022a6d38?})
+	net/http/transport.go:1977 +0x4a
+bufio.(*Reader).fill(0xc0006fa2a0)
+	bufio/bufio.go:110 +0x103
+bufio.(*Reader).Peek(0xc0006fa2a0, 0x1)
+	bufio/bufio.go:148 +0x53
+net/http.(*persistConn).readLoop(0xc001adca20)
+	net/http/transport.go:2141 +0x1b9
+created by net/http.(*Transport).dialConn in goroutine 7181189
+	net/http/transport.go:1799 +0x152f
+
+goroutine 167294 [select]:
+github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*metricsUpstreamsHealthyUpdater).Init.func1()
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/metrics.go:59 +0xca
+created by github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*metricsUpstreamsHealthyUpdater).Init in goroutine 167078
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/metrics.go:46 +0x4f
+
+goroutine 7174002 [IO wait, 1 minutes]:
+internal/poll.runtime_pollWait(0x7e3a6831e008, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc001f47d80?, 0xc000f94000?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc001f47d80, {0xc000f94000, 0x240, 0x240})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc001f47d80, {0xc000f94000?, 0x7e3a684f14f8?, 0xc002a1ea38?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc000d0e170, {0xc000f94000?, 0xc00315fa58?, 0x41447b?})
+	net/net.go:179 +0x45
+crypto/tls.(*atLeastReader).Read(0xc002a1ea38, {0xc000f94000?, 0x0?, 0xc002a1ea38?})
+	crypto/tls/conn.go:806 +0x3b
+bytes.(*Buffer).ReadFrom(0xc000360d30, {0x1c916a0, 0xc002a1ea38})
+	bytes/buffer.go:211 +0x98
+crypto/tls.(*Conn).readFromUntil(0xc000360a88, {0x1c8efa0, 0xc000d0e170}, 0xc00315faa0?)
+	crypto/tls/conn.go:828 +0xde
+crypto/tls.(*Conn).readRecordOrCCS(0xc000360a88, 0x0)
+	crypto/tls/conn.go:626 +0x3cf
+crypto/tls.(*Conn).readRecord(...)
+	crypto/tls/conn.go:588
+crypto/tls.(*Conn).Read(0xc000360a88, {0xc0002d10e0, 0x9, 0x455946?})
+	crypto/tls/conn.go:1370 +0x156
+io.ReadAtLeast({0x7e3a6839f880, 0xc000360a88}, {0xc0002d10e0, 0x9, 0x9}, 0x9)
+	io/io.go:335 +0x90
+io.ReadFull(...)
+	io/io.go:354
+net/http.http2readFrameHeader({0xc0002d10e0, 0x9, 0x0?}, {0x7e3a6839f880?, 0xc000360a88?})
+	net/http/h2_bundle.go:1638 +0x65
+net/http.(*http2Framer).ReadFrame(0xc0002d10a0)
+	net/http/h2_bundle.go:1902 +0x85
+net/http.(*http2serverConn).readFrames(0xc000b38680)
+	net/http/h2_bundle.go:4634 +0x87
+created by net/http.(*http2serverConn).serve in goroutine 7173968
+	net/http/h2_bundle.go:4746 +0x56a
+
+goroutine 7181287 [select]:
+net/http.(*persistConn).writeLoop(0xc002607680)
+	net/http/transport.go:2458 +0xf0
+created by net/http.(*Transport).dialConn in goroutine 7181144
+	net/http/transport.go:1800 +0x1585
+
+goroutine 7164525 [IO wait, 2 minutes]:
+internal/poll.runtime_pollWait(0x7e3a683177c0, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc001d45100?, 0xc000712900?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc001d45100, {0xc000712900, 0x240, 0x240})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc001d45100, {0xc000712900?, 0x7e3a60f7d7a8?, 0xc002714438?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc00097c158, {0xc000712900?, 0xc00222d390?, 0x41447b?})
+	net/net.go:179 +0x45
+crypto/tls.(*atLeastReader).Read(0xc002714438, {0xc000712900?, 0x0?, 0xc002714438?})
+	crypto/tls/conn.go:806 +0x3b
+bytes.(*Buffer).ReadFrom(0xc001fa1430, {0x1c916a0, 0xc002714438})
+	bytes/buffer.go:211 +0x98
+crypto/tls.(*Conn).readFromUntil(0xc001fa1188, {0x1c8efa0, 0xc00097c158}, 0x1879da0?)
+	crypto/tls/conn.go:828 +0xde
+crypto/tls.(*Conn).readRecordOrCCS(0xc001fa1188, 0x0)
+	crypto/tls/conn.go:626 +0x3cf
+crypto/tls.(*Conn).readRecord(...)
+	crypto/tls/conn.go:588
+crypto/tls.(*Conn).readHandshakeBytes(0xc001fa1188, 0x4)
+	crypto/tls/conn.go:1075 +0x51
+crypto/tls.(*Conn).readHandshake(0xc001fa1188, {0x0, 0x0})
+	crypto/tls/conn.go:1086 +0x34
+crypto/tls.(*Conn).readClientHello(0xc001fa1188, {0x1c9e848, 0xc0024079a0})
+	crypto/tls/handshake_server.go:135 +0x3e
+crypto/tls.(*Conn).serverHandshake(0xc001fa1188, {0x1c9e848, 0xc0024079a0})
+	crypto/tls/handshake_server.go:42 +0x3a
+crypto/tls.(*Conn).handshakeContext(0xc001fa1188, {0x1c9e810, 0xc000a8aa20})
+	crypto/tls/conn.go:1553 +0x3cb
+crypto/tls.(*Conn).HandshakeContext(...)
+	crypto/tls/conn.go:1493
+net/http.(*conn).serve(0xc000fa8090, {0x1c9e810, 0xc00069b0e0})
+	net/http/server.go:1926 +0xe85
+created by net/http.(*Server).Serve in goroutine 167304
+	net/http/server.go:3290 +0x4b4
+
+goroutine 7181364 [select]:
+net/http.(*persistConn).writeLoop(0xc001371320)
+	net/http/transport.go:2458 +0xf0
+created by net/http.(*Transport).dialConn in goroutine 7181112
+	net/http/transport.go:1800 +0x1585
+
+goroutine 7181179 [IO wait]:
+internal/poll.runtime_pollWait(0x7e3a6831f080, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc002d96d80?, 0xc0029dd000?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc002d96d80, {0xc0029dd000, 0x1000, 0x1000})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc002d96d80, {0xc0029dd000?, 0x0?, 0xc0011d8fc0?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc00258e028, {0xc0029dd000?, 0xc0028ad700?, 0xc0004cce00?})
+	net/net.go:179 +0x45
+net/http.(*persistConn).Read(0xc0024aec60, {0xc0029dd000?, 0xc000a86060?, 0xc0023d0d38?})
+	net/http/transport.go:1977 +0x4a
+bufio.(*Reader).fill(0xc0036e21e0)
+	bufio/bufio.go:110 +0x103
+bufio.(*Reader).Peek(0xc0036e21e0, 0x1)
+	bufio/bufio.go:148 +0x53
+net/http.(*persistConn).readLoop(0xc0024aec60)
+	net/http/transport.go:2141 +0x1b9
+created by net/http.(*Transport).dialConn in goroutine 7180937
+	net/http/transport.go:1799 +0x152f
+
+goroutine 7151046 [IO wait, 4 minutes]:
+internal/poll.runtime_pollWait(0x7e3a683babb8, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc0023a4d80?, 0xc001236000?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc0023a4d80, {0xc001236000, 0x800, 0x800})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc0023a4d80, {0xc001236000?, 0x7e3a686f9530?, 0xc001b0adc8?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc0014b0058, {0xc001236000?, 0xc000e4da58?, 0x41447b?})
+	net/net.go:179 +0x45
+crypto/tls.(*atLeastReader).Read(0xc001b0adc8, {0xc001236000?, 0x0?, 0xc001b0adc8?})
+	crypto/tls/conn.go:806 +0x3b
+bytes.(*Buffer).ReadFrom(0xc000f869b0, {0x1c916a0, 0xc001b0adc8})
+	bytes/buffer.go:211 +0x98
+crypto/tls.(*Conn).readFromUntil(0xc000f86708, {0x1c8efa0, 0xc0014b0058}, 0xc000e4daa0?)
+	crypto/tls/conn.go:828 +0xde
+crypto/tls.(*Conn).readRecordOrCCS(0xc000f86708, 0x0)
+	crypto/tls/conn.go:626 +0x3cf
+crypto/tls.(*Conn).readRecord(...)
+	crypto/tls/conn.go:588
+crypto/tls.(*Conn).Read(0xc000f86708, {0xc002098e40, 0x9, 0x455946?})
+	crypto/tls/conn.go:1370 +0x156
+io.ReadAtLeast({0x7e3a6839f880, 0xc000f86708}, {0xc002098e40, 0x9, 0x9}, 0x9)
+	io/io.go:335 +0x90
+io.ReadFull(...)
+	io/io.go:354
+net/http.http2readFrameHeader({0xc002098e40, 0x9, 0x0?}, {0x7e3a6839f880?, 0xc000f86708?})
+	net/http/h2_bundle.go:1638 +0x65
+net/http.(*http2Framer).ReadFrame(0xc002098e00)
+	net/http/h2_bundle.go:1902 +0x85
+net/http.(*http2serverConn).readFrames(0xc000a34680)
+	net/http/h2_bundle.go:4634 +0x87
+created by net/http.(*http2serverConn).serve in goroutine 7150390
+	net/http/h2_bundle.go:4746 +0x56a
+
+goroutine 7181467 [IO wait]:
+internal/poll.runtime_pollWait(0x7e3a684c1110, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc001be5b00?, 0xc001b0fd40?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc001be5b00, {0xc001b0fd40, 0x240, 0x240})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc001be5b00, {0xc001b0fd40?, 0x7e3a686de148?, 0xc00031ddb8?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc001c34090, {0xc001b0fd40?, 0xc000f67340?, 0x41447b?})
+	net/net.go:179 +0x45
+crypto/tls.(*atLeastReader).Read(0xc00031ddb8, {0xc001b0fd40?, 0x0?, 0xc00031ddb8?})
+	crypto/tls/conn.go:806 +0x3b
+bytes.(*Buffer).ReadFrom(0xc000c9f430, {0x1c916a0, 0xc00031ddb8})
+	bytes/buffer.go:211 +0x98
+crypto/tls.(*Conn).readFromUntil(0xc000c9f188, {0x1c8efa0, 0xc001c34090}, 0xc000f67388?)
+	crypto/tls/conn.go:828 +0xde
+crypto/tls.(*Conn).readRecordOrCCS(0xc000c9f188, 0x0)
+	crypto/tls/conn.go:626 +0x3cf
+crypto/tls.(*Conn).readRecord(...)
+	crypto/tls/conn.go:588
+crypto/tls.(*Conn).Read(0xc000c9f188, {0xc001212000, 0x1000, 0xc0000ff008?})
+	crypto/tls/conn.go:1370 +0x156
+net/http.(*connReader).Read(0xc001dd0b10, {0xc001212000, 0x1000, 0x1000})
+	net/http/server.go:789 +0x14b
+bufio.(*Reader).fill(0xc002f15080)
+	bufio/bufio.go:110 +0x103
+bufio.(*Reader).ReadSlice(0xc002f15080, 0xa)
+	bufio/bufio.go:376 +0x29
+bufio.(*Reader).ReadLine(0xc002f15080)
+	bufio/bufio.go:405 +0x25
+net/textproto.(*Reader).readLineSlice(0xc000f96b10, 0xffffffffffffffff)
+	net/textproto/reader.go:63 +0xa5
+net/textproto.(*Reader).ReadLine(...)
+	net/textproto/reader.go:43
+net/http.readRequest(0xc002f15080)
+	net/http/request.go:1059 +0xb5
+net/http.(*conn).readRequest(0xc000c24b40, {0x1c9e848, 0xc000886b90})
+	net/http/server.go:1004 +0x248
+net/http.(*conn).serve(0xc000c24b40, {0x1c9e810, 0xc00069b0e0})
+	net/http/server.go:1969 +0x339
+created by net/http.(*Server).Serve in goroutine 167304
+	net/http/server.go:3290 +0x4b4
+
+goroutine 167087 [select]:
+github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*metricsUpstreamsHealthyUpdater).Init.func1()
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/metrics.go:59 +0xca
+created by github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*metricsUpstreamsHealthyUpdater).Init in goroutine 167078
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/metrics.go:46 +0x4f
+
+goroutine 7173968 [select, 1 minutes]:
+net/http.(*http2serverConn).serve(0xc000b38680)
+	net/http/h2_bundle.go:4754 +0x897
+net/http.(*http2Server).ServeConn(0xc001e30a50, {0x1ca6cf8, 0xc000360a88}, 0xc0020d1b30)
+	net/http/h2_bundle.go:4342 +0xbad
+net/http.http2ConfigureServer.func1(0xc0002fbc20, 0xc000360a88, {0x1c8f6c0, 0xc00139a100})
+	net/http/h2_bundle.go:4132 +0x125
+net/http.(*conn).serve(0xc002cbf4d0, {0x1c9e810, 0xc00069b0e0})
+	net/http/server.go:1952 +0x12f3
+created by net/http.(*Server).Serve in goroutine 167304
+	net/http/server.go:3290 +0x4b4
+
+goroutine 7181307 [select]:
+net/http.(*persistConn).writeLoop(0xc001c24ea0)
+	net/http/transport.go:2458 +0xf0
+created by net/http.(*Transport).dialConn in goroutine 7181173
+	net/http/transport.go:1800 +0x1585
+
+goroutine 7164242 [IO wait, 2 minutes]:
+internal/poll.runtime_pollWait(0x7e3a6860ca10, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc0023a4b80?, 0xc000802240?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc0023a4b80, {0xc000802240, 0x240, 0x240})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc0023a4b80, {0xc000802240?, 0x7e3a684f14f8?, 0xc002a1ee58?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc0014dc090, {0xc000802240?, 0xc001fb7390?, 0x41447b?})
+	net/net.go:179 +0x45
+crypto/tls.(*atLeastReader).Read(0xc002a1ee58, {0xc000802240?, 0x0?, 0xc002a1ee58?})
+	crypto/tls/conn.go:806 +0x3b
+bytes.(*Buffer).ReadFrom(0xc000b9c630, {0x1c916a0, 0xc002a1ee58})
+	bytes/buffer.go:211 +0x98
+crypto/tls.(*Conn).readFromUntil(0xc000b9c388, {0x1c8efa0, 0xc0014dc090}, 0x0?)
+	crypto/tls/conn.go:828 +0xde
+crypto/tls.(*Conn).readRecordOrCCS(0xc000b9c388, 0x0)
+	crypto/tls/conn.go:626 +0x3cf
+crypto/tls.(*Conn).readRecord(...)
+	crypto/tls/conn.go:588
+crypto/tls.(*Conn).readHandshakeBytes(0xc000b9c388, 0x4)
+	crypto/tls/conn.go:1075 +0x51
+crypto/tls.(*Conn).readHandshake(0xc000b9c388, {0x0, 0x0})
+	crypto/tls/conn.go:1086 +0x34
+crypto/tls.(*Conn).readClientHello(0xc000b9c388, {0x1c9e848, 0xc00066b360})
+	crypto/tls/handshake_server.go:135 +0x3e
+crypto/tls.(*Conn).serverHandshake(0xc000b9c388, {0x1c9e848, 0xc00066b360})
+	crypto/tls/handshake_server.go:42 +0x3a
+crypto/tls.(*Conn).handshakeContext(0xc000b9c388, {0x1c9e810, 0xc003425740})
+	crypto/tls/conn.go:1553 +0x3cb
+crypto/tls.(*Conn).HandshakeContext(...)
+	crypto/tls/conn.go:1493
+net/http.(*conn).serve(0xc00137cd80, {0x1c9e810, 0xc00069b0e0})
+	net/http/server.go:1926 +0xe85
+created by net/http.(*Server).Serve in goroutine 167304
+	net/http/server.go:3290 +0x4b4
+
+goroutine 7164529 [IO wait, 2 minutes]:
+internal/poll.runtime_pollWait(0x7e3a68764608, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc001b34900?, 0xc000e48000?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc001b34900, {0xc000e48000, 0xa80, 0xa80})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc001b34900, {0xc000e48000?, 0x7e3a605c6458?, 0xc0018e3ba8?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc0014dc198, {0xc000e48000?, 0xc001565a58?, 0x41447b?})
+	net/net.go:179 +0x45
+crypto/tls.(*atLeastReader).Read(0xc0018e3ba8, {0xc000e48000?, 0x0?, 0xc0018e3ba8?})
+	crypto/tls/conn.go:806 +0x3b
+bytes.(*Buffer).ReadFrom(0xc0012b9430, {0x1c916a0, 0xc0018e3ba8})
+	bytes/buffer.go:211 +0x98
+crypto/tls.(*Conn).readFromUntil(0xc0012b9188, {0x1c8efa0, 0xc0014dc198}, 0xc001565aa0?)
+	crypto/tls/conn.go:828 +0xde
+crypto/tls.(*Conn).readRecordOrCCS(0xc0012b9188, 0x0)
+	crypto/tls/conn.go:626 +0x3cf
+crypto/tls.(*Conn).readRecord(...)
+	crypto/tls/conn.go:588
+crypto/tls.(*Conn).Read(0xc0012b9188, {0xc00062b2a0, 0x9, 0x455946?})
+	crypto/tls/conn.go:1370 +0x156
+io.ReadAtLeast({0x7e3a6839f880, 0xc0012b9188}, {0xc00062b2a0, 0x9, 0x9}, 0x9)
+	io/io.go:335 +0x90
+io.ReadFull(...)
+	io/io.go:354
+net/http.http2readFrameHeader({0xc00062b2a0, 0x9, 0x0?}, {0x7e3a6839f880?, 0xc0012b9188?})
+	net/http/h2_bundle.go:1638 +0x65
+net/http.(*http2Framer).ReadFrame(0xc00062b260)
+	net/http/h2_bundle.go:1902 +0x85
+net/http.(*http2serverConn).readFrames(0xc002018820)
+	net/http/h2_bundle.go:4634 +0x87
+created by net/http.(*http2serverConn).serve in goroutine 7164372
+	net/http/h2_bundle.go:4746 +0x56a
+
+goroutine 7181608 [select]:
+net/http.(*persistConn).writeLoop(0xc002b8c900)
+	net/http/transport.go:2458 +0xf0
+created by net/http.(*Transport).dialConn in goroutine 7181553
+	net/http/transport.go:1800 +0x1585
+
+goroutine 7166263 [select]:
+net/http.(*persistConn).writeLoop(0xc0015278c0)
+	net/http/transport.go:2458 +0xf0
+created by net/http.(*Transport).dialConn in goroutine 7166278
+	net/http/transport.go:1800 +0x1585
+
+goroutine 7181607 [IO wait]:
+internal/poll.runtime_pollWait(0x7e3a68712f98, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc002eb4880?, 0xc001006000?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc002eb4880, {0xc001006000, 0x1000, 0x1000})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc002eb4880, {0xc001006000?, 0x0?, 0xc000fa28c0?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc000148720, {0xc001006000?, 0xc00157c700?, 0xc000ed9a40?})
+	net/net.go:179 +0x45
+net/http.(*persistConn).Read(0xc002b8c900, {0xc001006000?, 0xc001d062a0?, 0xc001f69d38?})
+	net/http/transport.go:1977 +0x4a
+bufio.(*Reader).fill(0xc002faf0e0)
+	bufio/bufio.go:110 +0x103
+bufio.(*Reader).Peek(0xc002faf0e0, 0x1)
+	bufio/bufio.go:148 +0x53
+net/http.(*persistConn).readLoop(0xc002b8c900)
+	net/http/transport.go:2141 +0x1b9
+created by net/http.(*Transport).dialConn in goroutine 7181553
+	net/http/transport.go:1799 +0x152f
+
+goroutine 7173398 [select, 1 minutes]:
+net/http.(*http2serverConn).serve(0xc000b38b60)
+	net/http/h2_bundle.go:4754 +0x897
+net/http.(*http2Server).ServeConn(0xc001e30a50, {0x1ca6cf8, 0xc001aaa388}, 0xc000ce7b30)
+	net/http/h2_bundle.go:4342 +0xbad
+net/http.http2ConfigureServer.func1(0xc0002fbc20, 0xc001aaa388, {0x1c8f6c0, 0xc001c16e00})
+	net/http/h2_bundle.go:4132 +0x125
+net/http.(*conn).serve(0xc001679ef0, {0x1c9e810, 0xc00069b0e0})
+	net/http/server.go:1952 +0x12f3
+created by net/http.(*Server).Serve in goroutine 167304
+	net/http/server.go:3290 +0x4b4
+
+goroutine 7181378 [select]:
+net/http.(*persistConn).writeLoop(0xc001adc000)
+	net/http/transport.go:2458 +0xf0
+created by net/http.(*Transport).dialConn in goroutine 7181187
+	net/http/transport.go:1800 +0x1585
+
+goroutine 7178150 [IO wait]:
+internal/poll.runtime_pollWait(0x7e3a683a07a0, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc0024cf780?, 0xc000a58000?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc0024cf780, {0xc000a58000, 0x1000, 0x1000})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc0024cf780, {0xc000a58000?, 0x0?, 0xc000f25180?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc0027320d8, {0xc000a58000?, 0xc0012dc000?, 0xc000a01a40?})
+	net/net.go:179 +0x45
+net/http.(*persistConn).Read(0xc0017ff200, {0xc000a58000?, 0xc000b23320?, 0xc002640d38?})
+	net/http/transport.go:1977 +0x4a
+bufio.(*Reader).fill(0xc002bab800)
+	bufio/bufio.go:110 +0x103
+bufio.(*Reader).Peek(0xc002bab800, 0x1)
+	bufio/bufio.go:148 +0x53
+net/http.(*persistConn).readLoop(0xc0017ff200)
+	net/http/transport.go:2141 +0x1b9
+created by net/http.(*Transport).dialConn in goroutine 7178148
+	net/http/transport.go:1799 +0x152f
+
+goroutine 7181652 [IO wait]:
+internal/poll.runtime_pollWait(0x7e3a684c0d30, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc000c39a00?, 0xc000fda000?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc000c39a00, {0xc000fda000, 0x1000, 0x1000})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc000c39a00, {0xc000fda000?, 0x29746a0?, 0x7e3a685ec120?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc001392150, {0xc000fda000?, 0xc0021decf8?, 0x41447b?})
+	net/net.go:179 +0x45
+net/http.(*persistConn).Read(0xc00150d9e0, {0xc000fda000?, 0x40bc25?, 0x60?})
+	net/http/transport.go:1977 +0x4a
+bufio.(*Reader).fill(0xc00293dd40)
+	bufio/bufio.go:110 +0x103
+bufio.(*Reader).Peek(0xc00293dd40, 0x1)
+	bufio/bufio.go:148 +0x53
+net/http.(*persistConn).readLoop(0xc00150d9e0)
+	net/http/transport.go:2141 +0x1b9
+created by net/http.(*Transport).dialConn in goroutine 7181618
+	net/http/transport.go:1799 +0x152f
+
+goroutine 7181668 [IO wait]:
+internal/poll.runtime_pollWait(0x7e3ab043f438, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc001ded400?, 0xc00102c000?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc001ded400, {0xc00102c000, 0x1000, 0x1000})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc001ded400, {0xc00102c000?, 0x414825?, 0x18?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc000148790, {0xc00102c000?, 0xc001b76cf8?, 0x41447b?})
+	net/net.go:179 +0x45
+net/http.(*persistConn).Read(0xc00018cfc0, {0xc00102c000?, 0x40bc25?, 0x60?})
+	net/http/transport.go:1977 +0x4a
+bufio.(*Reader).fill(0xc001ba8360)
+	bufio/bufio.go:110 +0x103
+bufio.(*Reader).Peek(0xc001ba8360, 0x1)
+	bufio/bufio.go:148 +0x53
+net/http.(*persistConn).readLoop(0xc00018cfc0)
+	net/http/transport.go:2141 +0x1b9
+created by net/http.(*Transport).dialConn in goroutine 7181597
+	net/http/transport.go:1799 +0x152f
+
+goroutine 7172490 [select, 1 minutes]:
+net/http.(*http2serverConn).serve(0xc002018ea0)
+	net/http/h2_bundle.go:4754 +0x897
+net/http.(*http2Server).ServeConn(0xc001e30a50, {0x1ca6cf8, 0xc001f27188}, 0xc000fe5b30)
+	net/http/h2_bundle.go:4342 +0xbad
+net/http.http2ConfigureServer.func1(0xc0002fbc20, 0xc001f27188, {0x1c8f6c0, 0xc001e24280})
+	net/http/h2_bundle.go:4132 +0x125
+net/http.(*conn).serve(0xc0005ee7e0, {0x1c9e810, 0xc00069b0e0})
+	net/http/server.go:1952 +0x12f3
+created by net/http.(*Server).Serve in goroutine 167304
+	net/http/server.go:3290 +0x4b4
+
+goroutine 7181698 [IO wait]:
+internal/poll.runtime_pollWait(0x7e3ab0453890, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc000c39d80?, 0xc00113c000?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc000c39d80, {0xc00113c000, 0x1000, 0x1000})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc000c39d80, {0xc00113c000?, 0x414825?, 0x18?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc001b88170, {0xc00113c000?, 0xc0020a5cf8?, 0x41447b?})
+	net/net.go:179 +0x45
+net/http.(*persistConn).Read(0xc002966d80, {0xc00113c000?, 0x40bc25?, 0x60?})
+	net/http/transport.go:1977 +0x4a
+bufio.(*Reader).fill(0xc001d9a5a0)
+	bufio/bufio.go:110 +0x103
+bufio.(*Reader).Peek(0xc001d9a5a0, 0x1)
+	bufio/bufio.go:148 +0x53
+net/http.(*persistConn).readLoop(0xc002966d80)
+	net/http/transport.go:2141 +0x1b9
+created by net/http.(*Transport).dialConn in goroutine 7181622
+	net/http/transport.go:1799 +0x152f
+
+goroutine 7164372 [select, 2 minutes]:
+net/http.(*http2serverConn).serve(0xc002018820)
+	net/http/h2_bundle.go:4754 +0x897
+net/http.(*http2Server).ServeConn(0xc001e30a50, {0x1ca6cf8, 0xc0012b9188}, 0xc0011e5b30)
+	net/http/h2_bundle.go:4342 +0xbad
+net/http.http2ConfigureServer.func1(0xc0002fbc20, 0xc0012b9188, {0x1c8f6c0, 0xc0016adc20})
+	net/http/h2_bundle.go:4132 +0x125
+net/http.(*conn).serve(0xc00228ea20, {0x1c9e810, 0xc00069b0e0})
+	net/http/server.go:1952 +0x12f3
+created by net/http.(*Server).Serve in goroutine 167304
+	net/http/server.go:3290 +0x4b4
+
+goroutine 7170312 [IO wait, 1 minutes]:
+internal/poll.runtime_pollWait(0x7e3ab043f058, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc001f46480?, 0xc001d03d40?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc001f46480, {0xc001d03d40, 0x240, 0x240})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc001f46480, {0xc001d03d40?, 0x7e3a6856a180?, 0xc001d847c8?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc00258e018, {0xc001d03d40?, 0xc0028c6a58?, 0x41447b?})
+	net/net.go:179 +0x45
+crypto/tls.(*atLeastReader).Read(0xc001d847c8, {0xc001d03d40?, 0x0?, 0xc001d847c8?})
+	crypto/tls/conn.go:806 +0x3b
+bytes.(*Buffer).ReadFrom(0xc001329430, {0x1c916a0, 0xc001d847c8})
+	bytes/buffer.go:211 +0x98
+crypto/tls.(*Conn).readFromUntil(0xc001329188, {0x1c8efa0, 0xc00258e018}, 0xc0028c6aa0?)
+	crypto/tls/conn.go:828 +0xde
+crypto/tls.(*Conn).readRecordOrCCS(0xc001329188, 0x0)
+	crypto/tls/conn.go:626 +0x3cf
+crypto/tls.(*Conn).readRecord(...)
+	crypto/tls/conn.go:588
+crypto/tls.(*Conn).Read(0xc001329188, {0xc001ba1540, 0x9, 0x455946?})
+	crypto/tls/conn.go:1370 +0x156
+io.ReadAtLeast({0x7e3a6839f880, 0xc001329188}, {0xc001ba1540, 0x9, 0x9}, 0x9)
+	io/io.go:335 +0x90
+io.ReadFull(...)
+	io/io.go:354
+net/http.http2readFrameHeader({0xc001ba1540, 0x9, 0x0?}, {0x7e3a6839f880?, 0xc001329188?})
+	net/http/h2_bundle.go:1638 +0x65
+net/http.(*http2Framer).ReadFrame(0xc001ba1500)
+	net/http/h2_bundle.go:1902 +0x85
+net/http.(*http2serverConn).readFrames(0xc000a35d40)
+	net/http/h2_bundle.go:4634 +0x87
+created by net/http.(*http2serverConn).serve in goroutine 7170295
+	net/http/h2_bundle.go:4746 +0x56a
+
+goroutine 7181637 [select]:
+net/http.(*persistConn).writeLoop(0xc00091fd40)
+	net/http/transport.go:2458 +0xf0
+created by net/http.(*Transport).dialConn in goroutine 7181563
+	net/http/transport.go:1800 +0x1585
+
+goroutine 7155523 [select]:
+net/http.(*persistConn).writeLoop(0xc002960fc0)
+	net/http/transport.go:2458 +0xf0
+created by net/http.(*Transport).dialConn in goroutine 7155498
+	net/http/transport.go:1800 +0x1585
+
+goroutine 167304 [IO wait]:
+internal/poll.runtime_pollWait(0x7e3a68764700, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0x3?, 0x1?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Accept(0xc002882280)
+	internal/poll/fd_unix.go:611 +0x2ac
+net.(*netFD).accept(0xc002882280)
+	net/fd_unix.go:172 +0x29
+net.(*TCPListener).accept(0xc001d1c9a0)
+	net/tcpsock_posix.go:159 +0x1e
+net.(*TCPListener).Accept(0xc001d1c9a0)
+	net/tcpsock.go:327 +0x30
+crypto/tls.(*listener).Accept(0xc000576a80)
+	crypto/tls/tls.go:66 +0x27
+net/http.(*Server).Serve(0xc0002fbc20, {0x1c9c098, 0xc000576a80})
+	net/http/server.go:3260 +0x33e
+created by github.com/caddyserver/caddy/v2/modules/caddyhttp.(*App).Start in goroutine 167078
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/app.go:462 +0x1aaf
+
+goroutine 7151651 [select, 4 minutes]:
+net/http.(*http2serverConn).serve(0xc0020189c0)
+	net/http/h2_bundle.go:4754 +0x897
+net/http.(*http2Server).ServeConn(0xc001e30a50, {0x1ca6cf8, 0xc001f26708}, 0xc0015c7b30)
+	net/http/h2_bundle.go:4342 +0xbad
+net/http.http2ConfigureServer.func1(0xc0002fbc20, 0xc001f26708, {0x1c8f6c0, 0xc002304e80})
+	net/http/h2_bundle.go:4132 +0x125
+net/http.(*conn).serve(0xc000a61d40, {0x1c9e810, 0xc00069b0e0})
+	net/http/server.go:1952 +0x12f3
+created by net/http.(*Server).Serve in goroutine 167304
+	net/http/server.go:3290 +0x4b4
+
+goroutine 7181654 [IO wait]:
+internal/poll.runtime_pollWait(0x7e3a685f25f0, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc001c40a00?, 0xc000fee000?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc001c40a00, {0xc000fee000, 0x1000, 0x1000})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc001c40a00, {0xc000fee000?, 0x0?, 0xc001b861c0?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc001392158, {0xc000fee000?, 0x0?, 0xc001a468c0?})
+	net/net.go:179 +0x45
+net/http.(*persistConn).Read(0xc002318000, {0xc000fee000?, 0xc00288b680?, 0xc0023ded38?})
+	net/http/transport.go:1977 +0x4a
+bufio.(*Reader).fill(0xc00293dda0)
+	bufio/bufio.go:110 +0x103
+bufio.(*Reader).Peek(0xc00293dda0, 0x1)
+	bufio/bufio.go:148 +0x53
+net/http.(*persistConn).readLoop(0xc002318000)
+	net/http/transport.go:2141 +0x1b9
+created by net/http.(*Transport).dialConn in goroutine 7181628
+	net/http/transport.go:1799 +0x152f
+
+goroutine 7171087 [select, 1 minutes]:
+net/http.(*http2serverConn).serve(0xc000a35ba0)
+	net/http/h2_bundle.go:4754 +0x897
+net/http.(*http2Server).ServeConn(0xc001e30a50, {0x1ca6cf8, 0xc001fa1508}, 0xc001089b30)
+	net/http/h2_bundle.go:4342 +0xbad
+net/http.http2ConfigureServer.func1(0xc0002fbc20, 0xc001fa1508, {0x1c8f6c0, 0xc00139bea0})
+	net/http/h2_bundle.go:4132 +0x125
+net/http.(*conn).serve(0xc001da1440, {0x1c9e810, 0xc00069b0e0})
+	net/http/server.go:1952 +0x12f3
+created by net/http.(*Server).Serve in goroutine 167304
+	net/http/server.go:3290 +0x4b4
+
+goroutine 7181180 [select]:
+net/http.(*persistConn).writeLoop(0xc0024aec60)
+	net/http/transport.go:2458 +0xf0
+created by net/http.(*Transport).dialConn in goroutine 7180937
+	net/http/transport.go:1800 +0x1585
+
+goroutine 7181648 [select]:
+net/http.(*persistConn).writeLoop(0xc00150cb40)
+	net/http/transport.go:2458 +0xf0
+created by net/http.(*Transport).dialConn in goroutine 7181583
+	net/http/transport.go:1800 +0x1585
+
+goroutine 7173325 [IO wait, 1 minutes]:
+internal/poll.runtime_pollWait(0x7e3a6037f100, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc001d44000?, 0xc001838000?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc001d44000, {0xc001838000, 0x800, 0x800})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc001d44000, {0xc001838000?, 0x7e3a605c6458?, 0xc0018e2318?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc001b14000, {0xc001838000?, 0xc002952a58?, 0x4144a5?})
+	net/net.go:179 +0x45
+crypto/tls.(*atLeastReader).Read(0xc0018e2318, {0xc001838000?, 0xc000f24000?, 0xc0018e2318?})
+	crypto/tls/conn.go:806 +0x3b
+bytes.(*Buffer).ReadFrom(0xc0012202b0, {0x1c916a0, 0xc0018e2318})
+	bytes/buffer.go:211 +0x98
+crypto/tls.(*Conn).readFromUntil(0xc001220008, {0x1c8efa0, 0xc001b14000}, 0xc002952aa0?)
+	crypto/tls/conn.go:828 +0xde
+crypto/tls.(*Conn).readRecordOrCCS(0xc001220008, 0x0)
+	crypto/tls/conn.go:626 +0x3cf
+crypto/tls.(*Conn).readRecord(...)
+	crypto/tls/conn.go:588
+crypto/tls.(*Conn).Read(0xc001220008, {0xc001888c80, 0x9, 0x455946?})
+	crypto/tls/conn.go:1370 +0x156
+io.ReadAtLeast({0x7e3a6839f880, 0xc001220008}, {0xc001888c80, 0x9, 0x9}, 0x9)
+	io/io.go:335 +0x90
+io.ReadFull(...)
+	io/io.go:354
+net/http.http2readFrameHeader({0xc001888c80, 0x9, 0x0?}, {0x7e3a6839f880?, 0xc001220008?})
+	net/http/h2_bundle.go:1638 +0x65
+net/http.(*http2Framer).ReadFrame(0xc001888c40)
+	net/http/h2_bundle.go:1902 +0x85
+net/http.(*http2serverConn).readFrames(0xc000a356c0)
+	net/http/h2_bundle.go:4634 +0x87
+created by net/http.(*http2serverConn).serve in goroutine 7172509
+	net/http/h2_bundle.go:4746 +0x56a
+
+goroutine 7167926 [select, 2 minutes]:
+net/http.(*http2serverConn).serve(0xc000a35040)
+	net/http/h2_bundle.go:4754 +0x897
+net/http.(*http2Server).ServeConn(0xc001e30a50, {0x1ca6cf8, 0xc0012eee08}, 0xc00143bb30)
+	net/http/h2_bundle.go:4342 +0xbad
+net/http.http2ConfigureServer.func1(0xc0002fbc20, 0xc0012eee08, {0x1c8f6c0, 0xc0016ac2e0})
+	net/http/h2_bundle.go:4132 +0x125
+net/http.(*conn).serve(0xc002e35a70, {0x1c9e810, 0xc00069b0e0})
+	net/http/server.go:1952 +0x12f3
+created by net/http.(*Server).Serve in goroutine 167304
+	net/http/server.go:3290 +0x4b4
+
+goroutine 7170295 [select, 1 minutes]:
+net/http.(*http2serverConn).serve(0xc000a35d40)
+	net/http/h2_bundle.go:4754 +0x897
+net/http.(*http2Server).ServeConn(0xc001e30a50, {0x1ca6cf8, 0xc001329188}, 0xc000967b30)
+	net/http/h2_bundle.go:4342 +0xbad
+net/http.http2ConfigureServer.func1(0xc0002fbc20, 0xc001329188, {0x1c8f6c0, 0xc002305cc0})
+	net/http/h2_bundle.go:4132 +0x125
+net/http.(*conn).serve(0xc003696ab0, {0x1c9e810, 0xc00069b0e0})
+	net/http/server.go:1952 +0x12f3
+created by net/http.(*Server).Serve in goroutine 167304
+	net/http/server.go:3290 +0x4b4
+
+goroutine 7168303 [select, 2 minutes]:
+net/http.(*http2serverConn).serve(0xc000a35a00)
+	net/http/h2_bundle.go:4754 +0x897
+net/http.(*http2Server).ServeConn(0xc001e30a50, {0x1ca6cf8, 0xc00133e008}, 0xc001973b30)
+	net/http/h2_bundle.go:4342 +0xbad
+net/http.http2ConfigureServer.func1(0xc0002fbc20, 0xc00133e008, {0x1c8f6c0, 0xc0016fe380})
+	net/http/h2_bundle.go:4132 +0x125
+net/http.(*conn).serve(0xc001da1dd0, {0x1c9e810, 0xc00069b0e0})
+	net/http/server.go:1952 +0x12f3
+created by net/http.(*Server).Serve in goroutine 167304
+	net/http/server.go:3290 +0x4b4
+
+goroutine 7181300 [IO wait]:
+internal/poll.runtime_pollWait(0x7e3a682e2e40, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc0017dca80?, 0xc00293a000?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc0017dca80, {0xc00293a000, 0x1000, 0x1000})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc0017dca80, {0xc00293a000?, 0x0?, 0xc000872a80?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc00013a288, {0xc00293a000?, 0x0?, 0xc000d55880?})
+	net/net.go:179 +0x45
+net/http.(*persistConn).Read(0xc001c24000, {0xc00293a000?, 0xc001ec9f20?, 0xc003165d38?})
+	net/http/transport.go:1977 +0x4a
+bufio.(*Reader).fill(0xc002b9a960)
+	bufio/bufio.go:110 +0x103
+bufio.(*Reader).Peek(0xc002b9a960, 0x1)
+	bufio/bufio.go:148 +0x53
+net/http.(*persistConn).readLoop(0xc001c24000)
+	net/http/transport.go:2141 +0x1b9
+created by net/http.(*Transport).dialConn in goroutine 7180913
+	net/http/transport.go:1799 +0x152f
+
+goroutine 167283 [select]:
+github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*metricsUpstreamsHealthyUpdater).Init.func1()
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/metrics.go:59 +0xca
+created by github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*metricsUpstreamsHealthyUpdater).Init in goroutine 167078
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/metrics.go:46 +0x4f
+
+goroutine 167289 [select]:
+github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*metricsUpstreamsHealthyUpdater).Init.func1()
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/metrics.go:59 +0xca
+created by github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy.(*metricsUpstreamsHealthyUpdater).Init in goroutine 167078
+	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/metrics.go:46 +0x4f
+
+goroutine 7166941 [select]:
+net/http.(*http2serverConn).serve(0xc000a35380)
+	net/http/h2_bundle.go:4754 +0x897
+net/http.(*http2Server).ServeConn(0xc001e30a50, {0x1ca6cf8, 0xc001cf1c08}, 0xc000ec7b30)
+	net/http/h2_bundle.go:4342 +0xbad
+net/http.http2ConfigureServer.func1(0xc0002fbc20, 0xc001cf1c08, {0x1c8f6c0, 0xc000eb3a60})
+	net/http/h2_bundle.go:4132 +0x125
+net/http.(*conn).serve(0xc002611cb0, {0x1c9e810, 0xc00069b0e0})
+	net/http/server.go:1952 +0x12f3
+created by net/http.(*Server).Serve in goroutine 167304
+	net/http/server.go:3290 +0x4b4
+
+goroutine 7180144 [IO wait]:
+internal/poll.runtime_pollWait(0x7e3a684689a8, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc002d96400?, 0xc000ccb000?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc002d96400, {0xc000ccb000, 0x1000, 0x1000})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc002d96400, {0xc000ccb000?, 0x0?, 0xc0010eea80?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc000de4020, {0xc000ccb000?, 0xc00242b100?, 0xc001e06700?})
+	net/net.go:179 +0x45
+net/http.(*persistConn).Read(0xc002b8dd40, {0xc000ccb000?, 0xc0020e07e0?, 0xc0026edd38?})
+	net/http/transport.go:1977 +0x4a
+bufio.(*Reader).fill(0xc0026d6360)
+	bufio/bufio.go:110 +0x103
+bufio.(*Reader).Peek(0xc0026d6360, 0x1)
+	bufio/bufio.go:148 +0x53
+net/http.(*persistConn).readLoop(0xc002b8dd40)
+	net/http/transport.go:2141 +0x1b9
+created by net/http.(*Transport).dialConn in goroutine 7180142
+	net/http/transport.go:1799 +0x152f
+
+goroutine 7181271 [select]:
+net/http.(*persistConn).writeLoop(0xc0017ff680)
+	net/http/transport.go:2458 +0xf0
+created by net/http.(*Transport).dialConn in goroutine 7179370
+	net/http/transport.go:1800 +0x1585
+
+goroutine 7181685 [select]:
+net/http.(*http2serverConn).serve(0xc0009244e0)
+	net/http/h2_bundle.go:4754 +0x897
+net/http.(*http2Server).ServeConn(0xc001e30a50, {0x1ca6cf8, 0xc001842008}, 0xc000e6fb30)
+	net/http/h2_bundle.go:4342 +0xbad
+net/http.http2ConfigureServer.func1(0xc0002fbc20, 0xc001842008, {0x1c8f6c0, 0xc00139b160})
+	net/http/h2_bundle.go:4132 +0x125
+net/http.(*conn).serve(0xc0001dafc0, {0x1c9e810, 0xc00069b0e0})
+	net/http/server.go:1952 +0x12f3
+created by net/http.(*Server).Serve in goroutine 167304
+	net/http/server.go:3290 +0x4b4
+
+goroutine 7152437 [IO wait, 4 minutes]:
+internal/poll.runtime_pollWait(0x7e3a68467458, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc001f47880?, 0xc00141a000?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc001f47880, {0xc00141a000, 0x800, 0x800})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc001f47880, {0xc00141a000?, 0x7e3a684dabc0?, 0xc002580708?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc001ac20d8, {0xc00141a000?, 0xc0022f6a58?, 0x41447b?})
+	net/net.go:179 +0x45
+crypto/tls.(*atLeastReader).Read(0xc002580708, {0xc00141a000?, 0x0?, 0xc002580708?})
+	crypto/tls/conn.go:806 +0x3b
+bytes.(*Buffer).ReadFrom(0xc000943b30, {0x1c916a0, 0xc002580708})
+	bytes/buffer.go:211 +0x98
+crypto/tls.(*Conn).readFromUntil(0xc000943888, {0x1c8efa0, 0xc001ac20d8}, 0xc0022f6aa0?)
+	crypto/tls/conn.go:828 +0xde
+crypto/tls.(*Conn).readRecordOrCCS(0xc000943888, 0x0)
+	crypto/tls/conn.go:626 +0x3cf
+crypto/tls.(*Conn).readRecord(...)
+	crypto/tls/conn.go:588
+crypto/tls.(*Conn).Read(0xc000943888, {0xc00115af20, 0x9, 0x455946?})
+	crypto/tls/conn.go:1370 +0x156
+io.ReadAtLeast({0x7e3a6839f880, 0xc000943888}, {0xc00115af20, 0x9, 0x9}, 0x9)
+	io/io.go:335 +0x90
+io.ReadFull(...)
+	io/io.go:354
+net/http.http2readFrameHeader({0xc00115af20, 0x9, 0x0?}, {0x7e3a6839f880?, 0xc000943888?})
+	net/http/h2_bundle.go:1638 +0x65
+net/http.(*http2Framer).ReadFrame(0xc00115aee0)
+	net/http/h2_bundle.go:1902 +0x85
+net/http.(*http2serverConn).readFrames(0xc000a351e0)
+	net/http/h2_bundle.go:4634 +0x87
+created by net/http.(*http2serverConn).serve in goroutine 7152433
+	net/http/h2_bundle.go:4746 +0x56a
+
+goroutine 7170697 [select, 1 minutes]:
+net/http.(*http2serverConn).serve(0xc000a34000)
+	net/http/h2_bundle.go:4754 +0x897
+net/http.(*http2Server).ServeConn(0xc001e30a50, {0x1ca6cf8, 0xc000e7c388}, 0xc0013f3b30)
+	net/http/h2_bundle.go:4342 +0xbad
+net/http.http2ConfigureServer.func1(0xc0002fbc20, 0xc000e7c388, {0x1c8f6c0, 0xc0023053a0})
+	net/http/h2_bundle.go:4132 +0x125
+net/http.(*conn).serve(0xc0029021b0, {0x1c9e810, 0xc00069b0e0})
+	net/http/server.go:1952 +0x12f3
+created by net/http.(*Server).Serve in goroutine 167304
+	net/http/server.go:3290 +0x4b4
+
+goroutine 7150390 [select, 4 minutes]:
+net/http.(*http2serverConn).serve(0xc000a34680)
+	net/http/h2_bundle.go:4754 +0x897
+net/http.(*http2Server).ServeConn(0xc001e30a50, {0x1ca6cf8, 0xc000f86708}, 0xc001977b30)
+	net/http/h2_bundle.go:4342 +0xbad
+net/http.http2ConfigureServer.func1(0xc0002fbc20, 0xc000f86708, {0x1c8f6c0, 0xc001d1d320})
+	net/http/h2_bundle.go:4132 +0x125
+net/http.(*conn).serve(0xc002e347e0, {0x1c9e810, 0xc00069b0e0})
+	net/http/server.go:1952 +0x12f3
+created by net/http.(*Server).Serve in goroutine 167304
+	net/http/server.go:3290 +0x4b4
+
+goroutine 7169311 [IO wait, 2 minutes]:
+internal/poll.runtime_pollWait(0x7e3a6037f3e8, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc001f47900?, 0xc0012346c0?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc001f47900, {0xc0012346c0, 0x240, 0x240})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc001f47900, {0xc0012346c0?, 0x7e3a604c0a48?, 0xc00294f200?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc002138070, {0xc0012346c0?, 0xc00271da58?, 0x41447b?})
+	net/net.go:179 +0x45
+crypto/tls.(*atLeastReader).Read(0xc00294f200, {0xc0012346c0?, 0x0?, 0xc00294f200?})
+	crypto/tls/conn.go:806 +0x3b
+bytes.(*Buffer).ReadFrom(0xc000a949b0, {0x1c916a0, 0xc00294f200})
+	bytes/buffer.go:211 +0x98
+crypto/tls.(*Conn).readFromUntil(0xc000a94708, {0x1c8efa0, 0xc002138070}, 0xc00271daa0?)
+	crypto/tls/conn.go:828 +0xde
+crypto/tls.(*Conn).readRecordOrCCS(0xc000a94708, 0x0)
+	crypto/tls/conn.go:626 +0x3cf
+crypto/tls.(*Conn).readRecord(...)
+	crypto/tls/conn.go:588
+crypto/tls.(*Conn).Read(0xc000a94708, {0xc000848ac0, 0x9, 0x455946?})
+	crypto/tls/conn.go:1370 +0x156
+io.ReadAtLeast({0x7e3a6839f880, 0xc000a94708}, {0xc000848ac0, 0x9, 0x9}, 0x9)
+	io/io.go:335 +0x90
+io.ReadFull(...)
+	io/io.go:354
+net/http.http2readFrameHeader({0xc000848ac0, 0x9, 0x0?}, {0x7e3a6839f880?, 0xc000a94708?})
+	net/http/h2_bundle.go:1638 +0x65
+net/http.(*http2Framer).ReadFrame(0xc000848a80)
+	net/http/h2_bundle.go:1902 +0x85
+net/http.(*http2serverConn).readFrames(0xc000b38820)
+	net/http/h2_bundle.go:4634 +0x87
+created by net/http.(*http2serverConn).serve in goroutine 7169269
+	net/http/h2_bundle.go:4746 +0x56a
+
+goroutine 7181686 [select]:
+net/http.(*http2serverConn).serve(0xc0005d6000)
+	net/http/h2_bundle.go:4754 +0x897
+net/http.(*http2Server).ServeConn(0xc001e30a50, {0x1ca6cf8, 0xc001843508}, 0xc000f4fb30)
+	net/http/h2_bundle.go:4342 +0xbad
+net/http.http2ConfigureServer.func1(0xc0002fbc20, 0xc001843508, {0x1c8f6c0, 0xc00269cec0})
+	net/http/h2_bundle.go:4132 +0x125
+net/http.(*conn).serve(0xc0001db050, {0x1c9e810, 0xc00069b0e0})
+	net/http/server.go:1952 +0x12f3
+created by net/http.(*Server).Serve in goroutine 167304
+	net/http/server.go:3290 +0x4b4
+
+goroutine 7179530 [select]:
+net/http.(*persistConn).writeLoop(0xc001881440)
+	net/http/transport.go:2458 +0xf0
+created by net/http.(*Transport).dialConn in goroutine 7176316
+	net/http/transport.go:1800 +0x1585
+
+goroutine 7174761 [select, 1 minutes]:
+net/http.(*http2serverConn).serve(0xc000b38ea0)
+	net/http/h2_bundle.go:4754 +0x897
+net/http.(*http2Server).ServeConn(0xc001e30a50, {0x1ca6cf8, 0xc000e05888}, 0xc000da3b30)
+	net/http/h2_bundle.go:4342 +0xbad
+net/http.http2ConfigureServer.func1(0xc0002fbc20, 0xc000e05888, {0x1c8f6c0, 0xc0027886c0})
+	net/http/h2_bundle.go:4132 +0x125
+net/http.(*conn).serve(0xc0006cf950, {0x1c9e810, 0xc00069b0e0})
+	net/http/server.go:1952 +0x12f3
+created by net/http.(*Server).Serve in goroutine 167304
+	net/http/server.go:3290 +0x4b4
+
+goroutine 7094198 [select]:
+net/http.(*persistConn).writeLoop(0xc000f46480)
+	net/http/transport.go:2458 +0xf0
+created by net/http.(*Transport).dialConn in goroutine 7094195
+	net/http/transport.go:1800 +0x1585
+
+goroutine 7171902 [IO wait, 1 minutes]:
+internal/poll.runtime_pollWait(0x7e3a680f78d0, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc002d97c80?, 0xc001b0e6c0?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc002d97c80, {0xc001b0e6c0, 0x240, 0x240})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc002d97c80, {0xc001b0e6c0?, 0x7e3a60fbf3c8?, 0xc0011390c8?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc001ac20d0, {0xc001b0e6c0?, 0xc00247aa58?, 0x41447b?})
+	net/net.go:179 +0x45
+crypto/tls.(*atLeastReader).Read(0xc0011390c8, {0xc001b0e6c0?, 0x0?, 0xc0011390c8?})
+	crypto/tls/conn.go:806 +0x3b
+bytes.(*Buffer).ReadFrom(0xc001c2e630, {0x1c916a0, 0xc0011390c8})
+	bytes/buffer.go:211 +0x98
+crypto/tls.(*Conn).readFromUntil(0xc001c2e388, {0x1c8efa0, 0xc001ac20d0}, 0xc00247aaa0?)
+	crypto/tls/conn.go:828 +0xde
+crypto/tls.(*Conn).readRecordOrCCS(0xc001c2e388, 0x0)
+	crypto/tls/conn.go:626 +0x3cf
+crypto/tls.(*Conn).readRecord(...)
+	crypto/tls/conn.go:588
+crypto/tls.(*Conn).Read(0xc001c2e388, {0xc0005e70e0, 0x9, 0x455946?})
+	crypto/tls/conn.go:1370 +0x156
+io.ReadAtLeast({0x7e3a6839f880, 0xc001c2e388}, {0xc0005e70e0, 0x9, 0x9}, 0x9)
+	io/io.go:335 +0x90
+io.ReadFull(...)
+	io/io.go:354
+net/http.http2readFrameHeader({0xc0005e70e0, 0x9, 0x0?}, {0x7e3a6839f880?, 0xc001c2e388?})
+	net/http/h2_bundle.go:1638 +0x65
+net/http.(*http2Framer).ReadFrame(0xc0005e70a0)
+	net/http/h2_bundle.go:1902 +0x85
+net/http.(*http2serverConn).readFrames(0xc002018d00)
+	net/http/h2_bundle.go:4634 +0x87
+created by net/http.(*http2serverConn).serve in goroutine 7171923
+	net/http/h2_bundle.go:4746 +0x56a
+
+goroutine 7165790 [IO wait, 2 minutes]:
+internal/poll.runtime_pollWait(0x7e3a685f2308, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc002354700?, 0xc0001d2d80?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc002354700, {0xc0001d2d80, 0x480, 0x480})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc002354700, {0xc0001d2d80?, 0x7e3a6872a658?, 0xc000576e28?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc0011f0270, {0xc0001d2d80?, 0xc000f8d788?, 0x41447b?})
+	net/net.go:179 +0x45
+crypto/tls.(*atLeastReader).Read(0xc000576e28, {0xc0001d2d80?, 0x0?, 0xc000576e28?})
+	crypto/tls/conn.go:806 +0x3b
+bytes.(*Buffer).ReadFrom(0xc001220630, {0x1c916a0, 0xc000576e28})
+	bytes/buffer.go:211 +0x98
+crypto/tls.(*Conn).readFromUntil(0xc001220388, {0x1c8efa0, 0xc0011f0270}, 0xc000f8d7d0?)
+	crypto/tls/conn.go:828 +0xde
+crypto/tls.(*Conn).readRecordOrCCS(0xc001220388, 0x0)
+	crypto/tls/conn.go:626 +0x3cf
+crypto/tls.(*Conn).readRecord(...)
+	crypto/tls/conn.go:588
+crypto/tls.(*Conn).Read(0xc001220388, {0xc00167a000, 0x1000, 0x2911940?})
+	crypto/tls/conn.go:1370 +0x156
+net/http.(*connReader).Read(0xc0044056e0, {0xc00167a000, 0x1000, 0x1000})
+	net/http/server.go:789 +0x14b
+bufio.(*Reader).fill(0xc003b8de00)
+	bufio/bufio.go:110 +0x103
+bufio.(*Reader).Peek(0xc003b8de00, 0x4)
+	bufio/bufio.go:148 +0x53
+net/http.(*conn).serve(0xc0012f4000, {0x1c9e810, 0xc00069b0e0})
+	net/http/server.go:2079 +0x749
+created by net/http.(*Server).Serve in goroutine 167304
+	net/http/server.go:3290 +0x4b4
+
+goroutine 7181286 [IO wait]:
+internal/poll.runtime_pollWait(0x7e3a6037f008, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc001c40700?, 0xc0029a9000?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc001c40700, {0xc0029a9000, 0x1000, 0x1000})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc001c40700, {0xc0029a9000?, 0x0?, 0xc000d8bc00?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc000ed20d8, {0xc0029a9000?, 0x0?, 0xc001780540?})
+	net/net.go:179 +0x45
+net/http.(*persistConn).Read(0xc002607680, {0xc0029a9000?, 0xc00157cb40?, 0xc002366d38?})
+	net/http/transport.go:1977 +0x4a
+bufio.(*Reader).fill(0xc003815500)
+	bufio/bufio.go:110 +0x103
+bufio.(*Reader).Peek(0xc003815500, 0x1)
+	bufio/bufio.go:148 +0x53
+net/http.(*persistConn).readLoop(0xc002607680)
+	net/http/transport.go:2141 +0x1b9
+created by net/http.(*Transport).dialConn in goroutine 7181144
+	net/http/transport.go:1799 +0x152f
+
+goroutine 7181164 [IO wait]:
+internal/poll.runtime_pollWait(0x7e3a685f1768, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc00219c680?, 0xc0019f2000?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc00219c680, {0xc0019f2000, 0x1000, 0x1000})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc00219c680, {0xc0019f2000?, 0x0?, 0xc00031b500?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc00013a080, {0xc0019f2000?, 0x0?, 0xc0011d9180?})
+	net/net.go:179 +0x45
+net/http.(*persistConn).Read(0xc001bdb8c0, {0xc0019f2000?, 0xc001ec8f00?, 0xc002b3ad38?})
+	net/http/transport.go:1977 +0x4a
+bufio.(*Reader).fill(0xc003287500)
+	bufio/bufio.go:110 +0x103
+bufio.(*Reader).Peek(0xc003287500, 0x1)
+	bufio/bufio.go:148 +0x53
+net/http.(*persistConn).readLoop(0xc001bdb8c0)
+	net/http/transport.go:2141 +0x1b9
+created by net/http.(*Transport).dialConn in goroutine 7175503
+	net/http/transport.go:1799 +0x152f
+
+goroutine 7181398 [select]:
+net/http.(*persistConn).writeLoop(0xc001adca20)
+	net/http/transport.go:2458 +0xf0
+created by net/http.(*Transport).dialConn in goroutine 7181189
+	net/http/transport.go:1800 +0x1585
+
+goroutine 7181674 [IO wait]:
+internal/poll.runtime_pollWait(0x7e3a683aa560, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc002117200?, 0xc00049ed80?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc002117200, {0xc00049ed80, 0x240, 0x240})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc002117200, {0xc00049ed80?, 0x7e3a60ebac88?, 0xc001025ab8?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc000a921c8, {0xc00049ed80?, 0xc002008a58?, 0x41447b?})
+	net/net.go:179 +0x45
+crypto/tls.(*atLeastReader).Read(0xc001025ab8, {0xc00049ed80?, 0x0?, 0xc001025ab8?})
+	crypto/tls/conn.go:806 +0x3b
+bytes.(*Buffer).ReadFrom(0xc0018422b0, {0x1c916a0, 0xc001025ab8})
+	bytes/buffer.go:211 +0x98
+crypto/tls.(*Conn).readFromUntil(0xc001842008, {0x1c8efa0, 0xc000a921c8}, 0xc002008aa0?)
+	crypto/tls/conn.go:828 +0xde
+crypto/tls.(*Conn).readRecordOrCCS(0xc001842008, 0x0)
+	crypto/tls/conn.go:626 +0x3cf
+crypto/tls.(*Conn).readRecord(...)
+	crypto/tls/conn.go:588
+crypto/tls.(*Conn).Read(0xc001842008, {0xc00062ad60, 0x9, 0x455946?})
+	crypto/tls/conn.go:1370 +0x156
+io.ReadAtLeast({0x7e3a6839f880, 0xc001842008}, {0xc00062ad60, 0x9, 0x9}, 0x9)
+	io/io.go:335 +0x90
+io.ReadFull(...)
+	io/io.go:354
+net/http.http2readFrameHeader({0xc00062ad60, 0x9, 0x0?}, {0x7e3a6839f880?, 0xc001842008?})
+	net/http/h2_bundle.go:1638 +0x65
+net/http.(*http2Framer).ReadFrame(0xc00062ad20)
+	net/http/h2_bundle.go:1902 +0x85
+net/http.(*http2serverConn).readFrames(0xc0009244e0)
+	net/http/h2_bundle.go:4634 +0x87
+created by net/http.(*http2serverConn).serve in goroutine 7181685
+	net/http/h2_bundle.go:4746 +0x56a
+
+goroutine 7149618 [IO wait, 5 minutes]:
+internal/poll.runtime_pollWait(0x7e3a682e2b58, 0x72)
+	runtime/netpoll.go:345 +0x85
+internal/poll.(*pollDesc).wait(0xc002d96600?, 0xc00160b800?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc002d96600, {0xc00160b800, 0x800, 0x800})
+	internal/poll/fd_unix.go:164 +0x27a
+net.(*netFD).Read(0xc002d96600, {0xc00160b800?, 0x7e3a60fbf3c8?, 0xc001138030?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc001c341e0, {0xc00160b800?, 0xc00200da58?, 0x41447b?})
+	net/net.go:179 +0x45
+crypto/tls.(*atLeastReader).Read(0xc001138030, {0xc00160b800?, 0x0?, 0xc001138030?})
+	crypto/tls/conn.go:806 +0x3b
+bytes.(*Buffer).ReadFrom(0xc000b0feb0, {0x1c916a0, 0xc001138030})
+	bytes/buffer.go:211 +0x98
+crypto/tls.(*Conn).readFromUntil(0xc000b0fc08, {0x1c8efa0, 0xc001c341e0}, 0xc00200daa0?)
+	crypto/tls/conn.go:828 +0xde
+crypto/tls.(*Conn).readRecordOrCCS(0xc000b0fc08, 0x0)
+	crypto/tls/conn.go:626 +0x3cf
+crypto/tls.(*Conn).readRecord(...)
+	crypto/tls/conn.go:588
+crypto/tls.(*Conn).Read(0xc000b0fc08, {0xc002061b60, 0x9, 0x455946?})
+	crypto/tls/conn.go:1370 +0x156
+io.ReadAtLeast({0x7e3a6839f880, 0xc000b0fc08}, {0xc002061b60, 0x9, 0x9}, 0x9)
+	io/io.go:335 +0x90
+io.ReadFull(...)
+	io/io.go:354
+net/http.http2readFrameHeader({0xc002061b60, 0x9, 0x0?}, {0x7e3a6839f880?, 0xc000b0fc08?})
+	net/http/h2_bundle.go:1638 +0x65
+net/http.(*http2Framer).ReadFrame(0xc002061b20)
+	net/http/h2_bundle.go:1902 +0x85
+net/http.(*http2serverConn).readFrames(0xc0009251e0)
+	net/http/h2_bundle.go:4634 +0x87
+created by net/http.(*http2serverConn).serve in goroutine 7149607
+	net/http/h2_bundle.go:4746 +0x56a
+
+goroutine 7150228 [select, 4 minutes]:
+net/http.(*http2serverConn).serve(0xc000a34d00)
+	net/http/h2_bundle.go:4754 +0x897
+net/http.(*http2Server).ServeConn(0xc001e30a50, {0x1ca6cf8, 0xc0012b9c08}, 0xc000cffb30)
+	net/http/h2_bundle.go:4342 +0xbad
+net/http.http2ConfigureServer.func1(0xc0002fbc20, 0xc0012b9c08, {0x1c8f6c0, 0xc001da2100})
+	net/http/h2_bundle.go:4132 +0x125
+net/http.(*conn).serve(0xc000bfecf0, {0x1c9e810, 0xc00069b0e0})
+	net/http/server.go:1952 +0x12f3
+created by net/http.(*Server).Serve in goroutine 167304
+	net/http/server.go:3290 +0x4b4
