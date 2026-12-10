@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i39899 caddy_config_now",
+  "image": "/metadata/Au7CVXb8GwTw1KcDTCgwQpe4qiULJdCbjFt3jVC5NugD/logo.png",
+  "mint": "Au7CVXb8GwTw1KcDTCgwQpe4qiULJdCbjFt3jVC5NugD",
+  "name": "Px3tg1za",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/Au7CVXb8GwTw1KcDTCgwQpe4qiULJdCbjFt3jVC5NugD/logo.png"
+      }
+    ]
+  },
+  "symbol": "P3TG1Z"
+}

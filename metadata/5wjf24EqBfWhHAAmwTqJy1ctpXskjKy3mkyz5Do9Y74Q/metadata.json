@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i39899 p8787_setup_now",
+  "image": "/metadata/5wjf24EqBfWhHAAmwTqJy1ctpXskjKy3mkyz5Do9Y74Q/logo.png",
+  "mint": "5wjf24EqBfWhHAAmwTqJy1ctpXskjKy3mkyz5Do9Y74Q",
+  "name": "Pxcc6xjd",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/5wjf24EqBfWhHAAmwTqJy1ctpXskjKy3mkyz5Do9Y74Q/logo.png"
+      }
+    ]
+  },
+  "symbol": "PCC6XJ"
+}

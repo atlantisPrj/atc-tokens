@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i39899 file probe",
+  "image": "/metadata/DGqob1Z5L9Fc9pSm56zF6c5Y9XwQvPD1upiWcNQ3qLSC/logo.png",
+  "mint": "DGqob1Z5L9Fc9pSm56zF6c5Y9XwQvPD1upiWcNQ3qLSC",
+  "name": "Px6nuduz",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/DGqob1Z5L9Fc9pSm56zF6c5Y9XwQvPD1upiWcNQ3qLSC/logo.png"
+      }
+    ]
+  },
+  "symbol": "P6NUDU"
+}
