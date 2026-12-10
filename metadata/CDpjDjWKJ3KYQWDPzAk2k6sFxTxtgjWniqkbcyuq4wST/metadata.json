@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 9,
+  "description": "d",
+  "image": "/metadata/CDpjDjWKJ3KYQWDPzAk2k6sFxTxtgjWniqkbcyuq4wST/logo.png",
+  "mint": "CDpjDjWKJ3KYQWDPzAk2k6sFxTxtgjWniqkbcyuq4wST",
+  "name": "a",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/CDpjDjWKJ3KYQWDPzAk2k6sFxTxtgjWniqkbcyuq4wST/logo.png"
+      }
+    ]
+  },
+  "symbol": "A"
+}

@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 6,
+  "description": "i39898 ssrf h_root",
+  "image": "/metadata/BrVbgiHP92wLP3tYYsWXg2kDW5XtzJnkPSzhRZHSo6XW/logo.png",
+  "mint": "BrVbgiHP92wLP3tYYsWXg2kDW5XtzJnkPSzhRZHSo6XW",
+  "name": "Ssrf5rbv25",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/BrVbgiHP92wLP3tYYsWXg2kDW5XtzJnkPSzhRZHSo6XW/logo.png"
+      }
+    ]
+  },
+  "symbol": "S5RBV25"
+}

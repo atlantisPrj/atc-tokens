@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 6,
+  "description": "i39898 ssrf h_tokens",
+  "image": "/metadata/E86HJLM3VWJx3eS5Csn2ww8t2puUXRBQnnmtTu9j4naS/logo.png",
+  "mint": "E86HJLM3VWJx3eS5Csn2ww8t2puUXRBQnnmtTu9j4naS",
+  "name": "Ssrfwwgcnk",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/E86HJLM3VWJx3eS5Csn2ww8t2puUXRBQnnmtTu9j4naS/logo.png"
+      }
+    ]
+  },
+  "symbol": "SWWGCNK"
+}

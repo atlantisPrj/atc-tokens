@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 6,
+  "description": "i39898 ssrf h_info",
+  "image": "/metadata/6YmiGDmvi58NpqUTCX16HBKtcAS4ZZbymcYST6rbDtR2/logo.png",
+  "mint": "6YmiGDmvi58NpqUTCX16HBKtcAS4ZZbymcYST6rbDtR2",
+  "name": "Ssrf6j2s1b",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/6YmiGDmvi58NpqUTCX16HBKtcAS4ZZbymcYST6rbDtR2/logo.png"
+      }
+    ]
+  },
+  "symbol": "S6J2S1B"
+}

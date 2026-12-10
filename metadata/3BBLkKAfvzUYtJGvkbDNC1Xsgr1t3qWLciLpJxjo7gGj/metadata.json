@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 6,
+  "description": "i39898 ssrf h_health",
+  "image": "/metadata/3BBLkKAfvzUYtJGvkbDNC1Xsgr1t3qWLciLpJxjo7gGj/logo.png",
+  "mint": "3BBLkKAfvzUYtJGvkbDNC1Xsgr1t3qWLciLpJxjo7gGj",
+  "name": "Ssrf7oix6b",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/3BBLkKAfvzUYtJGvkbDNC1Xsgr1t3qWLciLpJxjo7gGj/logo.png"
+      }
+    ]
+  },
+  "symbol": "S7OIX6B"
+}

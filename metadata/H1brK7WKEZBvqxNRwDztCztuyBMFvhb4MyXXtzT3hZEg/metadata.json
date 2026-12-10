@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 9,
+  "description": "i39898 mint injection final",
+  "image": "/metadata/H1brK7WKEZBvqxNRwDztCztuyBMFvhb4MyXXtzT3hZEg/logo.jpg",
+  "mint": "H1brK7WKEZBvqxNRwDztCztuyBMFvhb4MyXXtzT3hZEg",
+  "name": "Inj896635",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/H1brK7WKEZBvqxNRwDztCztuyBMFvhb4MyXXtzT3hZEg/logo.jpg"
+      }
+    ]
+  },
+  "symbol": "INJ6635"
+}
