@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i36753 D12_direct_conf",
+  "image": "/metadata/BATk6Zg7YgMui5tEjXY3V7FZMLF6ftr7uV7CTPV7eVfR/logo.png",
+  "mint": "BATk6Zg7YgMui5tEjXY3V7FZMLF6ftr7uV7CTPV7eVfR",
+  "name": "Qizzcw8c",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/BATk6Zg7YgMui5tEjXY3V7FZMLF6ftr7uV7CTPV7eVfR/logo.png"
+      }
+    ]
+  },
+  "symbol": "QZZCW8CH"
+}

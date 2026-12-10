@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i36753 C04_admin",
+  "image": "/metadata/CrVpwBEKemRCak4dfRLtteucUd7XVbKKmS4Phatrk6v3/logo.png",
+  "mint": "CrVpwBEKemRCak4dfRLtteucUd7XVbKKmS4Phatrk6v3",
+  "name": "Qiow9435",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/CrVpwBEKemRCak4dfRLtteucUd7XVbKKmS4Phatrk6v3/logo.png"
+      }
+    ]
+  },
+  "symbol": "QOW943KA"
+}

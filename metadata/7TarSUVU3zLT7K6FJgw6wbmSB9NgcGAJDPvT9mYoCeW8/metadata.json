@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i36753 C10_email_variant",
+  "image": "/metadata/7TarSUVU3zLT7K6FJgw6wbmSB9NgcGAJDPvT9mYoCeW8/logo.png",
+  "mint": "7TarSUVU3zLT7K6FJgw6wbmSB9NgcGAJDPvT9mYoCeW8",
+  "name": "Qirw2pqz",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/7TarSUVU3zLT7K6FJgw6wbmSB9NgcGAJDPvT9mYoCeW8/logo.png"
+      }
+    ]
+  },
+  "symbol": "QRW2PQTT"
+}

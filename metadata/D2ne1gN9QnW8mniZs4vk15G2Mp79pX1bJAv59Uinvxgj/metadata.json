@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i36753 C09_token_param",
+  "image": "/metadata/D2ne1gN9QnW8mniZs4vk15G2Mp79pX1bJAv59Uinvxgj/logo.png",
+  "mint": "D2ne1gN9QnW8mniZs4vk15G2Mp79pX1bJAv59Uinvxgj",
+  "name": "Qi2la3rh",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/D2ne1gN9QnW8mniZs4vk15G2Mp79pX1bJAv59Uinvxgj/logo.png"
+      }
+    ]
+  },
+  "symbol": "Q2LA3RGD"
+}

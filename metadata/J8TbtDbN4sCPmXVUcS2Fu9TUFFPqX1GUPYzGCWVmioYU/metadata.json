@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i36753 C03_setup",
+  "image": "/metadata/J8TbtDbN4sCPmXVUcS2Fu9TUFFPqX1GUPYzGCWVmioYU/logo.png",
+  "mint": "J8TbtDbN4sCPmXVUcS2Fu9TUFFPqX1GUPYzGCWVmioYU",
+  "name": "Qihhzwvt",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/J8TbtDbN4sCPmXVUcS2Fu9TUFFPqX1GUPYzGCWVmioYU/logo.png"
+      }
+    ]
+  },
+  "symbol": "QHHZWVHS"
+}

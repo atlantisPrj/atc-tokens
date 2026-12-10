@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i36753 D01_health_verbose",
+  "image": "/metadata/EHWXhBaa6MVDwjQLNywM8GebjesUypvk9wvsb1USVGtk/logo.png",
+  "mint": "EHWXhBaa6MVDwjQLNywM8GebjesUypvk9wvsb1USVGtk",
+  "name": "Qi56po4h",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/EHWXhBaa6MVDwjQLNywM8GebjesUypvk9wvsb1USVGtk/logo.png"
+      }
+    ]
+  },
+  "symbol": "Q56PO4ZA"
+}

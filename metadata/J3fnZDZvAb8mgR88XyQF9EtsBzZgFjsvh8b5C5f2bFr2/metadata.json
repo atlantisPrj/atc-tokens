@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i36753 C06_SG",
+  "image": "/metadata/J3fnZDZvAb8mgR88XyQF9EtsBzZgFjsvh8b5C5f2bFr2/logo.png",
+  "mint": "J3fnZDZvAb8mgR88XyQF9EtsBzZgFjsvh8b5C5f2bFr2",
+  "name": "Qi2tppcm",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/J3fnZDZvAb8mgR88XyQF9EtsBzZgFjsvh8b5C5f2bFr2/logo.png"
+      }
+    ]
+  },
+  "symbol": "Q2TPPCKR"
+}

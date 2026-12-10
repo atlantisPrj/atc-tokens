@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i36753 C02_SentinelGuard",
+  "image": "/metadata/AeC27pfWLpWErpMRj2hK8z477chRpAdYiJ7TH35eMyGh/logo.png",
+  "mint": "AeC27pfWLpWErpMRj2hK8z477chRpAdYiJ7TH35eMyGh",
+  "name": "Qi0hz8aa",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/AeC27pfWLpWErpMRj2hK8z477chRpAdYiJ7TH35eMyGh/logo.png"
+      }
+    ]
+  },
+  "symbol": "Q0HZ8A6E"
+}

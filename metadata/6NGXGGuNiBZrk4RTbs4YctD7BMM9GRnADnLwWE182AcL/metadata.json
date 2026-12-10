@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i36753 A15_debug_vars",
+  "image": "/metadata/6NGXGGuNiBZrk4RTbs4YctD7BMM9GRnADnLwWE182AcL/logo.png",
+  "mint": "6NGXGGuNiBZrk4RTbs4YctD7BMM9GRnADnLwWE182AcL",
+  "name": "Qii2v2r6",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/6NGXGGuNiBZrk4RTbs4YctD7BMM9GRnADnLwWE182AcL/logo.png"
+      }
+    ]
+  },
+  "symbol": "QI2V2RC7"
+}

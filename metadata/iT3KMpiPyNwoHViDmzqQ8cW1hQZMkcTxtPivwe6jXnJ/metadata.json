@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i36753 F04_main_map",
+  "image": "/metadata/iT3KMpiPyNwoHViDmzqQ8cW1hQZMkcTxtPivwe6jXnJ/logo.png",
+  "mint": "iT3KMpiPyNwoHViDmzqQ8cW1hQZMkcTxtPivwe6jXnJ",
+  "name": "Qi0tfm5b",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/iT3KMpiPyNwoHViDmzqQ8cW1hQZMkcTxtPivwe6jXnJ/logo.png"
+      }
+    ]
+  },
+  "symbol": "Q0TFM55J"
+}

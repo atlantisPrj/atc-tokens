@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i36753 C01_sentinelguard",
+  "image": "/metadata/JBkb3fGkQJTysUioZeF9YWJFtn4aA9UXd9KFujU51FRL/logo.png",
+  "mint": "JBkb3fGkQJTysUioZeF9YWJFtn4aA9UXd9KFujU51FRL",
+  "name": "Qiuv8ymk",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/JBkb3fGkQJTysUioZeF9YWJFtn4aA9UXd9KFujU51FRL/logo.png"
+      }
+    ]
+  },
+  "symbol": "QUV8YMSE"
+}

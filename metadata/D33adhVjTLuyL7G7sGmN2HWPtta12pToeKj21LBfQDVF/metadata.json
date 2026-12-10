@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i36753 E21_install.txt",
+  "image": "/metadata/D33adhVjTLuyL7G7sGmN2HWPtta12pToeKj21LBfQDVF/logo.png",
+  "mint": "D33adhVjTLuyL7G7sGmN2HWPtta12pToeKj21LBfQDVF",
+  "name": "Qinzwmnw",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/D33adhVjTLuyL7G7sGmN2HWPtta12pToeKj21LBfQDVF/logo.png"
+      }
+    ]
+  },
+  "symbol": "QNZWMNHU"
+}

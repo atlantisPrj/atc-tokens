@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i36753 F01_swagger",
+  "image": "/metadata/GMUyRt9jAv4rxzbJzPNSfRkhNkuiLK3FunJ9WMd3KnP/logo.png",
+  "mint": "GMUyRt9jAv4rxzbJzPNSfRkhNkuiLK3FunJ9WMd3KnP",
+  "name": "Qiu68qgi",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/GMUyRt9jAv4rxzbJzPNSfRkhNkuiLK3FunJ9WMd3KnP/logo.png"
+      }
+    ]
+  },
+  "symbol": "QU68QG19"
+}

@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i36753 C05_atcscan",
+  "image": "/metadata/G8zUQ65MYyh9SAWNFbkV8NJBQFmB2Q2b1L11RaTwhMA/logo.png",
+  "mint": "G8zUQ65MYyh9SAWNFbkV8NJBQFmB2Q2b1L11RaTwhMA",
+  "name": "Qipa20bv",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/G8zUQ65MYyh9SAWNFbkV8NJBQFmB2Q2b1L11RaTwhMA/logo.png"
+      }
+    ]
+  },
+  "symbol": "QPA20B77"
+}

@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i36753 C00_empty_tok",
+  "image": "/metadata/Fkx3tNP3af41L8yU7tRuMQn15nF3j2A4ex3NzJ1pBeGu/logo.png",
+  "mint": "Fkx3tNP3af41L8yU7tRuMQn15nF3j2A4ex3NzJ1pBeGu",
+  "name": "Qia1q55u",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/Fkx3tNP3af41L8yU7tRuMQn15nF3j2A4ex3NzJ1pBeGu/logo.png"
+      }
+    ]
+  },
+  "symbol": "QA1Q55LR"
+}

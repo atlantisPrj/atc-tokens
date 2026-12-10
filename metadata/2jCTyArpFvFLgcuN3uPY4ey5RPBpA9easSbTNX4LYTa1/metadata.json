@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i36753 B17_assets_dir",
+  "image": "/metadata/2jCTyArpFvFLgcuN3uPY4ey5RPBpA9easSbTNX4LYTa1/logo.png",
+  "mint": "2jCTyArpFvFLgcuN3uPY4ey5RPBpA9easSbTNX4LYTa1",
+  "name": "Qiimyete",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/2jCTyArpFvFLgcuN3uPY4ey5RPBpA9easSbTNX4LYTa1/logo.png"
+      }
+    ]
+  },
+  "symbol": "QIMYET27"
+}

@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i36753 baseline_health",
+  "image": "/metadata/EBR4YxtLAreGJf7WwTaWZsW9SiLTCJkpVjYFMxaXBSvR/logo.png",
+  "mint": "EBR4YxtLAreGJf7WwTaWZsW9SiLTCJkpVjYFMxaXBSvR",
+  "name": "Qihx35li",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/EBR4YxtLAreGJf7WwTaWZsW9SiLTCJkpVjYFMxaXBSvR/logo.png"
+      }
+    ]
+  },
+  "symbol": "QHX35LWV"
+}

@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i36753 B02_bundle_login",
+  "image": "/metadata/GBMYzHRuazGsj1e1etv7XHmY28jETX64HmAVm7vqyvRC/logo.png",
+  "mint": "GBMYzHRuazGsj1e1etv7XHmY28jETX64HmAVm7vqyvRC",
+  "name": "Qihysgd0",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/GBMYzHRuazGsj1e1etv7XHmY28jETX64HmAVm7vqyvRC/logo.png"
+      }
+    ]
+  },
+  "symbol": "QHYSGDQ9"
+}
