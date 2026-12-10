@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i39899 E2_image_config",
+  "image": "/metadata/4S8u1PC4Lt4dry9ufzfhUChBtkJ1bm7bCTeZjyPrUfRS/logo.png",
+  "mint": "4S8u1PC4Lt4dry9ufzfhUChBtkJ1bm7bCTeZjyPrUfRS",
+  "name": "Pxhald6i",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/4S8u1PC4Lt4dry9ufzfhUChBtkJ1bm7bCTeZjyPrUfRS/logo.png"
+      }
+    ]
+  },
+  "symbol": "PHALD6"
+}

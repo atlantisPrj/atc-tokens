@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i39899 E2_image_setup",
+  "image": "/metadata/FhqztUwRwPb3aAoDjnd5tMReF3c7YeQLyojStYhhoUdU/logo.png",
+  "mint": "FhqztUwRwPb3aAoDjnd5tMReF3c7YeQLyojStYhhoUdU",
+  "name": "Px14atg0",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/FhqztUwRwPb3aAoDjnd5tMReF3c7YeQLyojStYhhoUdU/logo.png"
+      }
+    ]
+  },
+  "symbol": "P14ATG"
+}

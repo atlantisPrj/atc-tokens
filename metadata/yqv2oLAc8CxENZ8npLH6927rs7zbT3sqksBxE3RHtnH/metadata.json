@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i39899 E2_image_setup_params",
+  "image": "/metadata/yqv2oLAc8CxENZ8npLH6927rs7zbT3sqksBxE3RHtnH/logo.png",
+  "mint": "yqv2oLAc8CxENZ8npLH6927rs7zbT3sqksBxE3RHtnH",
+  "name": "Px4k06z7",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/yqv2oLAc8CxENZ8npLH6927rs7zbT3sqksBxE3RHtnH/logo.png"
+      }
+    ]
+  },
+  "symbol": "P4K06Z"
+}

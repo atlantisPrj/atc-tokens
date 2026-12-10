@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i39899 E1_metrics_before",
+  "image": "/metadata/HPHbFJFyN9nVWu6pyZbdZ1r9yAVXXmFnaeX6zkPTdG8G/logo.png",
+  "mint": "HPHbFJFyN9nVWu6pyZbdZ1r9yAVXXmFnaeX6zkPTdG8G",
+  "name": "Pxwg9wxd",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/HPHbFJFyN9nVWu6pyZbdZ1r9yAVXXmFnaeX6zkPTdG8G/logo.png"
+      }
+    ]
+  },
+  "symbol": "PWG9WX"
+}

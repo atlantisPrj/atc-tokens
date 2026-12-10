@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i39899 E3_metrics_after",
+  "image": "/metadata/4F3Pz5D8Wx6X2rQvYyUWPMXRtEYq5nEoJpZeko4nvV8Z/logo.png",
+  "mint": "4F3Pz5D8Wx6X2rQvYyUWPMXRtEYq5nEoJpZeko4nvV8Z",
+  "name": "Px4dlfhf",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/4F3Pz5D8Wx6X2rQvYyUWPMXRtEYq5nEoJpZeko4nvV8Z/logo.png"
+      }
+    ]
+  },
+  "symbol": "P4DLFH"
+}

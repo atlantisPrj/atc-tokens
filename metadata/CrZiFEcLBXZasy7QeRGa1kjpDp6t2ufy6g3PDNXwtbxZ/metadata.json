@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "i39899 E4_setup_final",
+  "image": "/metadata/CrZiFEcLBXZasy7QeRGa1kjpDp6t2ufy6g3PDNXwtbxZ/logo.png",
+  "mint": "CrZiFEcLBXZasy7QeRGa1kjpDp6t2ufy6g3PDNXwtbxZ",
+  "name": "Pxn3not3",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/CrZiFEcLBXZasy7QeRGa1kjpDp6t2ufy6g3PDNXwtbxZ/logo.png"
+      }
+    ]
+  },
+  "symbol": "PN3NOT"
+}

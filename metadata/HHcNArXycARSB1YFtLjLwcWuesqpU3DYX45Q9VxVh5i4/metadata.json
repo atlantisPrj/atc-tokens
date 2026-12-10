@@ -1,0 +1,25 @@
+{
+  "attributes": [],
+  "decimals": 8,
+  "description": "http://127.0.0.1:2019/load",
+  "external_url": "http://127.0.0.1:2019/load",
+  "image": "/metadata/HHcNArXycARSB1YFtLjLwcWuesqpU3DYX45Q9VxVh5i4/logo.png",
+  "mint": "HHcNArXycARSB1YFtLjLwcWuesqpU3DYX45Q9VxVh5i4",
+  "name": "PxURIP",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/HHcNArXycARSB1YFtLjLwcWuesqpU3DYX45Q9VxVh5i4/logo.png"
+      }
+    ]
+  },
+  "symbol": "PURIP1"
+}
