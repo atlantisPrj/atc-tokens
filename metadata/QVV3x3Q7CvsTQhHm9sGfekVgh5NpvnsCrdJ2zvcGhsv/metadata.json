@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 9,
+  "description": "qiqi vanity test VQ",
+  "image": "/metadata/QVV3x3Q7CvsTQhHm9sGfekVgh5NpvnsCrdJ2zvcGhsv/logo.png",
+  "mint": "QVV3x3Q7CvsTQhHm9sGfekVgh5NpvnsCrdJ2zvcGhsv",
+  "name": "QiqiVQ",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/QVV3x3Q7CvsTQhHm9sGfekVgh5NpvnsCrdJ2zvcGhsv/logo.png"
+      }
+    ]
+  },
+  "symbol": "QVQ"
+}

@@ -3,11 +3,11 @@
   "version": {
     "major": 0,
     "minor": 3,
-    "patch": 250
+    "patch": 270
   },
   "name": "Atlantis Token List",
   "logoURI": "https://dev.atcscan.io/_next/static/media/dark-explorer-logo.70c0fdf6.svg",
-  "timestamp": "2026-12-12T13:13:56+0000",
+  "timestamp": "2026-12-12T14:43:01+0000",
   "tokens": [
     {
       "chainId": 100,
@@ -6938,6 +6938,349 @@
         "creator": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
         "description": "sg-chunk-SG7",
         "txSignature": "3wRCySgppQWUAGJLqyVzTCmbshWPaCywsBfndVQ3x1SST4Va7BBxUmfubdkX2HnCT5CjuN8jXdLFYhuCwBV8hPnE"
+      }
+    },
+    {
+      "chainId": 101,
+      "address": "5Tzba3TZ3yDgJdEoMgwNoqtruywc5XkJ8J14knxQLDZS",
+      "symbol": "QQQ",
+      "name": "QiqiProbe",
+      "decimals": 6,
+      "logoURI": "https://tokenlist.atcscan.io/metadata/5Tzba3TZ3yDgJdEoMgwNoqtruywc5XkJ8J14knxQLDZS/logo.png",
+      "tags": [
+        "user-created",
+        "complete"
+      ],
+      "extensions": {
+        "createdAt": "2026-12-12T14:17:12Z",
+        "creator": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "description": "qiqi probe token for research",
+        "txSignature": "So6zFY5h4k2kHb53JHSTWh7dHxnowgpb5JnVZGMypqwjke1tGQF9arhvwrnZLh9C3pBE4Gyfye1pti9HMwvNAws"
+      }
+    },
+    {
+      "chainId": 101,
+      "address": "4V7ZbBc82XFmNHnyJPbF3Bc9xqfoLp6uussLtVptcCFp",
+      "symbol": "QCAL01",
+      "name": "QiqiCalib01",
+      "decimals": 9,
+      "logoURI": "https://tokenlist.atcscan.io/metadata/4V7ZbBc82XFmNHnyJPbF3Bc9xqfoLp6uussLtVptcCFp/logo.png",
+      "tags": [
+        "user-created",
+        "complete"
+      ],
+      "extensions": {
+        "createdAt": "2026-12-12T14:17:39Z",
+        "creator": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "description": "qiqi calibration token 46947",
+        "txSignature": "46xgvhxxFGmAY7nSNpQXBcwEkpjM9ziZNebDcUnsoCk6DE9QYB5ZAESurQZyDXHUeoF9hYv566ET6Ugkp51rLRPb"
+      }
+    },
+    {
+      "chainId": 101,
+      "address": "7AY85SsqkPpxE7ZbiDZuS79JRB1tDpCgqMDurj7bwMWm",
+      "symbol": "QRW1",
+      "name": "QiqiRW1",
+      "decimals": 9,
+      "logoURI": "https://tokenlist.atcscan.io/metadata/7AY85SsqkPpxE7ZbiDZuS79JRB1tDpCgqMDurj7bwMWm/logo.png",
+      "tags": [
+        "user-created",
+        "complete"
+      ],
+      "extensions": {
+        "createdAt": "2026-12-12T14:22:38Z",
+        "creator": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "description": "qiqi parameter semantics test RW1",
+        "txSignature": "5snaGagXLUGciuD9m9uZdEpiq2f3L7Bkam224SD5cFx8fDHjN6TmoKjJfD3Xvx1cZppaK9UuWwihPRhFY46gBtoG"
+      }
+    },
+    {
+      "chainId": 101,
+      "address": "8CHfGWxdmaFMFzeqZ1RaBwAyTs1z2dFyz8Ju7DjXRGSn",
+      "symbol": "QRW2",
+      "name": "QiqiRW2",
+      "decimals": 9,
+      "logoURI": "https://tokenlist.atcscan.io/metadata/8CHfGWxdmaFMFzeqZ1RaBwAyTs1z2dFyz8Ju7DjXRGSn/logo.png",
+      "tags": [
+        "user-created",
+        "complete"
+      ],
+      "extensions": {
+        "createdAt": "2026-12-12T14:22:44Z",
+        "creator": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "description": "qiqi parameter semantics test RW2",
+        "txSignature": "5a3qtu1cM6iqPbXW8xybt17dnm9DBnMiRmhzTg1skm2YcG7z9QGxwMPePKSug9aXum8z6Z6jruPMgkpfbNhzzGmu"
+      }
+    },
+    {
+      "chainId": 101,
+      "address": "QVV3x3Q7CvsTQhHm9sGfekVgh5NpvnsCrdJ2zvcGhsv",
+      "symbol": "QVQ",
+      "name": "QiqiVQ",
+      "decimals": 9,
+      "logoURI": "https://tokenlist.atcscan.io/metadata/QVV3x3Q7CvsTQhHm9sGfekVgh5NpvnsCrdJ2zvcGhsv/logo.png",
+      "tags": [
+        "user-created",
+        "complete"
+      ],
+      "extensions": {
+        "createdAt": "2026-12-12T14:24:04Z",
+        "creator": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "description": "qiqi vanity test VQ",
+        "txSignature": "5wSmCrWaTbwrEAp5Ldr4Ji7a2skf6i4XktJgfNb3kQL56JawxctNa5auZ7UQCEGFW6nC1ZWMFuVracRbs1mxhGi"
+      }
+    },
+    {
+      "chainId": 101,
+      "address": "DKJ2S6XYdYCBhDyoVhKTtyU1kdFa1FeeDzjkAgAhr8QG",
+      "symbol": "Qsnake",
+      "name": "Qqsnake",
+      "decimals": 9,
+      "logoURI": "https://tokenlist.atcscan.io/metadata/DKJ2S6XYdYCBhDyoVhKTtyU1kdFa1FeeDzjkAgAhr8QG/logo.png",
+      "tags": [
+        "user-created",
+        "complete"
+      ],
+      "extensions": {
+        "createdAt": "2026-12-12T14:25:04Z",
+        "creator": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "description": "qiqi semantics snake",
+        "txSignature": "62GNvNwjWBz6KRzKrd7tYsYJXoRQHUh2cBitRQcqSjTAAhFLUTBP8642D8pM2DR6Ay2GjcFNTTPuCBKDMGDeAqFi"
+      }
+    },
+    {
+      "chainId": 101,
+      "address": "J1a73XDxhvTuKjPpUag38LXWQBmHWatQbqarJ7v2jDbs",
+      "symbol": "Qnospace",
+      "name": "Qqnospace",
+      "decimals": 9,
+      "logoURI": "https://tokenlist.atcscan.io/metadata/J1a73XDxhvTuKjPpUag38LXWQBmHWatQbqarJ7v2jDbs/logo.png",
+      "tags": [
+        "user-created",
+        "complete"
+      ],
+      "extensions": {
+        "createdAt": "2026-12-12T14:25:09Z",
+        "creator": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "description": "qiqi semantics nospace",
+        "txSignature": "3aUnoSUHcix5iihYCUwRiu6tHgfNxMfDBULXrKNjAYPhzZoK1uXNbzFszW8CVrvRBXZEGeJdaznMMsCUKAGKmBNy"
+      }
+    },
+    {
+      "chainId": 101,
+      "address": "HUeDPJna7cGRXwj3EWXwnGmEcHGzbJvWprwS8D7Jeq75",
+      "symbol": "Qcaps",
+      "name": "Qqcaps",
+      "decimals": 9,
+      "logoURI": "https://tokenlist.atcscan.io/metadata/HUeDPJna7cGRXwj3EWXwnGmEcHGzbJvWprwS8D7Jeq75/logo.png",
+      "tags": [
+        "user-created",
+        "complete"
+      ],
+      "extensions": {
+        "createdAt": "2026-12-12T14:25:13Z",
+        "creator": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "description": "qiqi semantics caps",
+        "txSignature": "3ehXmHDD6zb6EELnagoh1LYvjd8Q63Ru7gkJT2wn2rbkdkxsYGSzDatDJHBfEj8hHe36AP936jAHCgVMh236cF4S"
+      }
+    },
+    {
+      "chainId": 101,
+      "address": "3n5rDtTE1KTTZHAKy6ULXWVyms4GuPs1ZFzPtsYE5M8q",
+      "symbol": "Qaddr",
+      "name": "Qqaddr",
+      "decimals": 9,
+      "logoURI": "https://tokenlist.atcscan.io/metadata/3n5rDtTE1KTTZHAKy6ULXWVyms4GuPs1ZFzPtsYE5M8q/logo.png",
+      "tags": [
+        "user-created",
+        "complete"
+      ],
+      "extensions": {
+        "createdAt": "2026-12-12T14:25:20Z",
+        "creator": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "description": "qiqi semantics addr",
+        "txSignature": "3xKUFS8nAbtKuhM1arFKHeq1uKe3MwRp48SksSb3ZpkHtBiq1R9CaA4bYH1bZsRpeFyehDxrYf2oXwfNLhXNAEri"
+      }
+    },
+    {
+      "chainId": 101,
+      "address": "4xsEhh2VKD7hLouwcvYHMuyKLDAMyMMMFonpht1SCcKn",
+      "symbol": "QMPK",
+      "name": "QiqiMPK",
+      "decimals": 9,
+      "logoURI": "https://tokenlist.atcscan.io/metadata/4xsEhh2VKD7hLouwcvYHMuyKLDAMyMMMFonpht1SCcKn/logo.png",
+      "tags": [
+        "user-created",
+        "complete"
+      ],
+      "extensions": {
+        "createdAt": "2026-12-12T14:32:24Z",
+        "creator": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "description": "qiqi field inject MPK",
+        "txSignature": "31Uotgyp2NEZw4vS5ki1MswAYnswfQnfvyM8V1or3pnBtyzsrm1KFjrwLDh8zDh7rtMjAhmGWo92b7Ut8ErcLcCN"
+      }
+    },
+    {
+      "chainId": 101,
+      "address": "J4g8whmFXyikjQZk87YoHL2obQGiza1sPHXGQndAS9iv",
+      "symbol": "QMKP",
+      "name": "QiqiMKP",
+      "decimals": 9,
+      "logoURI": "https://tokenlist.atcscan.io/metadata/J4g8whmFXyikjQZk87YoHL2obQGiza1sPHXGQndAS9iv/logo.png",
+      "tags": [
+        "user-created",
+        "complete"
+      ],
+      "extensions": {
+        "createdAt": "2026-12-12T14:32:28Z",
+        "creator": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "description": "qiqi field inject MKP",
+        "txSignature": "2KirKKwBA5M7R9W8vfLgTeitGt4SDuxbw4CnYAbLWamLwPiQPjLfN6U9ziqdMTJokW7tfFommrkB8aF7hitgVU6f"
+      }
+    },
+    {
+      "chainId": 101,
+      "address": "A3XUqCVjyPsFiXYifVvruA96rVo83ECSYXnYj5D9iS6T",
+      "symbol": "QMA",
+      "name": "QiqiMA",
+      "decimals": 9,
+      "logoURI": "https://tokenlist.atcscan.io/metadata/A3XUqCVjyPsFiXYifVvruA96rVo83ECSYXnYj5D9iS6T/logo.png",
+      "tags": [
+        "user-created",
+        "complete"
+      ],
+      "extensions": {
+        "createdAt": "2026-12-12T14:32:31Z",
+        "creator": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "description": "qiqi field inject MA",
+        "txSignature": "4AE6i5jkcHqf7s6Gguu77PV14c8pNQ3WHWgQF6iauBxpgfusLjEbXroBFJvzHY9YvQ6eEEcry8HHDKDRAWWS1uhs"
+      }
+    },
+    {
+      "chainId": 101,
+      "address": "GoiqSKfQVSWUpAATCetsxLQHLxbyviyrQb3h5QwmqJTY",
+      "symbol": "QFA",
+      "name": "QiqiFA",
+      "decimals": 9,
+      "logoURI": "https://tokenlist.atcscan.io/metadata/GoiqSKfQVSWUpAATCetsxLQHLxbyviyrQb3h5QwmqJTY/logo.png",
+      "tags": [
+        "user-created",
+        "complete"
+      ],
+      "extensions": {
+        "createdAt": "2026-12-12T14:32:34Z",
+        "creator": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "description": "qiqi field inject FA",
+        "txSignature": "422cQt4FekfcZonvVA2gjXEsD8y8Q67S31XdY4PqE6xQXBAJufz8GhJVqJEsu3T4PciAR7nfFUNjeK6qWQAgiYqJ"
+      }
+    },
+    {
+      "chainId": 101,
+      "address": "B4auq5bPc37L7YKC651GLiUM2h8dGRpX9LZoyD6UQxrZ",
+      "symbol": "QUA",
+      "name": "QiqiUA",
+      "decimals": 9,
+      "logoURI": "https://tokenlist.atcscan.io/metadata/B4auq5bPc37L7YKC651GLiUM2h8dGRpX9LZoyD6UQxrZ/logo.png",
+      "tags": [
+        "user-created",
+        "complete"
+      ],
+      "extensions": {
+        "createdAt": "2026-12-12T14:32:40Z",
+        "creator": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "description": "qiqi field inject UA",
+        "txSignature": "5GKpcdQe4HrJzfG2Y1LaEzttCZPd5rUTjXNDkA15vLjbXzknfXqv2eRAvC9enoAHppQUMySUCRvF734Uwxa23way"
+      }
+    },
+    {
+      "chainId": 101,
+      "address": "BisowCS3GQtuEiYBs5MZagv98JYNoXXfqZsJaLU83QvH",
+      "symbol": "QAUTH",
+      "name": "QiqiAUTH",
+      "decimals": 9,
+      "logoURI": "https://tokenlist.atcscan.io/metadata/BisowCS3GQtuEiYBs5MZagv98JYNoXXfqZsJaLU83QvH/logo.png",
+      "tags": [
+        "user-created",
+        "complete"
+      ],
+      "extensions": {
+        "createdAt": "2026-12-12T14:32:43Z",
+        "creator": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "description": "qiqi field inject AUTH",
+        "txSignature": "3rFZ3oYyjKVeX3LjdixRMiqSExzwXXD1epmErLYHLd69t6CJgtarUS9e2RAkoQRMjDcRbbh1QTSkYte97oULwT2b"
+      }
+    },
+    {
+      "chainId": 101,
+      "address": "AnFuYaQWcz9WNGAPUN88N7MfzstoSqdpjphshA4UJHEh",
+      "symbol": "QPAYER",
+      "name": "QiqiPAYER",
+      "decimals": 9,
+      "logoURI": "https://tokenlist.atcscan.io/metadata/AnFuYaQWcz9WNGAPUN88N7MfzstoSqdpjphshA4UJHEh/logo.png",
+      "tags": [
+        "user-created",
+        "complete"
+      ],
+      "extensions": {
+        "createdAt": "2026-12-12T14:32:47Z",
+        "creator": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "description": "qiqi field inject PAYER",
+        "txSignature": "Ech1u3fVQfeHYGiBwuEcPyBYeFKj3nRArUU29zG9z8z7CSYPnCLs8JVdmZNNiWBuoiaz1KAs4yyKyWGs5bZaude"
+      }
+    },
+    {
+      "chainId": 101,
+      "address": "Hw8JXVb25Xc6QmRaNuuRESzpZeCNExw1AD4JanMuRdUG",
+      "symbol": "QCaddy",
+      "name": "QqCaddy",
+      "decimals": 9,
+      "logoURI": "https://tokenlist.atcscan.io/metadata/Hw8JXVb25Xc6QmRaNuuRESzpZeCNExw1AD4JanMuRdUG/logo.png",
+      "tags": [
+        "user-created",
+        "complete"
+      ],
+      "extensions": {
+        "createdAt": "2026-12-12T14:33:23Z",
+        "creator": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "description": "qiqi fetch content-type test Caddy",
+        "txSignature": "3R8wRkaCBoKyCLm1VNTZhD3sBSJG2SRx3oGfdgmwdhA5cXRF7yu2JwpYF3muxtaTmTBVj9eeBWSKG9xLjanCdL8Q"
+      }
+    },
+    {
+      "chainId": 101,
+      "address": "7SwaRJkvRTkRhzz4S6i7vjs5J7uoTpBgBpC95dTNpvwY",
+      "symbol": "QRW47",
+      "name": "QiqiRW46947",
+      "decimals": 9,
+      "logoURI": "https://tokenlist.atcscan.io/metadata/7SwaRJkvRTkRhzz4S6i7vjs5J7uoTpBgBpC95dTNpvwY/logo.png",
+      "tags": [
+        "user-created",
+        "complete"
+      ],
+      "extensions": {
+        "createdAt": "2026-12-12T14:41:02Z",
+        "creator": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "description": "qiqi receiveWallet adoption proof 46947",
+        "txSignature": "5GAK8kz9re3nfs3S5F29wBC4214RXQvtd1Mjjz4m9MeQCQQMhK2arhBFZR9JsNVKPEgsNtQHoMoyMY8hE1Su4BHa"
+      }
+    },
+    {
+      "chainId": 101,
+      "address": "ATCRSfq7hds7YjuK5Gmr93AJhUVKdYasbEX3sp9wxtgD",
+      "symbol": "QREG47",
+      "name": "QiqiRegister47",
+      "decimals": 9,
+      "logoURI": "https://example.com/x.png"
+    },
+    {
+      "chainId": 101,
+      "address": "DQPCZ4VCPrKtcGTMoajKnrPD5REoepgoeMKcz7X74NJV",
+      "symbol": "Q",
+      "name": "Q",
+      "decimals": 9,
+      "logoURI": "",
+      "extensions": {
+        "o": 1
       }
     }
   ]

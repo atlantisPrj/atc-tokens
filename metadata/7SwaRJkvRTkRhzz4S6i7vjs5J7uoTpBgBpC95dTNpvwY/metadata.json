@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 9,
+  "description": "qiqi receiveWallet adoption proof 46947",
+  "image": "/metadata/7SwaRJkvRTkRhzz4S6i7vjs5J7uoTpBgBpC95dTNpvwY/logo.png",
+  "mint": "7SwaRJkvRTkRhzz4S6i7vjs5J7uoTpBgBpC95dTNpvwY",
+  "name": "QiqiRW46947",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/7SwaRJkvRTkRhzz4S6i7vjs5J7uoTpBgBpC95dTNpvwY/logo.png"
+      }
+    ]
+  },
+  "symbol": "QRW47"
+}

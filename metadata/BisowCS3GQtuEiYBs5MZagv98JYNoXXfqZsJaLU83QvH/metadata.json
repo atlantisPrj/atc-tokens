@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 9,
+  "description": "qiqi field inject AUTH",
+  "image": "/metadata/BisowCS3GQtuEiYBs5MZagv98JYNoXXfqZsJaLU83QvH/logo.png",
+  "mint": "BisowCS3GQtuEiYBs5MZagv98JYNoXXfqZsJaLU83QvH",
+  "name": "QiqiAUTH",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/BisowCS3GQtuEiYBs5MZagv98JYNoXXfqZsJaLU83QvH/logo.png"
+      }
+    ]
+  },
+  "symbol": "QAUTH"
+}

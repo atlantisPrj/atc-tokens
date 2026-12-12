@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 9,
+  "description": "qiqi parameter semantics test RW2",
+  "image": "/metadata/8CHfGWxdmaFMFzeqZ1RaBwAyTs1z2dFyz8Ju7DjXRGSn/logo.png",
+  "mint": "8CHfGWxdmaFMFzeqZ1RaBwAyTs1z2dFyz8Ju7DjXRGSn",
+  "name": "QiqiRW2",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/8CHfGWxdmaFMFzeqZ1RaBwAyTs1z2dFyz8Ju7DjXRGSn/logo.png"
+      }
+    ]
+  },
+  "symbol": "QRW2"
+}

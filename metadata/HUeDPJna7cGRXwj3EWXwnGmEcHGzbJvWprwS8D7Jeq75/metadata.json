@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 9,
+  "description": "qiqi semantics caps",
+  "image": "/metadata/HUeDPJna7cGRXwj3EWXwnGmEcHGzbJvWprwS8D7Jeq75/logo.png",
+  "mint": "HUeDPJna7cGRXwj3EWXwnGmEcHGzbJvWprwS8D7Jeq75",
+  "name": "Qqcaps",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/HUeDPJna7cGRXwj3EWXwnGmEcHGzbJvWprwS8D7Jeq75/logo.png"
+      }
+    ]
+  },
+  "symbol": "Qcaps"
+}
