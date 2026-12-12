@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 9,
+  "description": "p",
+  "image": "/metadata/8tpwL7CsEFBNdshrWp6wfx5Z93G7Z6urkwo2JueJgdHQ/logo.png",
+  "mint": "8tpwL7CsEFBNdshrWp6wfx5Z93G7Z6urkwo2JueJgdHQ",
+  "name": "FF8dspe5yw",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/8tpwL7CsEFBNdshrWp6wfx5Z93G7Z6urkwo2JueJgdHQ/logo.png"
+      }
+    ]
+  },
+  "symbol": "FFX"
+}

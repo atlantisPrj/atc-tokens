@@ -1,0 +1,1454 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <meta content="Experience the best currency exchange services online. Get competitive rates, secure transactions, and fast processing for all your money exchange needs." name="description">
+    <meta
+        content="money exchange,currency exchange,exchange rates,online money transfer,currency conversion,best exchange rates,secure money transfer,global currency exchange,fast-money-exchange,money-conversion-service,reliable-currency-exchange,online-currency-exchange-platform,foreign-currency-exchange,digital-currency-exchange,exchange-money-securely"
+        name="keywords">
+    <meta name="theme-color" content="#10ce8c">
+    <meta name="author" content="ATC20 Direct — Official Purchase Portal for ATC-20 Assets on AtlantisChain">
+    <meta name="robots" content="index,follow">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="ATC20 Direct — Official Purchase Portal for ATC-20 Assets on AtlantisChain">
+    <meta property="og:title" content="Money Exchange | Fast &amp;amp; Secure Currency Conversion">
+    <meta property="og:description" content="Discover a hassle-free way to exchange currency with our reliable platform. Offering the best rates and secure transfers to meet all your global financial needs.">
+    <meta property="og:image" content="https://atc20.com/assets/admin/img/default.png">
+
+    <meta name="twitter:card" content="Money Exchange | Fast &amp;amp; Secure Currency Conversion">
+    <meta name="twitter:title" content="Money Exchange | Fast &amp;amp; Secure Currency Conversion">
+    <meta name="twitter:description"
+          content="Experience the best currency exchange services online. Get competitive rates, secure transactions, and fast processing for all your money exchange needs.">
+    <meta name="twitter:image" content="https://atc20.com/assets/admin/img/default.png">
+
+    <title> ATC20 Direct — Official Purchase Portal for ATC-20 Assets on AtlantisChain             | Live Exchange Rates - Accurate &amp;amp; Up-to-Date
+        </title>
+
+    <!-- Favicons -->
+    <link href="https://atc20.com/assets/upload/logo/qNaD0Lxsls1OszDzAST1n5uUItQS1A.webp" rel="icon">
+
+    <!-- Google Fonts -->
+    <link rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Raleway:wght@400;500;600;700;800&display=swap">
+
+    <link rel="stylesheet" type="text/css" href="https://atc20.com/assets/themes/light/css/bootstrap.min.css"/>
+    <link rel="stylesheet" type="text/css" href="https://atc20.com/assets/themes/light/css/animate.css"/>
+    <link rel="stylesheet" type="text/css" href="https://atc20.com/assets/themes/light/css/owl.carousel.min.css"/>
+    <link rel="stylesheet" type="text/css" href="https://atc20.com/assets/themes/light/css/owl.theme.default.min.css"/>
+    <link rel="stylesheet" type="text/css" href="https://atc20.com/assets/themes/light/css/jquery.fancybox.min.css"/>
+    <link rel="stylesheet" type="text/css" href="https://atc20.com/assets/themes/light/css/aos.css"/>
+    <link rel="stylesheet" type="text/css" href="https://atc20.com/assets/themes/light/css/style.css"/>
+
+            <!-- Web Application Manifest -->
+<link rel="manifest" href="https://atc20.com/manifest.json">
+<!-- Chrome for Android theme color -->
+<meta name="theme-color" content="#10ce8c">
+
+<!-- Add to homescreen for Chrome on Android -->
+<meta name="mobile-web-app-capable" content="no">
+<meta name="application-name" content="ATC20 Direct">
+<link rel="icon" sizes="512x512" href="https://atc20.com/assets/upload/pwa/icon-512x512.png">
+
+<!-- Add to homescreen for Safari on iOS -->
+<meta name="apple-mobile-web-app-capable" content="no">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="ATC20 Direct">
+<link rel="apple-touch-icon" href="https://atc20.com/assets/upload/pwa/icon-512x512.png">
+
+
+<link href="https://atc20.com/assets/upload/pwa/splash-640x1136.png" media="(device-width: 320px) and (device-height: 568px) and (-webkit-device-pixel-ratio: 2)" rel="apple-touch-startup-image" />
+<link href="https://atc20.com/assets/upload/pwa/splash-750x1334.png" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2)" rel="apple-touch-startup-image" />
+<link href="https://atc20.com/assets/upload/pwa/splash-1242x2208.png" media="(device-width: 621px) and (device-height: 1104px) and (-webkit-device-pixel-ratio: 3)" rel="apple-touch-startup-image" />
+<link href="https://atc20.com/assets/upload/pwa/splash-1125x2436.png" media="(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3)" rel="apple-touch-startup-image" />
+<link href="https://atc20.com/assets/upload/pwa/splash-828x1792.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2)" rel="apple-touch-startup-image" />
+<link href="https://atc20.com/assets/upload/pwa/splash-1242x2688.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3)" rel="apple-touch-startup-image" />
+<link href="https://atc20.com/assets/upload/pwa/splash-1536x2048.png" media="(device-width: 768px) and (device-height: 1024px) and (-webkit-device-pixel-ratio: 2)" rel="apple-touch-startup-image" />
+<link href="https://atc20.com/assets/upload/pwa/splash-1668x2224.png" media="(device-width: 834px) and (device-height: 1112px) and (-webkit-device-pixel-ratio: 2)" rel="apple-touch-startup-image" />
+<link href="https://atc20.com/assets/upload/pwa/splash-1668x2388.png" media="(device-width: 834px) and (device-height: 1194px) and (-webkit-device-pixel-ratio: 2)" rel="apple-touch-startup-image" />
+<link href="https://atc20.com/assets/upload/pwa/splash-2048x2732.png" media="(device-width: 1024px) and (device-height: 1366px) and (-webkit-device-pixel-ratio: 2)" rel="apple-touch-startup-image" />
+
+<!-- Tile for Win8 -->
+<meta name="msapplication-TileColor" content="#09071c">
+<meta name="msapplication-TileImage" content="https://atc20.com/assets/upload/pwa/icon-512x512.png">
+<meta name="theme-color" content="#10ce8c">
+<meta name="background-color" content="#09071c">
+
+<script type="text/javascript">
+    // Initialize the service worker
+    if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.register(''+'/serviceworker.js', {
+            scope: '.'
+        }).then(function (registration) {
+
+        }, function (err) {
+
+        });
+    }
+</script>
+
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="https://atc20.com">
+            <img src="https://atc20.com/assets/upload/logo/DgMVB82zk6vq1nevSyPxVaOufU725Q.webp" alt="logo">
+        </a>
+
+        <button
+            class="navbar-toggler p-0"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation">
+            <i class="fal fa-bars"></i>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav mx-lg-auto">
+                <li class="nav-item"><a class="nav-link active" href="https://atc20.com">Buy ATC‑20 Assets</a></li><li class="nav-item"><a class="nav-link " href="https://atc20.com/how-to-pay">How to Pay</a></li><li class="nav-item"><a class="nav-link " href="https://atc20.com/about">About</a></li><li class="nav-item"><a class="nav-link " href="https://atc20.com/faq">FAQ</a></li><li class="nav-item"><a class="nav-link " href="https://atc20.com/contact">Contact</a></li>
+
+                                    <li class="nav-item">
+                        <a class="nav-link " href="https://atc20.com/login">Login</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link "
+                           href="https://atc20.com/register">Register</a>
+                    </li>
+                            </ul>
+        </div>
+
+            </div>
+
+    <ul class="nav bottom-nav fixed-bottom d-lg-none">
+        <li class="nav-item">
+            <a class="nav-link " href="https://atc20.com/user/dashboard"><i
+                    class="fal fa-th-large"></i></a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link " href="https://atc20.com/user/two-step-security"><i
+                    class="fal fa-key"></i></a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link active" href="https://atc20.com"><i class="fal fa-house"></i></a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link " href="https://atc20.com/user/ticket"><i
+                    class="fal fa-rocket"></i></a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link " href="https://atc20.com/user/profile"><i
+                    class="fal fa-user"></i></a>
+        </li>
+    </ul>
+
+</nav>
+    <section class="home-section">
+    <div class="container h-100 pt-5">
+        <div class="row h-100 gx-4 gy-5 g-lg-5 align-items-center justify-content-between">
+            <div class="col-lg-6">
+                <div class="text-box">
+                    <h5>
+                        <img src="https://atc20.com/assets/themes/light/images/icon/lightning.png"
+                             alt="..."/>ATC20 Direct — Official Purchase Portal
+                    </h5>
+                    <h1>
+                        Bank-grade Controls.   Global Settlement.
+                    </h1>
+                    <p>
+                        Buy ATC-20 stablecoins (USDA, CNYC) and primary assets (BTC, ETH, BNB, SOL) on AtlantisChain.
+                    </p>
+                    <a href="https://atc20.com/register">
+                        <button class="btn-ico">Open Account</button>
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-lg-5 ps-lg-5">
+                <div class="exchange-box">
+                    <form action="https://atc20.com/user/sell-currency" method="post">
+                        <input type="hidden" name="_token" value="tiL9DfzLB8rx7ASWl5X8zxNJZzLMLImZrpFS1naY" autocomplete="off">                        <div class="row g-3">
+                            <div class="col-12  currencies d-flex">
+                                <div>
+                                    <img id="exchangeImg"
+                                         src="https://atc20.com/assets/admin/img/default.png"
+                                         alt="..."/>
+                                    <h5 id="exchangeName"></h5>
+                                    <h5 id="exchangeName"></h5>
+                                </div>
+                                <i class="fad fa-exchange-alt"></i>
+
+                                <div>
+                                    <img id="exchangeImg2"
+                                         src="https://atc20.com/assets/admin/img/default.png"
+                                         alt="..."/>
+                                    <h5 id="exchangeName2"></h5>
+                                </div>
+                            </div>
+                            <div class="input-box col-12 col-sm-6">
+                                <label for="">send</label>
+                                <div class="mb-3">
+                                    <input type="text" step="any" name="sendAmount" class="form-control inputAmount"
+                                           placeholder="1"/>
+                                    <p class="text-danger minMax"></p>
+                                                                    </div>
+                                <div>
+                                    <select class="form-select" id="send" name="sendCurrency">
+                                                                                    <option data-obj="{&quot;id&quot;:11,&quot;name&quot;:&quot;Tether USD&quot;,&quot;code&quot;:&quot;USDT&quot;,&quot;symbol&quot;:&quot;USDT&quot;,&quot;buy_rate&quot;:&quot;1.00000000&quot;,&quot;sell_rate&quot;:&quot;1.00000000&quot;,&quot;min_sell&quot;:&quot;300.00000000&quot;,&quot;max_sell&quot;:&quot;1000000000.00000000&quot;,&quot;commission_rate&quot;:&quot;0.05&quot;,&quot;commission_type&quot;:1,&quot;reserve&quot;:&quot;1.00&quot;,&quot;image&quot;:&quot;currency\/oFAc9HqKl3E3VZw4jpbdTzb77HBNYR.webp&quot;,&quot;driver&quot;:&quot;local&quot;,&quot;flag&quot;:1,&quot;status&quot;:1,&quot;sell_status&quot;:1,&quot;buy_status&quot;:0,&quot;form_field&quot;:{&quot;&quot;:{&quot;field_name&quot;:&quot;&quot;,&quot;field_level&quot;:&quot;&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;receiver_form&quot;:{&quot;&quot;:{&quot;field_name&quot;:&quot;&quot;,&quot;field_level&quot;:&quot;&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;note&quot;:null,&quot;created_at&quot;:&quot;2025-08-29T00:09:54.000000Z&quot;,&quot;updated_at&quot;:&quot;2025-09-02T16:26:44.000000Z&quot;}"
+                                                    data-img="https://atc20.com/assets/upload/currency/oFAc9HqKl3E3VZw4jpbdTzb77HBNYR.webp"
+                                                    value="11">
+                                                Tether USD                                            </option>
+                                                                                    <option data-obj="{&quot;id&quot;:3,&quot;name&quot;:&quot;US Dollar&quot;,&quot;code&quot;:&quot;USD&quot;,&quot;symbol&quot;:&quot;USD&quot;,&quot;buy_rate&quot;:&quot;1.00000000&quot;,&quot;sell_rate&quot;:&quot;1.00000000&quot;,&quot;min_sell&quot;:&quot;1000.00000000&quot;,&quot;max_sell&quot;:&quot;5000000000.00000000&quot;,&quot;commission_rate&quot;:&quot;0.05&quot;,&quot;commission_type&quot;:1,&quot;reserve&quot;:&quot;1.00&quot;,&quot;image&quot;:&quot;currency\/iyvOF5vhjfHV7ipEEOguN3DVxc2Npd.webp&quot;,&quot;driver&quot;:&quot;local&quot;,&quot;flag&quot;:0,&quot;status&quot;:1,&quot;sell_status&quot;:1,&quot;buy_status&quot;:0,&quot;form_field&quot;:{&quot;PayPal&quot;:{&quot;field_name&quot;:&quot;PayPal&quot;,&quot;field_level&quot;:&quot;PayPal&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;receiver_form&quot;:{&quot;PayPal&quot;:{&quot;field_name&quot;:&quot;PayPal&quot;,&quot;field_level&quot;:&quot;PayPal&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;note&quot;:&quot;test info to deposit funds through PayPal.&quot;,&quot;created_at&quot;:&quot;2025-08-25T08:32:30.000000Z&quot;,&quot;updated_at&quot;:&quot;2025-08-30T02:46:13.000000Z&quot;}"
+                                                    data-img="https://atc20.com/assets/upload/currency/iyvOF5vhjfHV7ipEEOguN3DVxc2Npd.webp"
+                                                    value="3">
+                                                US Dollar                                            </option>
+                                                                                    <option data-obj="{&quot;id&quot;:12,&quot;name&quot;:&quot;USD Coin&quot;,&quot;code&quot;:&quot;USDC&quot;,&quot;symbol&quot;:&quot;USDC&quot;,&quot;buy_rate&quot;:&quot;1.00000000&quot;,&quot;sell_rate&quot;:&quot;1.00000000&quot;,&quot;min_sell&quot;:&quot;300.00000000&quot;,&quot;max_sell&quot;:&quot;1000000000.00000000&quot;,&quot;commission_rate&quot;:&quot;0.05&quot;,&quot;commission_type&quot;:1,&quot;reserve&quot;:&quot;1.00&quot;,&quot;image&quot;:&quot;currency\/NNN74C7YgF6CaQ2wHepUrN0dwFyGxf.webp&quot;,&quot;driver&quot;:&quot;local&quot;,&quot;flag&quot;:1,&quot;status&quot;:1,&quot;sell_status&quot;:1,&quot;buy_status&quot;:0,&quot;form_field&quot;:{&quot;&quot;:{&quot;field_name&quot;:&quot;&quot;,&quot;field_level&quot;:&quot;&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;receiver_form&quot;:{&quot;&quot;:{&quot;field_name&quot;:&quot;&quot;,&quot;field_level&quot;:&quot;&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;note&quot;:null,&quot;created_at&quot;:&quot;2025-08-29T00:13:14.000000Z&quot;,&quot;updated_at&quot;:&quot;2025-09-02T16:27:07.000000Z&quot;}"
+                                                    data-img="https://atc20.com/assets/upload/currency/NNN74C7YgF6CaQ2wHepUrN0dwFyGxf.webp"
+                                                    value="12">
+                                                USD Coin                                            </option>
+                                                                            </select>
+                                                                    </div>
+                            </div>
+                            <div class="input-box col-12 col-sm-6">
+                                <label for="">Receive</label>
+                                <div class="mb-3">
+                                    <input type="number" step="any" name="receiveAmount" class="form-control getAmount" readonly
+                                           placeholder="0.00"/>
+                                                                    </div>
+                                <div>
+                                    <select class="form-select" id="receive" name="receiveCurrency">
+                                                                                    <option data-obj="{&quot;id&quot;:14,&quot;name&quot;:&quot;Atlantis Coin&quot;,&quot;code&quot;:&quot;ATC&quot;,&quot;symbol&quot;:&quot;ATC&quot;,&quot;buy_rate&quot;:&quot;1300.00000000&quot;,&quot;sell_rate&quot;:&quot;1300.00000000&quot;,&quot;min_sell&quot;:&quot;1.00000000&quot;,&quot;max_sell&quot;:&quot;1000.00000000&quot;,&quot;commission_rate&quot;:&quot;0.05&quot;,&quot;commission_type&quot;:1,&quot;reserve&quot;:&quot;10000.00&quot;,&quot;image&quot;:&quot;currency\/y7jc077EyFTiF4NoXhBHTSBvz82nCQ.webp&quot;,&quot;driver&quot;:&quot;local&quot;,&quot;flag&quot;:1,&quot;status&quot;:1,&quot;sell_status&quot;:0,&quot;buy_status&quot;:1,&quot;form_field&quot;:{&quot;&quot;:{&quot;field_name&quot;:&quot;&quot;,&quot;field_level&quot;:&quot;&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;receiver_form&quot;:{&quot;&quot;:{&quot;field_name&quot;:&quot;&quot;,&quot;field_level&quot;:&quot;&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;note&quot;:null,&quot;created_at&quot;:&quot;2025-08-29T14:16:57.000000Z&quot;,&quot;updated_at&quot;:&quot;2025-10-09T16:16:18.000000Z&quot;}"
+                                                    data-img="https://atc20.com/assets/upload/currency/y7jc077EyFTiF4NoXhBHTSBvz82nCQ.webp"
+                                                    value="14">
+                                                Atlantis Coin                                            </option>
+                                                                                    <option data-obj="{&quot;id&quot;:1,&quot;name&quot;:&quot;Atlantis USD&quot;,&quot;code&quot;:&quot;USDA&quot;,&quot;symbol&quot;:&quot;USDA&quot;,&quot;buy_rate&quot;:&quot;1.00000000&quot;,&quot;sell_rate&quot;:&quot;1.00000000&quot;,&quot;min_sell&quot;:&quot;1000.00000000&quot;,&quot;max_sell&quot;:&quot;1000000000.00000000&quot;,&quot;commission_rate&quot;:&quot;0.05&quot;,&quot;commission_type&quot;:1,&quot;reserve&quot;:&quot;1000000.00&quot;,&quot;image&quot;:&quot;currency\/d2qosxZnoOzbxlFqYrr9xoY1tgnsFj.webp&quot;,&quot;driver&quot;:&quot;local&quot;,&quot;flag&quot;:1,&quot;status&quot;:1,&quot;sell_status&quot;:0,&quot;buy_status&quot;:1,&quot;form_field&quot;:{&quot;&quot;:{&quot;field_name&quot;:&quot;&quot;,&quot;field_level&quot;:&quot;&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;receiver_form&quot;:{&quot;&quot;:{&quot;field_name&quot;:&quot;&quot;,&quot;field_level&quot;:&quot;&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;note&quot;:null,&quot;created_at&quot;:&quot;2025-08-25T08:21:45.000000Z&quot;,&quot;updated_at&quot;:&quot;2025-08-29T00:22:13.000000Z&quot;}"
+                                                    data-img="https://atc20.com/assets/upload/currency/d2qosxZnoOzbxlFqYrr9xoY1tgnsFj.webp"
+                                                    value="1">
+                                                Atlantis USD                                            </option>
+                                                                                    <option data-obj="{&quot;id&quot;:22,&quot;name&quot;:&quot;Avalanche&quot;,&quot;code&quot;:&quot;AVAX&quot;,&quot;symbol&quot;:&quot;AVAX&quot;,&quot;buy_rate&quot;:&quot;16.00000000&quot;,&quot;sell_rate&quot;:&quot;16.00000000&quot;,&quot;min_sell&quot;:&quot;50.00000000&quot;,&quot;max_sell&quot;:&quot;10000.00000000&quot;,&quot;commission_rate&quot;:&quot;0.05&quot;,&quot;commission_type&quot;:1,&quot;reserve&quot;:&quot;100000.00&quot;,&quot;image&quot;:&quot;currency\/Asz2VtTbg4mpL1RdFSQVCiGhX9hV9I.webp&quot;,&quot;driver&quot;:&quot;local&quot;,&quot;flag&quot;:1,&quot;status&quot;:1,&quot;sell_status&quot;:0,&quot;buy_status&quot;:1,&quot;form_field&quot;:{&quot;&quot;:{&quot;field_name&quot;:&quot;&quot;,&quot;field_level&quot;:&quot;&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;receiver_form&quot;:{&quot;&quot;:{&quot;field_name&quot;:&quot;&quot;,&quot;field_level&quot;:&quot;&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;note&quot;:null,&quot;created_at&quot;:&quot;2025-08-29T22:51:42.000000Z&quot;,&quot;updated_at&quot;:&quot;2025-08-29T22:51:42.000000Z&quot;}"
+                                                    data-img="https://atc20.com/assets/upload/currency/Asz2VtTbg4mpL1RdFSQVCiGhX9hV9I.webp"
+                                                    value="22">
+                                                Avalanche                                            </option>
+                                                                                    <option data-obj="{&quot;id&quot;:29,&quot;name&quot;:&quot;AzukiCoin&quot;,&quot;code&quot;:&quot;AZUKI&quot;,&quot;symbol&quot;:&quot;AZUKI&quot;,&quot;buy_rate&quot;:&quot;0.00001250&quot;,&quot;sell_rate&quot;:&quot;0.00001250&quot;,&quot;min_sell&quot;:&quot;300.00000000&quot;,&quot;max_sell&quot;:&quot;1000000.00000000&quot;,&quot;commission_rate&quot;:&quot;0.05&quot;,&quot;commission_type&quot;:1,&quot;reserve&quot;:&quot;10000000000.00&quot;,&quot;image&quot;:&quot;currency\/Kt1K4P7EUl2p566G60vjrh6bT4LVJa.webp&quot;,&quot;driver&quot;:&quot;local&quot;,&quot;flag&quot;:1,&quot;status&quot;:1,&quot;sell_status&quot;:0,&quot;buy_status&quot;:1,&quot;form_field&quot;:{&quot;&quot;:{&quot;field_name&quot;:&quot;&quot;,&quot;field_level&quot;:&quot;&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;receiver_form&quot;:{&quot;&quot;:{&quot;field_name&quot;:&quot;&quot;,&quot;field_level&quot;:&quot;&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;note&quot;:null,&quot;created_at&quot;:&quot;2025-10-09T18:09:44.000000Z&quot;,&quot;updated_at&quot;:&quot;2025-10-09T18:11:38.000000Z&quot;}"
+                                                    data-img="https://atc20.com/assets/upload/currency/Kt1K4P7EUl2p566G60vjrh6bT4LVJa.webp"
+                                                    value="29">
+                                                AzukiCoin                                            </option>
+                                                                                    <option data-obj="{&quot;id&quot;:23,&quot;name&quot;:&quot;BankrCoin&quot;,&quot;code&quot;:&quot;BNKR&quot;,&quot;symbol&quot;:&quot;BNKR&quot;,&quot;buy_rate&quot;:&quot;0.00020000&quot;,&quot;sell_rate&quot;:&quot;0.00020000&quot;,&quot;min_sell&quot;:&quot;1000000.00000000&quot;,&quot;max_sell&quot;:&quot;10000000.00000000&quot;,&quot;commission_rate&quot;:&quot;0.05&quot;,&quot;commission_type&quot;:1,&quot;reserve&quot;:&quot;10000000.00&quot;,&quot;image&quot;:&quot;currency\/njrH21NztvIdInl328GNTQjK7o8z46.webp&quot;,&quot;driver&quot;:&quot;local&quot;,&quot;flag&quot;:1,&quot;status&quot;:1,&quot;sell_status&quot;:0,&quot;buy_status&quot;:1,&quot;form_field&quot;:{&quot;&quot;:{&quot;field_name&quot;:&quot;&quot;,&quot;field_level&quot;:&quot;&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;receiver_form&quot;:{&quot;&quot;:{&quot;field_name&quot;:&quot;&quot;,&quot;field_level&quot;:&quot;&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;note&quot;:null,&quot;created_at&quot;:&quot;2025-08-29T22:56:13.000000Z&quot;,&quot;updated_at&quot;:&quot;2025-08-29T22:56:13.000000Z&quot;}"
+                                                    data-img="https://atc20.com/assets/upload/currency/njrH21NztvIdInl328GNTQjK7o8z46.webp"
+                                                    value="23">
+                                                BankrCoin                                            </option>
+                                                                                    <option data-obj="{&quot;id&quot;:7,&quot;name&quot;:&quot;Binance Coin&quot;,&quot;code&quot;:&quot;BNB&quot;,&quot;symbol&quot;:&quot;BNB&quot;,&quot;buy_rate&quot;:&quot;1000.00000000&quot;,&quot;sell_rate&quot;:&quot;1000.00000000&quot;,&quot;min_sell&quot;:&quot;0.30000000&quot;,&quot;max_sell&quot;:&quot;100.00000000&quot;,&quot;commission_rate&quot;:&quot;0.05&quot;,&quot;commission_type&quot;:1,&quot;reserve&quot;:&quot;1000.00&quot;,&quot;image&quot;:&quot;currency\/Wf6JQuHPOMabGNRLaYYoSnaAJVNP0T.webp&quot;,&quot;driver&quot;:&quot;local&quot;,&quot;flag&quot;:1,&quot;status&quot;:1,&quot;sell_status&quot;:0,&quot;buy_status&quot;:1,&quot;form_field&quot;:{&quot;&quot;:{&quot;field_name&quot;:&quot;&quot;,&quot;field_level&quot;:&quot;&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;receiver_form&quot;:{&quot;&quot;:{&quot;field_name&quot;:&quot;&quot;,&quot;field_level&quot;:&quot;&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;note&quot;:null,&quot;created_at&quot;:&quot;2025-08-27T16:07:49.000000Z&quot;,&quot;updated_at&quot;:&quot;2025-10-09T16:18:09.000000Z&quot;}"
+                                                    data-img="https://atc20.com/assets/upload/currency/Wf6JQuHPOMabGNRLaYYoSnaAJVNP0T.webp"
+                                                    value="7">
+                                                Binance Coin                                            </option>
+                                                                                    <option data-obj="{&quot;id&quot;:5,&quot;name&quot;:&quot;Bitcoin&quot;,&quot;code&quot;:&quot;BTC&quot;,&quot;symbol&quot;:&quot;BTC&quot;,&quot;buy_rate&quot;:&quot;88000.00000000&quot;,&quot;sell_rate&quot;:&quot;88000.00000000&quot;,&quot;min_sell&quot;:&quot;0.00100000&quot;,&quot;max_sell&quot;:&quot;50.00000000&quot;,&quot;commission_rate&quot;:&quot;0.05&quot;,&quot;commission_type&quot;:1,&quot;reserve&quot;:&quot;100.00&quot;,&quot;image&quot;:&quot;currency\/JoByYJyhKrUtvdsJPwmQ7bfif2969t.webp&quot;,&quot;driver&quot;:&quot;local&quot;,&quot;flag&quot;:1,&quot;status&quot;:1,&quot;sell_status&quot;:0,&quot;buy_status&quot;:1,&quot;form_field&quot;:{&quot;&quot;:{&quot;field_name&quot;:&quot;&quot;,&quot;field_level&quot;:&quot;&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;receiver_form&quot;:{&quot;&quot;:{&quot;field_name&quot;:&quot;&quot;,&quot;field_level&quot;:&quot;&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;note&quot;:null,&quot;created_at&quot;:&quot;2025-08-27T16:01:24.000000Z&quot;,&quot;updated_at&quot;:&quot;2025-10-09T16:18:42.000000Z&quot;}"
+                                                    data-img="https://atc20.com/assets/upload/currency/JoByYJyhKrUtvdsJPwmQ7bfif2969t.webp"
+                                                    value="5">
+                                                Bitcoin                                            </option>
+                                                                                    <option data-obj="{&quot;id&quot;:31,&quot;name&quot;:&quot;Bunny King&quot;,&quot;code&quot;:&quot;BUNY&quot;,&quot;symbol&quot;:&quot;BUNY&quot;,&quot;buy_rate&quot;:&quot;0.00001500&quot;,&quot;sell_rate&quot;:&quot;0.00001500&quot;,&quot;min_sell&quot;:&quot;300.00000000&quot;,&quot;max_sell&quot;:&quot;1000000.00000000&quot;,&quot;commission_rate&quot;:&quot;0.05&quot;,&quot;commission_type&quot;:1,&quot;reserve&quot;:&quot;10000000000.00&quot;,&quot;image&quot;:&quot;currency\/0hYB22UPZcV02wOUEaRIKJ3LxALZig.webp&quot;,&quot;driver&quot;:&quot;local&quot;,&quot;flag&quot;:1,&quot;status&quot;:1,&quot;sell_status&quot;:0,&quot;buy_status&quot;:1,&quot;form_field&quot;:{&quot;&quot;:{&quot;field_name&quot;:&quot;&quot;,&quot;field_level&quot;:&quot;&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;receiver_form&quot;:{&quot;&quot;:{&quot;field_name&quot;:&quot;&quot;,&quot;field_level&quot;:&quot;&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;note&quot;:null,&quot;created_at&quot;:&quot;2025-10-09T18:19:29.000000Z&quot;,&quot;updated_at&quot;:&quot;2025-10-09T18:19:29.000000Z&quot;}"
+                                                    data-img="https://atc20.com/assets/upload/currency/0hYB22UPZcV02wOUEaRIKJ3LxALZig.webp"
+                                                    value="31">
+                                                Bunny King                                            </option>
+                                                                                    <option data-obj="{&quot;id&quot;:2,&quot;name&quot;:&quot;CNY Coin&quot;,&quot;code&quot;:&quot;CNYC&quot;,&quot;symbol&quot;:&quot;CNYC&quot;,&quot;buy_rate&quot;:&quot;0.13330000&quot;,&quot;sell_rate&quot;:&quot;0.13330000&quot;,&quot;min_sell&quot;:&quot;10000.00000000&quot;,&quot;max_sell&quot;:&quot;5000000000.00000000&quot;,&quot;commission_rate&quot;:&quot;0.05&quot;,&quot;commission_type&quot;:1,&quot;reserve&quot;:&quot;100000000.00&quot;,&quot;image&quot;:&quot;currency\/9bZSsNai9c9WQe7JW6y0MgZCYBqd5D.webp&quot;,&quot;driver&quot;:&quot;local&quot;,&quot;flag&quot;:1,&quot;status&quot;:1,&quot;sell_status&quot;:0,&quot;buy_status&quot;:1,&quot;form_field&quot;:{&quot;&quot;:{&quot;field_name&quot;:&quot;&quot;,&quot;field_level&quot;:&quot;&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;receiver_form&quot;:{&quot;&quot;:{&quot;field_name&quot;:&quot;&quot;,&quot;field_level&quot;:&quot;&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;note&quot;:null,&quot;created_at&quot;:&quot;2025-08-25T08:26:29.000000Z&quot;,&quot;updated_at&quot;:&quot;2025-08-29T00:21:46.000000Z&quot;}"
+                                                    data-img="https://atc20.com/assets/upload/currency/9bZSsNai9c9WQe7JW6y0MgZCYBqd5D.webp"
+                                                    value="2">
+                                                CNY Coin                                            </option>
+                                                                                    <option data-obj="{&quot;id&quot;:15,&quot;name&quot;:&quot;Dogecoin&quot;,&quot;code&quot;:&quot;DOGE&quot;,&quot;symbol&quot;:&quot;DOGE&quot;,&quot;buy_rate&quot;:&quot;0.15000000&quot;,&quot;sell_rate&quot;:&quot;0.15000000&quot;,&quot;min_sell&quot;:&quot;1000.00000000&quot;,&quot;max_sell&quot;:&quot;100000.00000000&quot;,&quot;commission_rate&quot;:&quot;0.05&quot;,&quot;commission_type&quot;:1,&quot;reserve&quot;:&quot;100000000.00&quot;,&quot;image&quot;:&quot;currency\/kxtiFiwZa6noQ8J0zU4Sdjluo6SH6Z.webp&quot;,&quot;driver&quot;:&quot;local&quot;,&quot;flag&quot;:1,&quot;status&quot;:1,&quot;sell_status&quot;:0,&quot;buy_status&quot;:1,&quot;form_field&quot;:{&quot;&quot;:{&quot;field_name&quot;:&quot;&quot;,&quot;field_level&quot;:&quot;&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;receiver_form&quot;:{&quot;&quot;:{&quot;field_name&quot;:&quot;&quot;,&quot;field_level&quot;:&quot;&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;note&quot;:null,&quot;created_at&quot;:&quot;2025-08-29T15:13:24.000000Z&quot;,&quot;updated_at&quot;:&quot;2025-09-02T17:36:11.000000Z&quot;}"
+                                                    data-img="https://atc20.com/assets/upload/currency/kxtiFiwZa6noQ8J0zU4Sdjluo6SH6Z.webp"
+                                                    value="15">
+                                                Dogecoin                                            </option>
+                                                                                    <option data-obj="{&quot;id&quot;:18,&quot;name&quot;:&quot;Dogwifhat&quot;,&quot;code&quot;:&quot;WIF&quot;,&quot;symbol&quot;:&quot;WIF&quot;,&quot;buy_rate&quot;:&quot;0.60000000&quot;,&quot;sell_rate&quot;:&quot;0.60000000&quot;,&quot;min_sell&quot;:&quot;500.00000000&quot;,&quot;max_sell&quot;:&quot;100000.00000000&quot;,&quot;commission_rate&quot;:&quot;0.05&quot;,&quot;commission_type&quot;:1,&quot;reserve&quot;:&quot;1000000.00&quot;,&quot;image&quot;:&quot;currency\/aLuttrB44hjy5QpB9CrOaJbxOlGwdu.webp&quot;,&quot;driver&quot;:&quot;local&quot;,&quot;flag&quot;:1,&quot;status&quot;:1,&quot;sell_status&quot;:0,&quot;buy_status&quot;:1,&quot;form_field&quot;:{&quot;&quot;:{&quot;field_name&quot;:&quot;&quot;,&quot;field_level&quot;:&quot;&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;receiver_form&quot;:{&quot;&quot;:{&quot;field_name&quot;:&quot;&quot;,&quot;field_level&quot;:&quot;&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;note&quot;:null,&quot;created_at&quot;:&quot;2025-08-29T22:14:36.000000Z&quot;,&quot;updated_at&quot;:&quot;2025-09-02T17:38:09.000000Z&quot;}"
+                                                    data-img="https://atc20.com/assets/upload/currency/aLuttrB44hjy5QpB9CrOaJbxOlGwdu.webp"
+                                                    value="18">
+                                                Dogwifhat                                            </option>
+                                                                                    <option data-obj="{&quot;id&quot;:6,&quot;name&quot;:&quot;Ethereum&quot;,&quot;code&quot;:&quot;ETH&quot;,&quot;symbol&quot;:&quot;ETH&quot;,&quot;buy_rate&quot;:&quot;3000.00000000&quot;,&quot;sell_rate&quot;:&quot;3000.00000000&quot;,&quot;min_sell&quot;:&quot;0.05000000&quot;,&quot;max_sell&quot;:&quot;100.00000000&quot;,&quot;commission_rate&quot;:&quot;0.05&quot;,&quot;commission_type&quot;:1,&quot;reserve&quot;:&quot;1000.00&quot;,&quot;image&quot;:&quot;currency\/s0nWxLy4pFXK1KRn6GDHnFNLMplTsy.webp&quot;,&quot;driver&quot;:&quot;local&quot;,&quot;flag&quot;:1,&quot;status&quot;:1,&quot;sell_status&quot;:0,&quot;buy_status&quot;:1,&quot;form_field&quot;:{&quot;&quot;:{&quot;field_name&quot;:&quot;&quot;,&quot;field_level&quot;:&quot;&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;receiver_form&quot;:{&quot;&quot;:{&quot;field_name&quot;:&quot;&quot;,&quot;field_level&quot;:&quot;&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;note&quot;:null,&quot;created_at&quot;:&quot;2025-08-27T16:05:44.000000Z&quot;,&quot;updated_at&quot;:&quot;2025-10-22T06:32:40.000000Z&quot;}"
+                                                    data-img="https://atc20.com/assets/upload/currency/s0nWxLy4pFXK1KRn6GDHnFNLMplTsy.webp"
+                                                    value="6">
+                                                Ethereum                                            </option>
+                                                                                    <option data-obj="{&quot;id&quot;:25,&quot;name&quot;:&quot;Floki Inu&quot;,&quot;code&quot;:&quot;FLOKI&quot;,&quot;symbol&quot;:&quot;FLOKI&quot;,&quot;buy_rate&quot;:&quot;0.00005000&quot;,&quot;sell_rate&quot;:&quot;0.00005000&quot;,&quot;min_sell&quot;:&quot;10000000.00000000&quot;,&quot;max_sell&quot;:&quot;500000000.00000000&quot;,&quot;commission_rate&quot;:&quot;0.05&quot;,&quot;commission_type&quot;:1,&quot;reserve&quot;:&quot;1000000000.00&quot;,&quot;image&quot;:&quot;currency\/8xOwXQxaVRajH4w31ofP0NGqOOefgd.webp&quot;,&quot;driver&quot;:&quot;local&quot;,&quot;flag&quot;:1,&quot;status&quot;:1,&quot;sell_status&quot;:0,&quot;buy_status&quot;:1,&quot;form_field&quot;:{&quot;&quot;:{&quot;field_name&quot;:&quot;&quot;,&quot;field_level&quot;:&quot;&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;receiver_form&quot;:{&quot;&quot;:{&quot;field_name&quot;:&quot;&quot;,&quot;field_level&quot;:&quot;&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;note&quot;:null,&quot;created_at&quot;:&quot;2025-08-29T23:07:37.000000Z&quot;,&quot;updated_at&quot;:&quot;2025-08-29T23:08:44.000000Z&quot;}"
+                                                    data-img="https://atc20.com/assets/upload/currency/8xOwXQxaVRajH4w31ofP0NGqOOefgd.webp"
+                                                    value="25">
+                                                Floki Inu                                            </option>
+                                                                                    <option data-obj="{&quot;id&quot;:28,&quot;name&quot;:&quot;KAITO&quot;,&quot;code&quot;:&quot;KAITO&quot;,&quot;symbol&quot;:&quot;KAITO&quot;,&quot;buy_rate&quot;:&quot;0.70000000&quot;,&quot;sell_rate&quot;:&quot;0.70000000&quot;,&quot;min_sell&quot;:&quot;1000.00000000&quot;,&quot;max_sell&quot;:&quot;100000.00000000&quot;,&quot;commission_rate&quot;:&quot;0.05&quot;,&quot;commission_type&quot;:1,&quot;reserve&quot;:&quot;100000.00&quot;,&quot;image&quot;:&quot;currency\/bwfqHBUwLpJDHMblqf1ch9m5ENjx3c.webp&quot;,&quot;driver&quot;:&quot;local&quot;,&quot;flag&quot;:1,&quot;status&quot;:1,&quot;sell_status&quot;:0,&quot;buy_status&quot;:1,&quot;form_field&quot;:{&quot;&quot;:{&quot;field_name&quot;:&quot;&quot;,&quot;field_level&quot;:&quot;&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;receiver_form&quot;:{&quot;&quot;:{&quot;field_name&quot;:&quot;&quot;,&quot;field_level&quot;:&quot;&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;note&quot;:null,&quot;created_at&quot;:&quot;2025-08-29T23:36:25.000000Z&quot;,&quot;updated_at&quot;:&quot;2025-08-29T23:36:25.000000Z&quot;}"
+                                                    data-img="https://atc20.com/assets/upload/currency/bwfqHBUwLpJDHMblqf1ch9m5ENjx3c.webp"
+                                                    value="28">
+                                                KAITO                                            </option>
+                                                                                    <option data-obj="{&quot;id&quot;:30,&quot;name&quot;:&quot;Labubu the Atlantis Fairy&quot;,&quot;code&quot;:&quot;LABUBU&quot;,&quot;symbol&quot;:&quot;LABUBU&quot;,&quot;buy_rate&quot;:&quot;0.00002400&quot;,&quot;sell_rate&quot;:&quot;0.00002400&quot;,&quot;min_sell&quot;:&quot;300.00000000&quot;,&quot;max_sell&quot;:&quot;1000000.00000000&quot;,&quot;commission_rate&quot;:&quot;0.05&quot;,&quot;commission_type&quot;:1,&quot;reserve&quot;:&quot;10000000000.00&quot;,&quot;image&quot;:&quot;currency\/PtotRJ0JKFWC3TokaMwp3aQd0NFcnH.webp&quot;,&quot;driver&quot;:&quot;local&quot;,&quot;flag&quot;:1,&quot;status&quot;:1,&quot;sell_status&quot;:0,&quot;buy_status&quot;:1,&quot;form_field&quot;:{&quot;&quot;:{&quot;field_name&quot;:&quot;&quot;,&quot;field_level&quot;:&quot;&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;receiver_form&quot;:{&quot;&quot;:{&quot;field_name&quot;:&quot;&quot;,&quot;field_level&quot;:&quot;&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;note&quot;:null,&quot;created_at&quot;:&quot;2025-10-09T18:14:10.000000Z&quot;,&quot;updated_at&quot;:&quot;2025-10-09T18:15:19.000000Z&quot;}"
+                                                    data-img="https://atc20.com/assets/upload/currency/PtotRJ0JKFWC3TokaMwp3aQd0NFcnH.webp"
+                                                    value="30">
+                                                Labubu the Atlantis Fairy                                            </option>
+                                                                                    <option data-obj="{&quot;id&quot;:26,&quot;name&quot;:&quot;Matic Token&quot;,&quot;code&quot;:&quot;MATIC&quot;,&quot;symbol&quot;:&quot;MATIC&quot;,&quot;buy_rate&quot;:&quot;0.15000000&quot;,&quot;sell_rate&quot;:&quot;0.15000000&quot;,&quot;min_sell&quot;:&quot;5000.00000000&quot;,&quot;max_sell&quot;:&quot;500000.00000000&quot;,&quot;commission_rate&quot;:&quot;0.05&quot;,&quot;commission_type&quot;:1,&quot;reserve&quot;:&quot;1000000.00&quot;,&quot;image&quot;:&quot;currency\/THbsjynydLD3Adajp3JtPfsICjjPBX.webp&quot;,&quot;driver&quot;:&quot;local&quot;,&quot;flag&quot;:1,&quot;status&quot;:1,&quot;sell_status&quot;:0,&quot;buy_status&quot;:1,&quot;form_field&quot;:{&quot;&quot;:{&quot;field_name&quot;:&quot;&quot;,&quot;field_level&quot;:&quot;&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;receiver_form&quot;:{&quot;&quot;:{&quot;field_name&quot;:&quot;&quot;,&quot;field_level&quot;:&quot;&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;note&quot;:null,&quot;created_at&quot;:&quot;2025-08-29T23:17:45.000000Z&quot;,&quot;updated_at&quot;:&quot;2025-08-29T23:17:45.000000Z&quot;}"
+                                                    data-img="https://atc20.com/assets/upload/currency/THbsjynydLD3Adajp3JtPfsICjjPBX.webp"
+                                                    value="26">
+                                                Matic Token                                            </option>
+                                                                                    <option data-obj="{&quot;id&quot;:19,&quot;name&quot;:&quot;Mog Coin&quot;,&quot;code&quot;:&quot;MOG&quot;,&quot;symbol&quot;:&quot;MOG&quot;,&quot;buy_rate&quot;:&quot;0.00000050&quot;,&quot;sell_rate&quot;:&quot;0.00000050&quot;,&quot;min_sell&quot;:&quot;200000000.00000000&quot;,&quot;max_sell&quot;:&quot;9999999999.99999999&quot;,&quot;commission_rate&quot;:&quot;0.05&quot;,&quot;commission_type&quot;:1,&quot;reserve&quot;:&quot;1000000000000.00&quot;,&quot;image&quot;:&quot;currency\/L7l5kxYJVZZuXhuwMofCT46RRgZD0F.webp&quot;,&quot;driver&quot;:&quot;local&quot;,&quot;flag&quot;:1,&quot;status&quot;:1,&quot;sell_status&quot;:0,&quot;buy_status&quot;:1,&quot;form_field&quot;:{&quot;&quot;:{&quot;field_name&quot;:&quot;&quot;,&quot;field_level&quot;:&quot;&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;receiver_form&quot;:{&quot;&quot;:{&quot;field_name&quot;:&quot;&quot;,&quot;field_level&quot;:&quot;&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;note&quot;:null,&quot;created_at&quot;:&quot;2025-08-29T22:18:42.000000Z&quot;,&quot;updated_at&quot;:&quot;2025-09-02T17:38:41.000000Z&quot;}"
+                                                    data-img="https://atc20.com/assets/upload/currency/L7l5kxYJVZZuXhuwMofCT46RRgZD0F.webp"
+                                                    value="19">
+                                                Mog Coin                                            </option>
+                                                                                    <option data-obj="{&quot;id&quot;:21,&quot;name&quot;:&quot;Official Trump&quot;,&quot;code&quot;:&quot;TRUMP&quot;,&quot;symbol&quot;:&quot;TRUMP&quot;,&quot;buy_rate&quot;:&quot;7.50000000&quot;,&quot;sell_rate&quot;:&quot;7.50000000&quot;,&quot;min_sell&quot;:&quot;40.00000000&quot;,&quot;max_sell&quot;:&quot;100000.00000000&quot;,&quot;commission_rate&quot;:&quot;0.05&quot;,&quot;commission_type&quot;:1,&quot;reserve&quot;:&quot;1000000.00&quot;,&quot;image&quot;:&quot;currency\/rv3kzYLjzzVZWygwdr4vJcuNeIEbkU.webp&quot;,&quot;driver&quot;:&quot;local&quot;,&quot;flag&quot;:1,&quot;status&quot;:1,&quot;sell_status&quot;:0,&quot;buy_status&quot;:1,&quot;form_field&quot;:{&quot;&quot;:{&quot;field_name&quot;:&quot;&quot;,&quot;field_level&quot;:&quot;&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;receiver_form&quot;:{&quot;&quot;:{&quot;field_name&quot;:&quot;&quot;,&quot;field_level&quot;:&quot;&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;note&quot;:null,&quot;created_at&quot;:&quot;2025-08-29T22:27:41.000000Z&quot;,&quot;updated_at&quot;:&quot;2025-09-02T17:39:50.000000Z&quot;}"
+                                                    data-img="https://atc20.com/assets/upload/currency/rv3kzYLjzzVZWygwdr4vJcuNeIEbkU.webp"
+                                                    value="21">
+                                                Official Trump                                            </option>
+                                                                                    <option data-obj="{&quot;id&quot;:16,&quot;name&quot;:&quot;Pepe&quot;,&quot;code&quot;:&quot;PEPE&quot;,&quot;symbol&quot;:&quot;PEPE&quot;,&quot;buy_rate&quot;:&quot;0.00000500&quot;,&quot;sell_rate&quot;:&quot;0.00000500&quot;,&quot;min_sell&quot;:&quot;20000000.00000000&quot;,&quot;max_sell&quot;:&quot;9999999999.99999999&quot;,&quot;commission_rate&quot;:&quot;0.05&quot;,&quot;commission_type&quot;:1,&quot;reserve&quot;:&quot;100000000000.00&quot;,&quot;image&quot;:&quot;currency\/bGk1T2KwmjpsDrXE98xLqy4SlcQpKA.webp&quot;,&quot;driver&quot;:&quot;local&quot;,&quot;flag&quot;:1,&quot;status&quot;:1,&quot;sell_status&quot;:0,&quot;buy_status&quot;:1,&quot;form_field&quot;:{&quot;&quot;:{&quot;field_name&quot;:&quot;&quot;,&quot;field_level&quot;:&quot;&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;receiver_form&quot;:{&quot;&quot;:{&quot;field_name&quot;:&quot;&quot;,&quot;field_level&quot;:&quot;&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;note&quot;:null,&quot;created_at&quot;:&quot;2025-08-29T22:01:49.000000Z&quot;,&quot;updated_at&quot;:&quot;2025-09-02T17:37:10.000000Z&quot;}"
+                                                    data-img="https://atc20.com/assets/upload/currency/bGk1T2KwmjpsDrXE98xLqy4SlcQpKA.webp"
+                                                    value="16">
+                                                Pepe                                            </option>
+                                                                                    <option data-obj="{&quot;id&quot;:24,&quot;name&quot;:&quot;Pudgy Penguins&quot;,&quot;code&quot;:&quot;PENGU&quot;,&quot;symbol&quot;:&quot;PENGU&quot;,&quot;buy_rate&quot;:&quot;0.01000000&quot;,&quot;sell_rate&quot;:&quot;0.01000000&quot;,&quot;min_sell&quot;:&quot;100000.00000000&quot;,&quot;max_sell&quot;:&quot;5000000.00000000&quot;,&quot;commission_rate&quot;:&quot;0.05&quot;,&quot;commission_type&quot;:1,&quot;reserve&quot;:&quot;10000000.00&quot;,&quot;image&quot;:&quot;currency\/qnYNRLW965NfSa3YVHfsAj1CVW2wUT.webp&quot;,&quot;driver&quot;:&quot;local&quot;,&quot;flag&quot;:1,&quot;status&quot;:1,&quot;sell_status&quot;:0,&quot;buy_status&quot;:1,&quot;form_field&quot;:{&quot;&quot;:{&quot;field_name&quot;:&quot;&quot;,&quot;field_level&quot;:&quot;&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;receiver_form&quot;:{&quot;&quot;:{&quot;field_name&quot;:&quot;&quot;,&quot;field_level&quot;:&quot;&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;note&quot;:null,&quot;created_at&quot;:&quot;2025-08-29T23:00:58.000000Z&quot;,&quot;updated_at&quot;:&quot;2025-08-29T23:02:17.000000Z&quot;}"
+                                                    data-img="https://atc20.com/assets/upload/currency/qnYNRLW965NfSa3YVHfsAj1CVW2wUT.webp"
+                                                    value="24">
+                                                Pudgy Penguins                                            </option>
+                                                                                    <option data-obj="{&quot;id&quot;:17,&quot;name&quot;:&quot;Shiba Inu&quot;,&quot;code&quot;:&quot;SHIB&quot;,&quot;symbol&quot;:&quot;SHIB&quot;,&quot;buy_rate&quot;:&quot;0.00001000&quot;,&quot;sell_rate&quot;:&quot;0.00001000&quot;,&quot;min_sell&quot;:&quot;20000000.00000000&quot;,&quot;max_sell&quot;:&quot;9999999999.99999999&quot;,&quot;commission_rate&quot;:&quot;0.05&quot;,&quot;commission_type&quot;:1,&quot;reserve&quot;:&quot;1000000000000.00&quot;,&quot;image&quot;:&quot;currency\/i7hLJOdYwnJpCzt3vIZkxbK8wHFrA9.webp&quot;,&quot;driver&quot;:&quot;local&quot;,&quot;flag&quot;:1,&quot;status&quot;:1,&quot;sell_status&quot;:0,&quot;buy_status&quot;:1,&quot;form_field&quot;:{&quot;&quot;:{&quot;field_name&quot;:&quot;&quot;,&quot;field_level&quot;:&quot;&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;receiver_form&quot;:{&quot;&quot;:{&quot;field_name&quot;:&quot;&quot;,&quot;field_level&quot;:&quot;&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;note&quot;:null,&quot;created_at&quot;:&quot;2025-08-29T22:06:16.000000Z&quot;,&quot;updated_at&quot;:&quot;2025-09-02T17:37:38.000000Z&quot;}"
+                                                    data-img="https://atc20.com/assets/upload/currency/i7hLJOdYwnJpCzt3vIZkxbK8wHFrA9.webp"
+                                                    value="17">
+                                                Shiba Inu                                            </option>
+                                                                                    <option data-obj="{&quot;id&quot;:8,&quot;name&quot;:&quot;Solana&quot;,&quot;code&quot;:&quot;SOL&quot;,&quot;symbol&quot;:&quot;SOL&quot;,&quot;buy_rate&quot;:&quot;150.00000000&quot;,&quot;sell_rate&quot;:&quot;150.00000000&quot;,&quot;min_sell&quot;:&quot;1.00000000&quot;,&quot;max_sell&quot;:&quot;10000.00000000&quot;,&quot;commission_rate&quot;:&quot;0.05&quot;,&quot;commission_type&quot;:1,&quot;reserve&quot;:&quot;100000.00&quot;,&quot;image&quot;:&quot;currency\/Kj5fDX4bNw049Vb7hGrrtSJhE1lwqZ.webp&quot;,&quot;driver&quot;:&quot;local&quot;,&quot;flag&quot;:1,&quot;status&quot;:1,&quot;sell_status&quot;:0,&quot;buy_status&quot;:1,&quot;form_field&quot;:{&quot;&quot;:{&quot;field_name&quot;:&quot;&quot;,&quot;field_level&quot;:&quot;&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;receiver_form&quot;:{&quot;&quot;:{&quot;field_name&quot;:&quot;&quot;,&quot;field_level&quot;:&quot;&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;note&quot;:null,&quot;created_at&quot;:&quot;2025-08-27T16:10:00.000000Z&quot;,&quot;updated_at&quot;:&quot;2025-09-02T17:33:50.000000Z&quot;}"
+                                                    data-img="https://atc20.com/assets/upload/currency/Kj5fDX4bNw049Vb7hGrrtSJhE1lwqZ.webp"
+                                                    value="8">
+                                                Solana                                            </option>
+                                                                                    <option data-obj="{&quot;id&quot;:9,&quot;name&quot;:&quot;TRON&quot;,&quot;code&quot;:&quot;TRX&quot;,&quot;symbol&quot;:&quot;TRX&quot;,&quot;buy_rate&quot;:&quot;0.20000000&quot;,&quot;sell_rate&quot;:&quot;0.20000000&quot;,&quot;min_sell&quot;:&quot;1000.00000000&quot;,&quot;max_sell&quot;:&quot;100000.00000000&quot;,&quot;commission_rate&quot;:&quot;0.05&quot;,&quot;commission_type&quot;:1,&quot;reserve&quot;:&quot;10000000.00&quot;,&quot;image&quot;:&quot;currency\/98XyBkG8RoeInXLG4Ye4AFzkwtKHjg.webp&quot;,&quot;driver&quot;:&quot;local&quot;,&quot;flag&quot;:1,&quot;status&quot;:1,&quot;sell_status&quot;:0,&quot;buy_status&quot;:1,&quot;form_field&quot;:{&quot;&quot;:{&quot;field_name&quot;:&quot;&quot;,&quot;field_level&quot;:&quot;&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;receiver_form&quot;:{&quot;&quot;:{&quot;field_name&quot;:&quot;&quot;,&quot;field_level&quot;:&quot;&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;note&quot;:null,&quot;created_at&quot;:&quot;2025-08-27T16:12:25.000000Z&quot;,&quot;updated_at&quot;:&quot;2025-09-02T17:34:36.000000Z&quot;}"
+                                                    data-img="https://atc20.com/assets/upload/currency/98XyBkG8RoeInXLG4Ye4AFzkwtKHjg.webp"
+                                                    value="9">
+                                                TRON                                            </option>
+                                                                                    <option data-obj="{&quot;id&quot;:32,&quot;name&quot;:&quot;Trump the Crypto King&quot;,&quot;code&quot;:&quot;KING&quot;,&quot;symbol&quot;:&quot;KING&quot;,&quot;buy_rate&quot;:&quot;0.00001500&quot;,&quot;sell_rate&quot;:&quot;0.00001500&quot;,&quot;min_sell&quot;:&quot;300.00000000&quot;,&quot;max_sell&quot;:&quot;1000000.00000000&quot;,&quot;commission_rate&quot;:&quot;0.05&quot;,&quot;commission_type&quot;:1,&quot;reserve&quot;:&quot;10000000000.00&quot;,&quot;image&quot;:&quot;currency\/x9QMRmBmqcm7LYBsnuMQ1W4IglUuv8.webp&quot;,&quot;driver&quot;:&quot;local&quot;,&quot;flag&quot;:1,&quot;status&quot;:1,&quot;sell_status&quot;:0,&quot;buy_status&quot;:1,&quot;form_field&quot;:{&quot;&quot;:{&quot;field_name&quot;:&quot;&quot;,&quot;field_level&quot;:&quot;&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;receiver_form&quot;:{&quot;&quot;:{&quot;field_name&quot;:&quot;&quot;,&quot;field_level&quot;:&quot;&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;note&quot;:null,&quot;created_at&quot;:&quot;2025-10-25T06:46:46.000000Z&quot;,&quot;updated_at&quot;:&quot;2025-10-25T06:46:46.000000Z&quot;}"
+                                                    data-img="https://atc20.com/assets/upload/currency/x9QMRmBmqcm7LYBsnuMQ1W4IglUuv8.webp"
+                                                    value="32">
+                                                Trump the Crypto King                                            </option>
+                                                                                    <option data-obj="{&quot;id&quot;:20,&quot;name&quot;:&quot;WEN&quot;,&quot;code&quot;:&quot;WEN&quot;,&quot;symbol&quot;:&quot;WEN&quot;,&quot;buy_rate&quot;:&quot;0.00002500&quot;,&quot;sell_rate&quot;:&quot;0.00002500&quot;,&quot;min_sell&quot;:&quot;2000000.00000000&quot;,&quot;max_sell&quot;:&quot;9999999999.99999999&quot;,&quot;commission_rate&quot;:&quot;0.05&quot;,&quot;commission_type&quot;:1,&quot;reserve&quot;:&quot;10000000000.00&quot;,&quot;image&quot;:&quot;currency\/jgbe07QuFFl1D6W3rBHcvfxrFxT4XM.webp&quot;,&quot;driver&quot;:&quot;local&quot;,&quot;flag&quot;:1,&quot;status&quot;:1,&quot;sell_status&quot;:0,&quot;buy_status&quot;:1,&quot;form_field&quot;:{&quot;&quot;:{&quot;field_name&quot;:&quot;&quot;,&quot;field_level&quot;:&quot;&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;receiver_form&quot;:{&quot;&quot;:{&quot;field_name&quot;:&quot;&quot;,&quot;field_level&quot;:&quot;&quot;,&quot;type&quot;:&quot;text&quot;,&quot;validation&quot;:&quot;required&quot;}},&quot;note&quot;:null,&quot;created_at&quot;:&quot;2025-08-29T22:22:59.000000Z&quot;,&quot;updated_at&quot;:&quot;2025-09-02T17:39:17.000000Z&quot;}"
+                                                    data-img="https://atc20.com/assets/upload/currency/jgbe07QuFFl1D6W3rBHcvfxrFxT4XM.webp"
+                                                    value="20">
+                                                WEN                                            </option>
+                                                                            </select>
+                                                                    </div>
+                            </div>
+                            <div class="col-12 ">
+                                <div class="d-flex flex-wrap justify-content-between">
+                                    <input type="hidden" class="rate" name="rate" value="">
+                                    <span class="exchange-rate">Exchange rate: 1 USD = 120 BDT</span>
+                                    <span id="reserve"></span>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <button type="submit" class="btn-ico">swap currencies</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</section>
+
+                    
+                    
+                    <section class="how-it-works">
+    <div class="container">
+        <div class="row">
+            <div class="header-text mb-5 text-center">
+                <h5>Working Process</h5>
+                <h2>How It Works</h2>
+                <p>
+                    Lawful and secure — compliance at every step. Account opening, funding, purchase, referral, and balance credit on AtlantisChain.
+                </p>
+            </div>
+        </div>
+        <div class="row g-4">
+                            <div class="col-md-6 col-lg-4">
+                    <div class="box">
+                        <div class="icon">
+                            <img
+                                class="img-fluid"
+                                src="https://atc20.com/assets/upload/contents/P0plODYSaKPuUFxrqGf5I53YN4TfUA.webp"
+                                alt="..."
+                            />
+                        </div>
+                        <div class="text">
+                            <span>step 1</span>
+                            <h5> Register &amp; Activate</h5>
+                            <p>
+                                Create an account and complete onboarding in the portal.                            </p>
+                        </div>
+                    </div>
+                </div>
+                            <div class="col-md-6 col-lg-4">
+                    <div class="box">
+                        <div class="icon">
+                            <img
+                                class="img-fluid"
+                                src="https://atc20.com/assets/upload/contents/yLPy4vP2oWvJcOtJ0dZyVCL6P7XY2K.webp"
+                                alt="..."
+                            />
+                        </div>
+                        <div class="text">
+                            <span>step 1</span>
+                            <h5> Fund &amp; Purchase</h5>
+                            <p>
+                                Choose a stablecoin or presale ATC‑20 token to buy, then follow the "How to Pay" guide.                            </p>
+                        </div>
+                    </div>
+                </div>
+                            <div class="col-md-6 col-lg-4">
+                    <div class="box">
+                        <div class="icon">
+                            <img
+                                class="img-fluid"
+                                src="https://atc20.com/assets/upload/contents/D4po6a3mTXTYl40EpirUh6mWKClCCI.webp"
+                                alt="..."
+                            />
+                        </div>
+                        <div class="text">
+                            <span>step 1</span>
+                            <h5> Credit to Account</h5>
+                            <p>
+                                After approval, assets are credited to your account or your Atlantis Wallet address.                            </p>
+                        </div>
+                    </div>
+                </div>
+                            <div class="col-md-6 col-lg-4">
+                    <div class="box">
+                        <div class="icon">
+                            <img
+                                class="img-fluid"
+                                src="https://atc20.com/assets/upload/contents/98Tvgi2adHSdKgeGoCyz6HEzT9eIGs.webp"
+                                alt="..."
+                            />
+                        </div>
+                        <div class="text">
+                            <span>step 1</span>
+                            <h5> Referral Rewards</h5>
+                            <p>
+                                Earn ongoing commissions from invited accounts.                            </p>
+                        </div>
+                    </div>
+                </div>
+                    </div>
+    </div>
+</section>
+
+                    
+                    
+                    <div class="about-section">
+    <div class="container">
+        <div class="row gy-5 g-md-5 align-items-center">
+            <div class="col-lg-6">
+                <div class="img-box">
+                    <img src="https://atc20.com/assets/upload/contents/qVRMVnsj2oFDgUN6hgmnMZiDQv4ePp.webp" alt="..." class="img-fluid"/>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="header-text mb-5 ">
+                    <h5>Know More</h5>
+                    <h2>About Us</h2>
+                </div>
+                <p>
+                    <p>ATC20 Direct is the official purchase portal for ATC-20 tokens on AtlantisChain, the world’s only ultra-super-fast blockchain, with a block time of 0.031 seconds and almost zero gas fees.</p><p>We focus on the stablecoins USDA and CNYC, in addition to primary cryptocurrencies BTC, ETH, BNB, and SOL on AtlantisChain.</p><p>Fund via fiat or crypto. Place an order, and after approval, your purchased assets are credited to your ATC20 Direct account.</p><p>Registered users can earn ongoing commissions through our unique referral program.</p><p>The platform is overseen by the Atlantis Kingdom Foundation (U.S. nonprofit) and operates with bank-grade security, controls, and compliance.</p><p>Onboarding and support occur only through this portal and verified @AtlantisCEX.org emails.</p><p>No in-person or cash transactions. We will never ask for your private keys or seed phrase.</p>
+                </p>
+                <a href="https://atc20.com/faq">
+                    <button class="btn-ico mt-3">Learn More</button>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+                    
+                    
+                    <section class="latest-exchanges">
+    <div class="container">
+        <div class="row">
+            <div class="col">
+                <div class="header-text mb-5 text-center">
+                    <h2>Latest Purchases</h2>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-12">
+                <div class="table-parent table-responsive">
+                    <table class="table table-striped">
+                        <thead>
+                        <tr>
+                            <th scope="col">SL No.</th>
+                            <th scope="col">Send</th>
+                            <th scope="col">Receive</th>
+                            <th scope="col">Amount</th>
+                            <th scope="col">Exchange ID</th>
+                            <th scope="col">Status</th>
+                        </tr>
+                        </thead>
+                        <tbody>
+                                                    <tr>
+                                <td data-label="SL No.">1 </td>
+                                <td data-label="Send">
+                                 <span class="currency">
+                                    <img
+                                        src="https://atc20.com/assets/upload/currency/oFAc9HqKl3E3VZw4jpbdTzb77HBNYR.webp"
+                                        alt="..."/>
+                                   Tether USD                                 </span>
+                                </td>
+                                <td data-label="Receive">
+                                 <span class="currency">
+                                    <img
+                                        src="https://atc20.com/assets/upload/currency/y7jc077EyFTiF4NoXhBHTSBvz82nCQ.webp"
+                                        alt="..."/>
+                                    Atlantis Coin                                 </span>
+                                </td>
+                                <td data-label="Amount">300 USDT</td>
+                                <td data-label="Exchange ID">EX384*******97</td>
+                                <td data-label="Status">
+                                                                            <span class="badge bg-warning">Pending</span>
+                                                                    </td>
+                            </tr>
+                                                    <tr>
+                                <td data-label="SL No.">2 </td>
+                                <td data-label="Send">
+                                 <span class="currency">
+                                    <img
+                                        src="https://atc20.com/assets/upload/currency/oFAc9HqKl3E3VZw4jpbdTzb77HBNYR.webp"
+                                        alt="..."/>
+                                   Tether USD                                 </span>
+                                </td>
+                                <td data-label="Receive">
+                                 <span class="currency">
+                                    <img
+                                        src="https://atc20.com/assets/upload/currency/y7jc077EyFTiF4NoXhBHTSBvz82nCQ.webp"
+                                        alt="..."/>
+                                    Atlantis Coin                                 </span>
+                                </td>
+                                <td data-label="Amount">300 USDT</td>
+                                <td data-label="Exchange ID">EX384*******97</td>
+                                <td data-label="Status">
+                                                                            <span class="badge bg-warning">Pending</span>
+                                                                    </td>
+                            </tr>
+                                                    <tr>
+                                <td data-label="SL No.">3 </td>
+                                <td data-label="Send">
+                                 <span class="currency">
+                                    <img
+                                        src="https://atc20.com/assets/upload/currency/oFAc9HqKl3E3VZw4jpbdTzb77HBNYR.webp"
+                                        alt="..."/>
+                                   Tether USD                                 </span>
+                                </td>
+                                <td data-label="Receive">
+                                 <span class="currency">
+                                    <img
+                                        src="https://atc20.com/assets/upload/currency/y7jc077EyFTiF4NoXhBHTSBvz82nCQ.webp"
+                                        alt="..."/>
+                                    Atlantis Coin                                 </span>
+                                </td>
+                                <td data-label="Amount">300 USDT</td>
+                                <td data-label="Exchange ID">EX384*******97</td>
+                                <td data-label="Status">
+                                                                            <span class="badge bg-warning">Pending</span>
+                                                                    </td>
+                            </tr>
+                                                    <tr>
+                                <td data-label="SL No.">4 </td>
+                                <td data-label="Send">
+                                 <span class="currency">
+                                    <img
+                                        src="https://atc20.com/assets/upload/currency/iyvOF5vhjfHV7ipEEOguN3DVxc2Npd.webp"
+                                        alt="..."/>
+                                   US Dollar                                 </span>
+                                </td>
+                                <td data-label="Receive">
+                                 <span class="currency">
+                                    <img
+                                        src="https://atc20.com/assets/upload/currency/y7jc077EyFTiF4NoXhBHTSBvz82nCQ.webp"
+                                        alt="..."/>
+                                    Atlantis Coin                                 </span>
+                                </td>
+                                <td data-label="Amount">1000 USD</td>
+                                <td data-label="Exchange ID">EX384*******96</td>
+                                <td data-label="Status">
+                                                                            <span class="badge bg-warning">Pending</span>
+                                                                    </td>
+                            </tr>
+                                                    <tr>
+                                <td data-label="SL No.">5 </td>
+                                <td data-label="Send">
+                                 <span class="currency">
+                                    <img
+                                        src="https://atc20.com/assets/upload/currency/oFAc9HqKl3E3VZw4jpbdTzb77HBNYR.webp"
+                                        alt="..."/>
+                                   Tether USD                                 </span>
+                                </td>
+                                <td data-label="Receive">
+                                 <span class="currency">
+                                    <img
+                                        src="https://atc20.com/assets/upload/currency/y7jc077EyFTiF4NoXhBHTSBvz82nCQ.webp"
+                                        alt="..."/>
+                                    Atlantis Coin                                 </span>
+                                </td>
+                                <td data-label="Amount">300 USDT</td>
+                                <td data-label="Exchange ID">EX384*******96</td>
+                                <td data-label="Status">
+                                                                            <span class="badge bg-warning">Pending</span>
+                                                                    </td>
+                            </tr>
+                                                    <tr>
+                                <td data-label="SL No.">6 </td>
+                                <td data-label="Send">
+                                 <span class="currency">
+                                    <img
+                                        src="https://atc20.com/assets/upload/currency/oFAc9HqKl3E3VZw4jpbdTzb77HBNYR.webp"
+                                        alt="..."/>
+                                   Tether USD                                 </span>
+                                </td>
+                                <td data-label="Receive">
+                                 <span class="currency">
+                                    <img
+                                        src="https://atc20.com/assets/upload/currency/y7jc077EyFTiF4NoXhBHTSBvz82nCQ.webp"
+                                        alt="..."/>
+                                    Atlantis Coin                                 </span>
+                                </td>
+                                <td data-label="Amount">300 USDT</td>
+                                <td data-label="Exchange ID">EX384*******96</td>
+                                <td data-label="Status">
+                                                                            <span class="badge bg-warning">Pending</span>
+                                                                    </td>
+                            </tr>
+                                                    <tr>
+                                <td data-label="SL No.">7 </td>
+                                <td data-label="Send">
+                                 <span class="currency">
+                                    <img
+                                        src="https://atc20.com/assets/upload/currency/oFAc9HqKl3E3VZw4jpbdTzb77HBNYR.webp"
+                                        alt="..."/>
+                                   Tether USD                                 </span>
+                                </td>
+                                <td data-label="Receive">
+                                 <span class="currency">
+                                    <img
+                                        src="https://atc20.com/assets/upload/currency/y7jc077EyFTiF4NoXhBHTSBvz82nCQ.webp"
+                                        alt="..."/>
+                                    Atlantis Coin                                 </span>
+                                </td>
+                                <td data-label="Amount">1000000000 USDT</td>
+                                <td data-label="Exchange ID">EX384*******95</td>
+                                <td data-label="Status">
+                                                                            <span class="badge bg-warning">Pending</span>
+                                                                    </td>
+                            </tr>
+                                                    <tr>
+                                <td data-label="SL No.">8 </td>
+                                <td data-label="Send">
+                                 <span class="currency">
+                                    <img
+                                        src="https://atc20.com/assets/upload/currency/oFAc9HqKl3E3VZw4jpbdTzb77HBNYR.webp"
+                                        alt="..."/>
+                                   Tether USD                                 </span>
+                                </td>
+                                <td data-label="Receive">
+                                 <span class="currency">
+                                    <img
+                                        src="https://atc20.com/assets/upload/currency/y7jc077EyFTiF4NoXhBHTSBvz82nCQ.webp"
+                                        alt="..."/>
+                                    Atlantis Coin                                 </span>
+                                </td>
+                                <td data-label="Amount">300 USDT</td>
+                                <td data-label="Exchange ID">EX384*******95</td>
+                                <td data-label="Status">
+                                                                            <span class="badge bg-warning">Pending</span>
+                                                                    </td>
+                            </tr>
+                                                    <tr>
+                                <td data-label="SL No.">9 </td>
+                                <td data-label="Send">
+                                 <span class="currency">
+                                    <img
+                                        src="https://atc20.com/assets/upload/currency/iyvOF5vhjfHV7ipEEOguN3DVxc2Npd.webp"
+                                        alt="..."/>
+                                   US Dollar                                 </span>
+                                </td>
+                                <td data-label="Receive">
+                                 <span class="currency">
+                                    <img
+                                        src="https://atc20.com/assets/upload/currency/oFAc9HqKl3E3VZw4jpbdTzb77HBNYR.webp"
+                                        alt="..."/>
+                                    Tether USD                                 </span>
+                                </td>
+                                <td data-label="Amount">1000 USD</td>
+                                <td data-label="Exchange ID">EX384*******94</td>
+                                <td data-label="Status">
+                                                                            <span class="badge bg-warning">Pending</span>
+                                                                    </td>
+                            </tr>
+                                                </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+                    
+                    
+                    <div class="faq-section">
+    <div class="container">
+
+        <div class="row gy-5 g-md-5 ">
+            <div class="col-lg-5">
+                <div class="img-box">
+                    <img src="https://atc20.com/assets/upload/contents/buTpWiZ7ax5SRLb4bzIRGGQYyEt0Jh.webp"
+                         alt="..."
+                         class="img-fluid"/>
+                </div>
+            </div>
+            <div class="col-lg-7">
+                <div class="header-text mb-5">
+                    <h2 class="text-center">Frequently Asked Questions</h2>
+                    <p class="text-start">
+                        FAQs on account setup, fiat/crypto funding, fees, approvals &amp; settlement, and referral rewards.
+                    </p>
+                </div>
+
+
+                <div class="accordion" id="accordionExample">
+                                            <div class="accordion-item">
+                            <h5 class="accordion-header" id="heading0">
+                                <button
+                                    class="accordion-button"
+                                    type="button"
+                                    data-bs-toggle="collapse"
+                                    data-bs-target="#collapse0"
+                                    aria-expanded="true"
+                                    aria-controls="collapse0">
+                                    What assets can I buy on ATC20 Direct?                                </button>
+                            </h5>
+                            <div
+                                id="collapse0"
+                                class="accordion-collapse collapse                                         show"
+                                                                aria-labelledby="heading0"
+                                data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <p>We offer the initial supply of the ATC-20 standard tokens only.</p><p>Primarily USDA and CNYC (stablecoins), plus core ATC-20 assets: BTC, ETH, BNB, MAX, and SOL on AtlantisChain.</p><p>New ATC-20 listings may be added—check the Buy widget on the homepage for the current list.</p><div><br></div>                                </div>
+                            </div>
+                        </div>
+                                            <div class="accordion-item">
+                            <h5 class="accordion-header" id="heading1">
+                                <button
+                                    class="accordion-button"
+                                    type="button"
+                                    data-bs-toggle="collapse"
+                                    data-bs-target="#collapse1"
+                                    aria-expanded="true"
+                                    aria-controls="collapse1">
+                                    How do I fund my account (fiat or crypto)?                                </button>
+                            </h5>
+                            <div
+                                id="collapse1"
+                                class="accordion-collapse collapse                                 aria-labelledby="heading1"
+                                data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <p>1) After logging in, go to Buy ATC‑20 Assets.</p><p>2) Choose the asset you want to purchase and enter the amount.</p><p>3) Select your preferred payment method:</p><p>– Crypto: Choose a stablecoin and follow the "How to Pay" instructions here: https://atc20.com/how-to-pay</p><p>– Fiat: You may send supported fiat currencies via approved gateways, bank cards, or direct wire transfer from your bank.</p><p>4) Your payment will be reviewed and approved, and the purchased ATC‑20 asset will be delivered to your wallet.</p><p>NOTE: In-person or cash deposits are not accepted.</p>                                </div>
+                            </div>
+                        </div>
+                                            <div class="accordion-item">
+                            <h5 class="accordion-header" id="heading2">
+                                <button
+                                    class="accordion-button"
+                                    type="button"
+                                    data-bs-toggle="collapse"
+                                    data-bs-target="#collapse2"
+                                    aria-expanded="true"
+                                    aria-controls="collapse2">
+                                    How long do the approval and settlement usually take on this platform?                                </button>
+                            </h5>
+                            <div
+                                id="collapse2"
+                                class="accordion-collapse collapse                                 aria-labelledby="heading2"
+                                data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <p>That depends on the type of transaction you choose:</p><p>1) Crypto deposits: Almost instant — credited after network confirmation (seconds to minutes depending on the blockchain).</p><p>2) Fiat deposits via card/gateway: Usually instant to a few minutes, depending on the gateway provider.</p><p>3) Bank wire deposits: Normally 1–3 business days, depending on the sending bank and country.</p><p>4) Settlement to your account balance: Applied immediately once the above confirmations are complete.</p>                                </div>
+                            </div>
+                        </div>
+                                            <div class="accordion-item">
+                            <h5 class="accordion-header" id="heading3">
+                                <button
+                                    class="accordion-button"
+                                    type="button"
+                                    data-bs-toggle="collapse"
+                                    data-bs-target="#collapse3"
+                                    aria-expanded="true"
+                                    aria-controls="collapse3">
+                                    What are the fees?                                </button>
+                            </h5>
+                            <div
+                                id="collapse3"
+                                class="accordion-collapse collapse                                 aria-labelledby="heading3"
+                                data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <p>1) Crypto deposits: Free (no platform fee; only network gas applies).</p><p>2) Fiat deposits: Fees depend on the payment gateway or bank.</p><p>3) Trading: A small percentage per transaction, typically 0.05%.</p><p>4) Withdrawals: Fixed fee of 0.000001 ATC for ATC-20 crypto, or gateway-based fee for fiat.</p>                                </div>
+                            </div>
+                        </div>
+                                            <div class="accordion-item">
+                            <h5 class="accordion-header" id="heading4">
+                                <button
+                                    class="accordion-button"
+                                    type="button"
+                                    data-bs-toggle="collapse"
+                                    data-bs-target="#collapse4"
+                                    aria-expanded="true"
+                                    aria-controls="collapse4">
+                                    Where do my assets show after purchase?                                </button>
+                            </h5>
+                            <div
+                                id="collapse4"
+                                class="accordion-collapse collapse                                 aria-labelledby="heading4"
+                                data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <p>1) Crypto assets: Credited to your account balance on the platform.</p><p>2) Fiat assets: Reflected in your account balance on the platform.</p><p>3) You can view all balances under “Wallet” in your account.</p>                                </div>
+                            </div>
+                        </div>
+                                            <div class="accordion-item">
+                            <h5 class="accordion-header" id="heading5">
+                                <button
+                                    class="accordion-button"
+                                    type="button"
+                                    data-bs-toggle="collapse"
+                                    data-bs-target="#collapse5"
+                                    aria-expanded="true"
+                                    aria-controls="collapse5">
+                                    Can I withdraw/transfer assets to my own wallet outside of this platform?                                </button>
+                            </h5>
+                            <div
+                                id="collapse5"
+                                class="accordion-collapse collapse                                 aria-labelledby="heading5"
+                                data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <p>Yes. </p><p>1) All ATC-20 tokens can be withdrawn to your Atlantis Wallet, the world's most secured cold wallet system protected by Atlantis QuantumLock™.</p><p>2) You may withdraw other standard crypto assets to any valid external wallet address you own.</p><p>3) Fiat withdrawals can be sent to your linked bank account or supported gateway.</p><p>4) Standard withdrawal fees apply.</p>                                </div>
+                            </div>
+                        </div>
+                                            <div class="accordion-item">
+                            <h5 class="accordion-header" id="heading6">
+                                <button
+                                    class="accordion-button"
+                                    type="button"
+                                    data-bs-toggle="collapse"
+                                    data-bs-target="#collapse6"
+                                    aria-expanded="true"
+                                    aria-controls="collapse6">
+                                    How does the referral program work?                                </button>
+                            </h5>
+                            <div
+                                id="collapse6"
+                                class="accordion-collapse collapse                                 aria-labelledby="heading6"
+                                data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <p>You receive referral rewards up to 50% of transaction fees through a 3-level system (direct, 2nd-level, and 3rd-level referrals).</p><p>1) A minimum purchase of $1,000 by your referred user is required to trigger referral rewards.</p><p>2) Referral rewards are airdropped instantly to your wallet once the condition is met.</p><p>3) A minimum payout threshold of $100 applies to avoid excessive transactions.</p><p>4) The preset airdrop token and reward amount may change from time to time.</p>                                </div>
+                            </div>
+                        </div>
+                                            <div class="accordion-item">
+                            <h5 class="accordion-header" id="heading7">
+                                <button
+                                    class="accordion-button"
+                                    type="button"
+                                    data-bs-toggle="collapse"
+                                    data-bs-target="#collapse7"
+                                    aria-expanded="true"
+                                    aria-controls="collapse7">
+                                    Do I get a refund if my purchase is rejected?                                </button>
+                            </h5>
+                            <div
+                                id="collapse7"
+                                class="accordion-collapse collapse                                 aria-labelledby="heading7"
+                                data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <p>Yes. </p><p>If your purchase is rejected, the full amount of your payment is automatically refunded.</p><p>1) Refunds are returned through the same payment method you used.</p><p>2) Processing time depends on the method:</p><p>• Crypto refunds: usually within minutes to your account.</p><p>• Fiat refunds: usually 3–7 business days, depending on your bank or gateway.</p><div><br></div>                                </div>
+                            </div>
+                        </div>
+                                            <div class="accordion-item">
+                            <h5 class="accordion-header" id="heading8">
+                                <button
+                                    class="accordion-button"
+                                    type="button"
+                                    data-bs-toggle="collapse"
+                                    data-bs-target="#collapse8"
+                                    aria-expanded="true"
+                                    aria-controls="collapse8">
+                                    Are there any country or sanctions restrictions?                                </button>
+                            </h5>
+                            <div
+                                id="collapse8"
+                                class="accordion-collapse collapse                                 aria-labelledby="heading8"
+                                data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <p>Yes.</p><p>As a lawful currency platform governed by the U.S. Department of the Treasury:</p><p>1) Our services are not available in countries or regions subject to U.S. or international sanctions.</p><p>2) Restricted jurisdictions may also include countries where digital assets are prohibited by local law.</p><p>3) Accounts found in violation of these restrictions may be suspended without prior notice.</p>                                </div>
+                            </div>
+                        </div>
+                                            <div class="accordion-item">
+                            <h5 class="accordion-header" id="heading9">
+                                <button
+                                    class="accordion-button"
+                                    type="button"
+                                    data-bs-toggle="collapse"
+                                    data-bs-target="#collapse9"
+                                    aria-expanded="true"
+                                    aria-controls="collapse9">
+                                    How do I contact support?                                </button>
+                            </h5>
+                            <div
+                                id="collapse9"
+                                class="accordion-collapse collapse                                 aria-labelledby="heading9"
+                                data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <p>Based on the nature of the Web3 industry, the action model of cryptocurrency participants, and privacy protection as required by law:</p><p>1) In most cases, you should reach our support team through the Support Ticket in your account dashboard.</p><p>2) For business proposals, you may contact us by email at: info@AtlantisCEX.org</p><p>3) No telephone or face-to-face meetings will be offered.</p><div><br></div>                                </div>
+                            </div>
+                        </div>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+                    
+                    
+                    <section class="testimonial-section">
+    <div class="container">
+        <div class="row">
+            <div class="header-text mb-5 text-center">
+                <h5>Testimonial</h5>
+                <h2>What ATC-20 Cryptocurrency Buyers Say</h2>
+                <p>
+                    Real feedback from verified global buyers who have purchased ATC-20 tokens with confidence, speed, security, and unexpected potential.
+                </p>
+            </div>
+        </div>
+
+
+        <div class="row">
+            <div class="col-12">
+                <div class="owl-carousel testimonials">
+                                                        </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+                    
+                    
+                    <div class="blog-section">
+    <div class="container">
+        <div class="row">
+            <div class="col">
+                <div class="header-text mb-5 text-center">
+                    <h5>Announcements &amp; Notices</h5>
+                    <h2>Latest Insights &amp; Updates</h2>
+                    <p>
+                        Stay informed with news, market trends, and announcements about ATC-20 tokens and the AtlantisChain ecosystem.
+                    </p>
+                </div>
+            </div>
+        </div>
+        <div class="row g-4">
+                            <div class="col-lg-4 col-md-6 mx-auto">
+                    <div class="box">
+                        <div class="img-box">
+                            <img
+                                src="https://atc20.com/assets/upload//WcoIlLJRWUoMuVaFfiGRGMDxpsKbJL.webp"
+                                class="img-fluid"
+                                alt="..."
+                            />
+                        </div>
+                        <div class="text-box">
+                            <a href="https://atc20.com/blog-details/atc20-direct-now-open-for-global-registration"
+                               class="title">
+                                ATC20 Direct Now Open for Global Registration                            </a>
+                            <div class="date-author">
+                           <span class="author">
+                              <i class="fas fa-dot-circle"></i>Admin                           </span>
+                                <span class="float-end">08/30/2025</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                    </div>
+    </div>
+</div>
+
+                    
+                    
+                    
+<!-- footer section -->
+<footer class="footer-section" id="subscribe">
+    <div class="container">
+        <div class="row gy-5 g-md-5">
+            <div class="col-lg-3 col-md-6">
+                <div class="box box1">
+                    <a>
+                        <img class="img-fluid" src="https://atc20.com/assets/upload/logo/DgMVB82zk6vq1nevSyPxVaOufU725Q.webp"
+                             alt="..."/>
+                    </a>
+
+                    <p class="mt-3">
+                        A cutting-edge currency platform overseen by the Atlantis Kingdom Foundation (U.S. nonprofit). Support is provided only through this portal and verified @AtlantisCEX.org emails.
+                    </p>
+                    <div class="social-links">
+                                                    <a class="social-icon facebook"
+                               href="https://www.facebook.com/AtlantisChain/">
+                                <i class="fab fa-facebook"></i>
+                            </a>
+                                                    <a class="social-icon facebook"
+                               href="https://x.com/AKF_Foundation">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                                                    <a class="social-icon facebook"
+                               href="https://t.me/AtlantisChain_ORG">
+                                <i class="fab fa-telegram"></i>
+                            </a>
+                                            </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 ps-lg-5">
+                <div class="box">
+                    <h5>Useful Links</h5>
+                    <ul class="links">
+                                                
+                                                            <li><i class="bi bi-chevron-right"></i><a class="text-capitalize" href="https://atc20.com">Buy ATC‑20 Assets</a></li>
+                                                            <li><i class="bi bi-chevron-right"></i><a class="text-capitalize" href="https://atc20.com/about">About</a></li>
+                                                            <li><i class="bi bi-chevron-right"></i><a class="text-capitalize" href="https://atc20.com/blogs">Announcements &amp; Notices</a></li>
+                                                            <li><i class="bi bi-chevron-right"></i><a class="text-capitalize" href="https://atcscan.io/">Atlantis Block Explorer</a></li>
+                                                            <li><i class="bi bi-chevron-right"></i><a class="text-capitalize" href="https://atlantischain.org/">AtlantisChain Website</a></li>
+                                                            <li><i class="bi bi-chevron-right"></i><a class="text-capitalize" href="https://atlantiswallet.org">Atlantis Wallet</a></li>
+                                                                        </ul>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="box">
+                    <h5>Support</h5>
+                    <ul class="links">
+                                                
+                                                            <li><i class="bi bi-chevron-right"></i><a class="text-capitalize" href="https://atc20.com/faq">FAQ</a></li>
+                                                            <li><i class="bi bi-chevron-right"></i><a class="text-capitalize" href="https://atc20.com/cookie-policy">Cookie Policy</a></li>
+                                                            <li><i class="bi bi-chevron-right"></i><a class="text-capitalize" href="https://atc20.com/privacy-policy">Privacy &amp; Policy</a></li>
+                                                            <li><i class="bi bi-chevron-right"></i><a class="text-capitalize" href="https://atc20.com/terms-condition">Terms &amp; Condition</a></li>
+                                                                        </ul>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="box">
+                    <h5>Subscribe Newsletter</h5>
+                    <form action="https://atc20.com/subscribe" method="post">
+                        <input type="hidden" name="_token" value="tiL9DfzLB8rx7ASWl5X8zxNJZzLMLImZrpFS1naY" autocomplete="off">                        <div class="input-group">
+                            <input
+                                type="email"
+                                name="email"
+                                class="form-control"
+                                placeholder="Enter email" required/>
+                            <button type="submit"><i class="fal fa-paper-plane"></i></button>
+                        </div>
+                                            </form>
+                </div>
+            </div>
+        </div>
+        <div class="d-flex flex-wrap copyright justify-content-between text-start">
+            <div>
+                  <span>
+                     Copyright &copy; 2026 ATC20 Direct — Official Purchase Portal for ATC-20 Assets on AtlantisChain All Rights Reserved                  </span>
+            </div>
+            <div>
+                                    <a href="https://atc20.com/language/en" class="language">English</a>
+                            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- jquery -->
+<script src="https://atc20.com/assets/global/js/jquery.min.js"></script>
+
+<script src="https://atc20.com/assets/themes/light/js/bootstrap.bundle.min.js"></script>
+<script src="https://atc20.com/assets/themes/light/js/jquery-3.6.0.min.js"></script>
+
+<script src="https://atc20.com/assets/themes/light/js/fontawesomepro.js"></script>
+<script src="https://atc20.com/assets/themes/light/js/masonry.pkgd.min.js"></script>
+<script src="https://atc20.com/assets/themes/light/js/owl.carousel.min.js"></script>
+<script src="https://atc20.com/assets/themes/light/js/jquery.waypoints.min.js"></script>
+<script src="https://atc20.com/assets/themes/light/js/jquery.counterup.min.js"></script>
+<script src="https://atc20.com/assets/themes/light/js/aos.js"></script>
+<script src="https://atc20.com/assets/themes/light/js/jquery.fancybox.min.js"></script>
+<script src="https://atc20.com/assets/themes/light/js/script.js"></script>
+
+<script src="https://atc20.com/assets/global/js/notiflix-aio-3.2.6.min.js"></script>
+<script src="https://atc20.com/assets/global/js/pusher.min.js"></script>
+<script src="https://atc20.com/assets/global/js/vue.min.js"></script>
+<script src="https://atc20.com/assets/global/js/axios.min.js"></script>
+
+
+
+<!-- Modal section start -->
+<div class="pwa-popup" id="pwaInstallPopup">
+    <div class="header">
+
+        <div class="d-flex flex-wrap">
+            <img src="https://atc20.com/assets/upload/contents/eueWzuOnN7RgN7JbtYUysiAYaBvNum.webp" alt="PWA Logo"
+                 class="pwa-logo">
+            <div class="header-text ms-3">
+                <h2>PWA</h2>
+                <p>atc20.com</p>
+            </div>
+        </div>
+        <button class="close-btn carousel_close_btn">×</button>
+    </div>
+    <p class="description">
+        Install the ATC20 Direct Progressive Web App
+    </p>
+    <p class="sub-description">
+        Add ATC20 Direct to your device for a faster, app-like experience. Enjoy instant access, smoother performance, and secure browsing directly from your home screen, on both desktop and smartphone.
+    </p>
+    <div class="carousel-container" id="carouselContainer">
+        <div class="carousel">
+            <button class="carousel-btn left" id="prevBtn">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                    <path fill="currentColor" d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/>
+                </svg>
+            </button>
+            <div class="carousel-content" id="carouselContent">
+                                    <img src="https://atc20.com/assets/upload/contents/iE5cw9cXsbt9BGt316h9E1C8g1hh8Y.webp" alt="Carousel Image">
+                                    <img src="https://atc20.com/assets/upload/contents/HKcG5KpDZZKmf84gWRQpjZG5JkZJgT.webp" alt="Carousel Image">
+                                    <img src="https://atc20.com/assets/upload/contents/3Z2TyGrGmi4bRomP8hvRPVeUjUMYD9.webp" alt="Carousel Image">
+                                    <img src="https://atc20.com/assets/upload/contents/zcIxEX0f6frBH9RoLLJOmCeT8K4xTO.webp" alt="Carousel Image">
+                
+            </div>
+            <button class="carousel-btn right" id="nextBtn">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                    <path fill="currentColor" d="M8.59 16.59L10 18l6-6-6-6-1.41 1.41L13.17 12z"/>
+                </svg>
+            </button>
+        </div>
+    </div>
+    <div class="actions">
+        <button class="action-btn less" id="toggleCarousel">More</button>
+        <button class="action-btn install" id="installButton">Install</button>
+    </div>
+</div>
+
+
+<script>
+
+
+    const popup = document.getElementById('pwaInstallPopup');
+    const showButton = document.getElementById('toggleCarousel'); // Example button to show
+    const closeButton = document.querySelector('.close-btn');
+
+    document.querySelector('.carousel_close_btn').addEventListener('click',()=>{
+        var $modal = $("#pwaInstallPopup");
+        $modal.hide();
+
+        localStorage.setItem('pwa_install','not_install');
+    })
+
+
+
+    const carouselContainer = document.getElementById('carouselContainer');
+    const toggleCarouselBtn = document.getElementById('toggleCarousel');
+    const carouselContent = document.getElementById('carouselContent');
+    const prevBtn = document.getElementById('prevBtn');
+    const nextBtn = document.getElementById('nextBtn');
+
+    let currentIndex = 0;
+
+    // Toggle visibility of the carousel with dynamic height
+    toggleCarouselBtn.addEventListener('click', () => {
+        if (carouselContainer.classList.contains('active')) {
+            // Collapse the carousel
+            carouselContainer.style.height = '0';
+            carouselContainer.classList.remove('active');
+            toggleCarouselBtn.textContent = 'More';
+        } else {
+            // Expand the carousel to 80% of the viewport height
+            const carouselHeight = window.innerHeight * 0.5;
+            carouselContainer.style.height = `${carouselHeight}px`;
+            carouselContainer.classList.add('active');
+            toggleCarouselBtn.textContent = 'Less';
+        }
+    });
+
+    // Carousel navigation logic
+    prevBtn.addEventListener('click', () => {
+        if (currentIndex > 0) {
+            currentIndex--;
+            updateCarousel();
+        }
+    });
+
+    nextBtn.addEventListener('click', () => {
+        if (currentIndex < carouselContent.children.length - 1) {
+            currentIndex++;
+            updateCarousel();
+        }
+    });
+
+    function updateCarousel() {
+        const offset = -currentIndex * 100; // Move carousel by 100% per slide
+        carouselContent.style.transform = `translateX(${offset}%)`;
+    }
+
+
+
+
+    window.addEventListener('load', () => {
+        const isFirefox = navigator.userAgent.includes('Firefox');
+        let deferredPrompt = null;
+
+        if (!isFirefox && 'BeforeInstallPromptEvent' in window) {
+            window.addEventListener('beforeinstallprompt', (e) => {
+                e.preventDefault();
+                deferredPrompt = e;
+
+                const installButton = document.getElementById('installButton');
+                let pwaStatus = localStorage.getItem('pwa_install');
+                if (pwaStatus !== 'not_install' && pwaStatus !== 'install') {
+                    $("#pwaInstallPopup").show(); // Show your modal
+                }
+
+                installButton.addEventListener('click', async () => {
+                    deferredPrompt.prompt();
+                    const { outcome } = await deferredPrompt.userChoice;
+                    deferredPrompt = null;
+                    if (outcome === 'accepted') {
+                        localStorage.setItem('pwa_install', 'install');
+                    } else {
+                        localStorage.setItem('pwa_install', 'not_install');
+                    }
+                });
+            });
+        } else if (isFirefox) {
+            const installButton = document.getElementById('installButton');
+            let pwaStatus = localStorage.getItem('pwa_install');
+            if (pwaStatus !== 'not_install' && pwaStatus !== 'install') {
+                $("#pwaInstallPopup").show(); // Show your modal with Firefox-specific instructions
+            }
+
+            installButton.addEventListener('click', () => {
+                // Show custom instructions for Firefox
+                alert("To install the app on Firefox, use a mobile device. Open the browser menu (three dots in the top-right corner) and select 'Add to Home Screen'.");
+                localStorage.setItem('pwa_install', 'install');
+            });
+        }
+    });
+
+
+</script>
+<!--Start of Google analytic Script-->
+<!--End of Google analytic Script-->
+
+
+<!--Start of Tawk.to Script-->
+
+
+<!--start of Facebook Messenger Script-->
+<!--End of Facebook Messenger Script-->
+
+
+
+    <script>
+        function setCookie(name, value, days) {
+            var expires = "";
+            if (days) {
+                var date = new Date();
+                date.setTime(date.getTime() + (days * 24 * 60 * 60 * 1000));
+                expires = "; expires=" + date.toUTCString();
+            }
+            document.cookie = name + "=" + value + expires + "; path=/";
+        }
+
+        // Function to check if the user has accepted the cookie policy
+        function hasAcceptedCookiePolicy() {
+            return document.cookie.indexOf('ATC20 Direct — Official Purchase Portal for ATC-20 Assets on AtlantisChain'+"_cookie_policy_accepted=true") !== -1;
+        }
+
+        // Function to handle the user accepting the cookie policy
+        function acceptCookiePolicy() {
+            setCookie('ATC20 Direct — Official Purchase Portal for ATC-20 Assets on AtlantisChain'+"_cookie_policy_accepted=true", true, 365);
+            document.getElementById("cookiesAlert").style.display = "none";
+        }
+
+        // Function to handle the user closing the cookie banner without accepting
+        function closeCookieBanner() {
+            document.getElementById("cookiesAlert").style.display = "none";
+        }
+        // Display the cookie banner if the user has not accepted the policy
+        document.addEventListener('DOMContentLoaded',()=>{
+            if (!hasAcceptedCookiePolicy()) {
+                document.getElementById("cookiesAlert").style.display = "block";
+            }
+        })
+
+    </script>
+
+    <div class="cookies-allert" id="cookiesAlert">
+        <img src="https://atc20.com/assets/upload/cookie/Q47ARd6TS5SkgNlXNhzgyNTbByBDh6.webp" class=""
+             alt="ATC20 Direct — Official Purchase Portal for ATC-20 Assets on AtlantisChain cookies">
+        <h4 class="mt-2 text-center">We use cookies!</h4>
+        <span class="d-block mt-2 text-center">We use cookies to ensure that give you the best experience on your website. <a
+                href="http://localhost/ex_rate/cookie-policy"
+                class="seemoreButton">See More</a></span>
+        <a href="javascript:void(0);" class="mt-3 cookieButton btn-1 justify-content-center" type="button"
+           onclick="acceptCookiePolicy()">Accept<span></span></a>
+        <a href="javascript:void(0);" class="mt-2 cookieClose text-center" type="button" onclick="closeCookieBanner()">Close</a>
+    </div>
+
+
+<script>
+    "use strict";
+    var root = document.querySelector(':root');
+    root.style.setProperty('--neonGreen', '#10ce8c');
+    root.style.setProperty('--bgColor', '#09071c');
+</script>
+
+<script>
+    var inputAmount = 0, getAmount = 0, senderFlag = 0
+    receiverFlag = 0, sendCurrency = {}, receiveCurrency = {}
+    baseCurrency = Number("1.00");
+
+
+    sendCurrency = $('#send').find(':selected').data('obj')
+    if (sendCurrency) {
+        $('#exchangeName').text(sendCurrency.name);
+        senderFlag = sendCurrency.flag;
+        $('#exchangeImg').attr('src', $('#send').find(':selected').data('img'));
+    }
+
+    receiveCurrency = $('#receive').find(':selected').data('obj')
+
+    if (receiveCurrency) {
+        $('#exchangeName2').text(receiveCurrency.name);
+        receiverFlag = receiveCurrency.flag;
+        $('#reserve').text(`Reserve: ${receiveCurrency.reserve} ${receiveCurrency.code}`)
+    }
+    if (receiveCurrency) {
+        checkCalc(inputAmount = 0, getAmount = 0, sendCurrency, receiveCurrency, senderFlag, receiverFlag)
+    }
+
+
+    $('#exchangeImg2').attr('src', $('#receive').find(':selected').data('img'));
+    $('.inputAmount').on('keyup', function () {
+        inputAmount = $(this).val()
+
+
+        if (parseFloat(sendCurrency.min_sell) > inputAmount) {
+            $('.minMax').text(`Minimum ${sendCurrency.min_sell} ${sendCurrency.code}`);
+            return 0;
+        } else {
+            $('.minMax').text(``);
+        }
+
+        if (parseFloat(sendCurrency.max_sell) < inputAmount) {
+            $('.minMax').text(`Maximum ${sendCurrency.max_sell} ${sendCurrency.code}`);
+            return 0;
+        } else {
+            $('.minMax').text(``);
+        }
+
+        checkCalc(inputAmount, getAmount, sendCurrency, receiveCurrency, senderFlag, receiverFlag)
+    });
+
+    $('.getAmount').on('keyup', function () {
+        getAmount = $(this).val();
+        checkCalc(inputAmount, getAmount, sendCurrency, receiveCurrency, senderFlag, receiverFlag)
+    });
+
+    $('#send').on('change', function () {
+        var img = $(this).find(':selected').data('img')
+        var obj = $(this).find(':selected').data('obj')
+        var receiveObj = $('#receive').find(':selected').data('obj')
+        $('#exchangeName').text(obj.name);
+        $('#exchangeImg').attr('src', img);
+        $('.exchange-rate').text(`Exchange rate: 1 ${obj.code} = 89 ${receiveObj.code}`)
+        senderFlag = obj.flag;
+        sendCurrency = obj;
+
+        checkCalc(inputAmount, getAmount, sendCurrency, receiveCurrency, senderFlag, receiverFlag)
+    });
+
+    $('#receive').change(function () {
+        $('.inputAmount').val(0)
+        $('.getAmount').val(0)
+
+        inputAmount = 0;
+        getAmount = 0;
+        commissionRate = 0;
+
+        var obj = $(this).find(':selected').data('obj')
+        var senderObj = $('#send').find(':selected').data('obj')
+        receiveCurrency = obj;
+        receiverFlag = obj.flag;
+        var img = $(this).find(':selected').data('img')
+        $('#exchangeImg2').attr('src', img);
+        $('#exchangeName2').text(obj.name);
+        $('.exchange-rate').text(`Exchange rate: 1 ${senderObj.code} = 89 ${obj.code}`)
+        $('#reserve').text("Reserve: " + obj.reserve + " " + obj.code);
+
+        checkCalc(inputAmount, getAmount, sendCurrency, receiveCurrency, senderFlag, receiverFlag);
+    });
+
+    function checkCalc(inputAmount = 0, getAmount = 0, sendCurrency, receiveCurrency, senderFlag, receiverFlag) {
+
+
+        if (inputAmount == 0) {
+            $('.minMax').text(``);
+        }
+
+
+        if (senderFlag != receiverFlag) { // fiat-> crypto or Crypto-> Fiat
+
+            if (senderFlag == 0 && receiverFlag == 1) { //fiat-> crypto
+                var getDollarRate = parseFloat(baseCurrency) / sendCurrency.sell_rate; // BASE_CURRENCY_RATE /GBP Rate
+
+                var amount = getDollarRate * inputAmount; //( getDollarRate * sendAmount)
+                var conversionRate = (1 / receiveCurrency.buy_rate) * getDollarRate;
+                var conversion = (1 / receiveCurrency.buy_rate) * amount;  // 1 /btc_rate * $sss
+
+                $('.getAmount').val(conversion.toFixed(8));
+
+                $('.exchange-rate').text(`1 ${sendCurrency.code} = ${conversionRate.toFixed(8)} ${receiveCurrency.code}`)
+                $('.rate').val(conversionRate);
+
+            } else { //crypto => fiat
+                var getDollarRate = sendCurrency.sell_rate / parseFloat(baseCurrency);
+                var amount = getDollarRate * inputAmount;
+                var conversion = receiveCurrency.buy_rate * amount;
+                $('.getAmount').val(conversion.toFixed(4));
+                $('.exchange-rate').text(`1 ${sendCurrency.code} = ${getDollarRate.toFixed(2)} ${receiveCurrency.code}`)
+                $('.rate').val(getDollarRate);
+            }
+
+        } else {
+            if (senderFlag == 0 && receiverFlag == 0) { // fiat-> fiat
+
+                var getDollarRate = receiveCurrency.buy_rate / sendCurrency.sell_rate; // BASE_CURRENCY_RATE /JPY Rate
+                var input = getDollarRate * inputAmount; //( getDollarRate * sendAmount)
+
+                $('.getAmount').val(input.toFixed(4));
+
+                $('.exchange-rate').text(`1 ${sendCurrency.code} = ${getDollarRate.toFixed(2)} ${receiveCurrency.code}`)
+                $('.rate').val(getDollarRate);
+
+            } else { // crypto-> crypto
+                var getDollarRate = sendCurrency.sell_rate / receiveCurrency.buy_rate;
+                var conversion = getDollarRate * inputAmount;
+                $('.getAmount').val(conversion.toFixed(4));
+
+                $('.exchange-rate').text(`1 ${sendCurrency.code} = ${getDollarRate.toFixed(2)} ${receiveCurrency.code}`)
+                $('.rate').val(getDollarRate);
+            }
+        }
+    }
+</script>
+
+
+</body>
+
+</html>
+
+
