@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 9,
+  "description": "proof-caddy_config",
+  "image": "/metadata/42zoT4HS2eR1agYPYnaFmtFUuxUYowJz7j2c3fNnSuW5/logo.png",
+  "mint": "42zoT4HS2eR1agYPYnaFmtFUuxUYowJz7j2c3fNnSuW5",
+  "name": "FFM1A",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/42zoT4HS2eR1agYPYnaFmtFUuxUYowJz7j2c3fNnSuW5/logo.png"
+      }
+    ]
+  },
+  "symbol": "FF46050"
+}

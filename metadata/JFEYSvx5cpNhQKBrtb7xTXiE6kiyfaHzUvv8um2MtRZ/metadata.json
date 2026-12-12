@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 9,
+  "description": "proof-caddy_upstreams",
+  "image": "/metadata/JFEYSvx5cpNhQKBrtb7xTXiE6kiyfaHzUvv8um2MtRZ/logo.png",
+  "mint": "JFEYSvx5cpNhQKBrtb7xTXiE6kiyfaHzUvv8um2MtRZ",
+  "name": "FFM3C",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/JFEYSvx5cpNhQKBrtb7xTXiE6kiyfaHzUvv8um2MtRZ/logo.png"
+      }
+    ]
+  },
+  "symbol": "FF46050"
+}
