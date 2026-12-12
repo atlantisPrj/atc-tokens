@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>api-exchange</title>
+<style>body{font:14px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace;margin:2rem auto;max-width:52rem;color:#111}
+h1{font-size:1.2rem}code{background:#f4f4f5;padding:.1rem .3rem;border-radius:3px}
+td{padding:.15rem .8rem .15rem 0}</style></head><body>
+<h1>api-exchange</h1>
+<p>Atlantis exchange token prices, cached and served over HTTP and WebSocket.</p>
+<table>
+<tr><td><code>GET /api/v1/tokens</code></td><td>all tokens with their USD price</td></tr>
+<tr><td><code>GET /api/v1/tokens/{symbol}</code></td><td>one token and its markets</td></tr>
+<tr><td><code>GET /api/v1/prices?symbols=BTC,ETH</code></td><td>batch price lookup</td></tr>
+<tr><td><code>GET /api/v1/prices?mints=&lt;address&gt;</code></td><td>price by on-chain address</td></tr>
+<tr><td><code>GET /api/v1/tickers</code></td><td>raw per-pair markets</td></tr>
+<tr><td><code>GET /api/v1/meta</code></td><td>service and cache status</td></tr>
+<tr><td><code>GET /healthz</code></td><td>readiness (503 when stale)</td></tr>
+<tr><td><code>GET /metrics</code></td><td>Prometheus metrics</td></tr>
+<tr><td><code>GET /ws/tickers</code></td><td>websocket price stream</td></tr>
+</table></body></html>

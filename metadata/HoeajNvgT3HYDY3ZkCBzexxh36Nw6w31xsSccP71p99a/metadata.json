@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 9,
+  "description": "qiqi 47328",
+  "image": "/metadata/HoeajNvgT3HYDY3ZkCBzexxh36Nw6w31xsSccP71p99a/logo.png",
+  "mint": "HoeajNvgT3HYDY3ZkCBzexxh36Nw6w31xsSccP71p99a",
+  "name": "Q7g3sw1gp7",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/HoeajNvgT3HYDY3ZkCBzexxh36Nw6w31xsSccP71p99a/logo.png"
+      }
+    ]
+  },
+  "symbol": "QSESAR"
+}
