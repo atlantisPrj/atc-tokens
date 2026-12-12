@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 9,
+  "description": "sg-asset-SG6",
+  "image": "/metadata/5KzMH4SxS9oyDMAt86H2A5TBWazatKsQqw3vRcWdiJCK/logo.svg",
+  "mint": "5KzMH4SxS9oyDMAt86H2A5TBWazatKsQqw3vRcWdiJCK",
+  "name": "Q46603SG6",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/5KzMH4SxS9oyDMAt86H2A5TBWazatKsQqw3vRcWdiJCK/logo.svg"
+      }
+    ]
+  },
+  "symbol": "QSG6"
+}
