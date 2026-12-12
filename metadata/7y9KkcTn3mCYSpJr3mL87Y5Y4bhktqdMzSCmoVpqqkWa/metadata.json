@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 9,
+  "description": "qiqi 47328",
+  "image": "/metadata/7y9KkcTn3mCYSpJr3mL87Y5Y4bhktqdMzSCmoVpqqkWa/logo.png",
+  "mint": "7y9KkcTn3mCYSpJr3mL87Y5Y4bhktqdMzSCmoVpqqkWa",
+  "name": "Qt2w8nhosz",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/7y9KkcTn3mCYSpJr3mL87Y5Y4bhktqdMzSCmoVpqqkWa/logo.png"
+      }
+    ]
+  },
+  "symbol": "Q51YGY"
+}
