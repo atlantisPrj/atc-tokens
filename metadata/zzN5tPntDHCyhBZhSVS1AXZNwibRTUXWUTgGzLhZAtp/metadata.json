@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 9,
+  "description": "qiqi 49502",
+  "image": "/metadata/zzN5tPntDHCyhBZhSVS1AXZNwibRTUXWUTgGzLhZAtp/logo.png",
+  "mint": "zzN5tPntDHCyhBZhSVS1AXZNwibRTUXWUTgGzLhZAtp",
+  "name": "Qn8fjzl7fg",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/zzN5tPntDHCyhBZhSVS1AXZNwibRTUXWUTgGzLhZAtp/logo.png"
+      }
+    ]
+  },
+  "symbol": "QCI998"
+}
