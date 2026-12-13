@@ -3,11 +3,11 @@
   "version": {
     "major": 0,
     "minor": 3,
-    "patch": 324
+    "patch": 325
   },
   "name": "Atlantis Token List",
   "logoURI": "https://dev.atcscan.io/_next/static/media/dark-explorer-logo.70c0fdf6.svg",
-  "timestamp": "2026-12-13T01:17:18+0000",
+  "timestamp": "2026-12-13T19:15:47+0000",
   "tokens": [
     {
       "chainId": 100,
@@ -8253,6 +8253,24 @@
         "creator": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
         "description": "qiqi 49502",
         "txSignature": "Uwq6zw2Eo6bToVDXyt6aUhBRLo1cPpJNBoWtAQjtZG18UpN6ribK1XX9bNCv5nwUvcZqXukMjX7b4hZALyFGeBV"
+      }
+    },
+    {
+      "chainId": 101,
+      "address": "BsTtRzbTomFQ8cQ77dUss7WXDn3CT6HydV4jiGZ5ZtZY",
+      "symbol": "X",
+      "name": "X",
+      "decimals": 4,
+      "logoURI": "https://tokenlist.atcscan.io/metadata/BsTtRzbTomFQ8cQ77dUss7WXDn3CT6HydV4jiGZ5ZtZY/logo.png",
+      "tags": [
+        "user-created",
+        "complete"
+      ],
+      "extensions": {
+        "createdAt": "2026-12-13T19:15:47Z",
+        "creator": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "description": "x",
+        "txSignature": "2BT79vse5ExHBKQ7TAWDh5PoSZseqHXT6fL1VmcSHfNENgPkdZcVPFthKVsp85V4mHhqGNHrhzKHfwJfQjTfgZu6"
       }
     }
   ]

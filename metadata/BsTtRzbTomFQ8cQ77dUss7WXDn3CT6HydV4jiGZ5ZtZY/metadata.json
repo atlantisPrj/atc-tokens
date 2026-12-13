@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 4,
+  "description": "x",
+  "image": "/metadata/BsTtRzbTomFQ8cQ77dUss7WXDn3CT6HydV4jiGZ5ZtZY/logo.png",
+  "mint": "BsTtRzbTomFQ8cQ77dUss7WXDn3CT6HydV4jiGZ5ZtZY",
+  "name": "X",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/BsTtRzbTomFQ8cQ77dUss7WXDn3CT6HydV4jiGZ5ZtZY/logo.png"
+      }
+    ]
+  },
+  "symbol": "X"
+}
