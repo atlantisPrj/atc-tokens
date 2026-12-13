@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 4,
+  "description": "ssrf probe",
+  "image": "/metadata/BVbBRb3FRaBgK49EhqeqnuoUr4Cu9WwA8itbyhvDtvrw/logo.png",
+  "mint": "BVbBRb3FRaBgK49EhqeqnuoUr4Cu9WwA8itbyhvDtvrw",
+  "name": "ssrf1797197531",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/BVbBRb3FRaBgK49EhqeqnuoUr4Cu9WwA8itbyhvDtvrw/logo.png"
+      }
+    ]
+  },
+  "symbol": "ssrf1797197531"
+}
