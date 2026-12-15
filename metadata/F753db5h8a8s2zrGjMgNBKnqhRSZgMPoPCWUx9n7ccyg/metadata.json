@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 4,
+  "description": "i46605 probe description for validation",
+  "image": "/metadata/F753db5h8a8s2zrGjMgNBKnqhRSZgMPoPCWUx9n7ccyg/logo.png",
+  "mint": "F753db5h8a8s2zrGjMgNBKnqhRSZgMPoPCWUx9n7ccyg",
+  "name": "i46605x",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/F753db5h8a8s2zrGjMgNBKnqhRSZgMPoPCWUx9n7ccyg/logo.png"
+      }
+    ]
+  },
+  "symbol": "I46605X"
+}

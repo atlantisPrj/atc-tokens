@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 9,
+  "description": "i46744 read 025902_84f",
+  "image": "/metadata/6392FpWaHxSPZG2R7otHzUVFGPUAVsAjdPPy7oJFawnN/logo.png",
+  "mint": "6392FpWaHxSPZG2R7otHzUVFGPUAVsAjdPPy7oJFawnN",
+  "name": "Qiq46744uadg",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/6392FpWaHxSPZG2R7otHzUVFGPUAVsAjdPPy7oJFawnN/logo.png"
+      }
+    ]
+  },
+  "symbol": "Q4Z0J"
+}

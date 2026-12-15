@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 9,
+  "description": "i46744 read 025846_7f4",
+  "image": "/metadata/3yXAhkAMHeCwHTF66PxgLbo1DgR5Fuxjx52qtxipje8C/logo.png",
+  "mint": "3yXAhkAMHeCwHTF66PxgLbo1DgR5Fuxjx52qtxipje8C",
+  "name": "Qiq46744go7s",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/3yXAhkAMHeCwHTF66PxgLbo1DgR5Fuxjx52qtxipje8C/logo.png"
+      }
+    ]
+  },
+  "symbol": "Q4EH7"
+}
