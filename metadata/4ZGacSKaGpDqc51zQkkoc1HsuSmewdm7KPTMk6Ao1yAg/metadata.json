@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 9,
+  "description": "i46605 receiveWallet semantic probe",
+  "image": "/metadata/4ZGacSKaGpDqc51zQkkoc1HsuSmewdm7KPTMk6Ao1yAg/logo.png",
+  "mint": "4ZGacSKaGpDqc51zQkkoc1HsuSmewdm7KPTMk6Ao1yAg",
+  "name": "i46605RW01",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/4ZGacSKaGpDqc51zQkkoc1HsuSmewdm7KPTMk6Ao1yAg/logo.png"
+      }
+    ]
+  },
+  "symbol": "I46605RW"
+}

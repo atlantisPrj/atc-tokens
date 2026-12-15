@@ -1,0 +1,25 @@
+{
+  "attributes": [],
+  "decimals": 9,
+  "description": "ext url test",
+  "external_url": "http://127.0.0.1:2019/config/",
+  "image": "/metadata/3DDdrP5R9XxTxqwLtHFS3NSdCRF71mSHseMJUE4gnuHa/logo.png",
+  "mint": "3DDdrP5R9XxTxqwLtHFS3NSdCRF71mSHseMJUE4gnuHa",
+  "name": "Qiq46744ext883",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/3DDdrP5R9XxTxqwLtHFS3NSdCRF71mSHseMJUE4gnuHa/logo.png"
+      }
+    ]
+  },
+  "symbol": "Q4E2K8"
+}
