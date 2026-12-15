@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 9,
+  "description": "i47032 sg_setup_get",
+  "image": "/metadata/CWpmpiDXNSSVpx9LGYxX93xe67wDFkW6KeRzGhtrmVFB/logo.png",
+  "mint": "CWpmpiDXNSSVpx9LGYxX93xe67wDFkW6KeRzGhtrmVFB",
+  "name": "Q47032bkwn",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/CWpmpiDXNSSVpx9LGYxX93xe67wDFkW6KeRzGhtrmVFB/logo.png"
+      }
+    ]
+  },
+  "symbol": "Q4SNJ"
+}

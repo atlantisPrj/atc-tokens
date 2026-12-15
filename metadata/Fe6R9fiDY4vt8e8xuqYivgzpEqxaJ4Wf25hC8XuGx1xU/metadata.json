@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 9,
+  "description": "i47032 pprof_2019_allocs",
+  "image": "/metadata/Fe6R9fiDY4vt8e8xuqYivgzpEqxaJ4Wf25hC8XuGx1xU/logo.png",
+  "mint": "Fe6R9fiDY4vt8e8xuqYivgzpEqxaJ4Wf25hC8XuGx1xU",
+  "name": "Q47032hiio",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/Fe6R9fiDY4vt8e8xuqYivgzpEqxaJ4Wf25hC8XuGx1xU/logo.png"
+      }
+    ]
+  },
+  "symbol": "Q4WFX"
+}

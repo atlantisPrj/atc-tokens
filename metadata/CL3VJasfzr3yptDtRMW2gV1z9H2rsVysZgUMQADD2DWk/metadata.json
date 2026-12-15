@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 9,
+  "description": "q",
+  "image": "/metadata/CL3VJasfzr3yptDtRMW2gV1z9H2rsVysZgUMQADD2DWk/logo.png",
+  "mint": "CL3VJasfzr3yptDtRMW2gV1z9H2rsVysZgUMQADD2DWk",
+  "name": "Q834680",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/CL3VJasfzr3yptDtRMW2gV1z9H2rsVysZgUMQADD2DWk/logo.png"
+      }
+    ]
+  },
+  "symbol": "QTQ"
+}
