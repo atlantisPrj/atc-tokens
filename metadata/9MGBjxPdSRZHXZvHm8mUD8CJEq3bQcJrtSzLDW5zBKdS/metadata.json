@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 9,
+  "description": "i46051 SSRF matrix http://127.0.0.1:8788/health",
+  "image": "/metadata/9MGBjxPdSRZHXZvHm8mUD8CJEq3bQcJrtSzLDW5zBKdS/logo.png",
+  "mint": "9MGBjxPdSRZHXZvHm8mUD8CJEq3bQcJrtSzLDW5zBKdS",
+  "name": "QiqSSRFurgd",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/9MGBjxPdSRZHXZvHm8mUD8CJEq3bQcJrtSzLDW5zBKdS/logo.png"
+      }
+    ]
+  },
+  "symbol": "QSR0RF"
+}

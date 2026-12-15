@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 6,
+  "description": "struct-probe-description",
+  "image": "/metadata/EQr1cPM64vQb9HQ6HmPz6yVfAUdiDp2UVBmao5qMC41i/logo.png",
+  "mint": "EQr1cPM64vQb9HQ6HmPz6yVfAUdiDp2UVBmao5qMC41i",
+  "name": "StructProbe97506",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/EQr1cPM64vQb9HQ6HmPz6yVfAUdiDp2UVBmao5qMC41i/logo.png"
+      }
+    ]
+  },
+  "symbol": "SP7506"
+}

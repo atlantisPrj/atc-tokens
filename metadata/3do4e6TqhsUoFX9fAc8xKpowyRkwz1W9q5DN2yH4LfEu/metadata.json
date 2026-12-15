@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 6,
+  "description": "i46051 decimals=0 default probe",
+  "image": "/metadata/3do4e6TqhsUoFX9fAc8xKpowyRkwz1W9q5DN2yH4LfEu/logo.png",
+  "mint": "3do4e6TqhsUoFX9fAc8xKpowyRkwz1W9q5DN2yH4LfEu",
+  "name": "QiqD02ora",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/3do4e6TqhsUoFX9fAc8xKpowyRkwz1W9q5DN2yH4LfEu/logo.png"
+      }
+    ]
+  },
+  "symbol": "QDZDI1"
+}

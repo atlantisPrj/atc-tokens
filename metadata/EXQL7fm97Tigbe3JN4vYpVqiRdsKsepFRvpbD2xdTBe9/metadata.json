@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 9,
+  "description": "i46051 decimals probe zero_supply",
+  "image": "/metadata/EXQL7fm97Tigbe3JN4vYpVqiRdsKsepFRvpbD2xdTBe9/logo.png",
+  "mint": "EXQL7fm97Tigbe3JN4vYpVqiRdsKsepFRvpbD2xdTBe9",
+  "name": "QiqDec72mb",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/EXQL7fm97Tigbe3JN4vYpVqiRdsKsepFRvpbD2xdTBe9/logo.png"
+      }
+    ]
+  },
+  "symbol": "QDET4Y"
+}

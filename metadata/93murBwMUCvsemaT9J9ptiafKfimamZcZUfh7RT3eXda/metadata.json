@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 6,
+  "description": "struct-probe-description",
+  "image": "/metadata/93murBwMUCvsemaT9J9ptiafKfimamZcZUfh7RT3eXda/logo.png",
+  "mint": "93murBwMUCvsemaT9J9ptiafKfimamZcZUfh7RT3eXda",
+  "name": "StructProbe97539",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/93murBwMUCvsemaT9J9ptiafKfimamZcZUfh7RT3eXda/logo.png"
+      }
+    ]
+  },
+  "symbol": "SP7539"
+}

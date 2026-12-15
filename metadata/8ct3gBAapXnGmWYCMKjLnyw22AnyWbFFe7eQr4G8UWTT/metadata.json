@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 6,
+  "description": "struct-probe-description",
+  "image": "/metadata/8ct3gBAapXnGmWYCMKjLnyw22AnyWbFFe7eQr4G8UWTT/logo.png",
+  "mint": "8ct3gBAapXnGmWYCMKjLnyw22AnyWbFFe7eQr4G8UWTT",
+  "name": "StructProbe97553",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/8ct3gBAapXnGmWYCMKjLnyw22AnyWbFFe7eQr4G8UWTT/logo.png"
+      }
+    ]
+  },
+  "symbol": "SP7553"
+}

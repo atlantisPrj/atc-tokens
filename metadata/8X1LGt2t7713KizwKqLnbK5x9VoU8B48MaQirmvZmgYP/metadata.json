@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 6,
+  "description": "struct-probe-description",
+  "image": "/metadata/8X1LGt2t7713KizwKqLnbK5x9VoU8B48MaQirmvZmgYP/logo.png",
+  "mint": "8X1LGt2t7713KizwKqLnbK5x9VoU8B48MaQirmvZmgYP",
+  "name": "StructProbe97529",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/8X1LGt2t7713KizwKqLnbK5x9VoU8B48MaQirmvZmgYP/logo.png"
+      }
+    ]
+  },
+  "symbol": "SP7529"
+}

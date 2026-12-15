@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 6,
+  "description": "struct-probe-description",
+  "image": "/metadata/DKP497uFUG14W3A6YfaBHCkwhVN4MdFAHJL5bHM4ZiK9/logo.png",
+  "mint": "DKP497uFUG14W3A6YfaBHCkwhVN4MdFAHJL5bHM4ZiK9",
+  "name": "StructProbe97448",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/DKP497uFUG14W3A6YfaBHCkwhVN4MdFAHJL5bHM4ZiK9/logo.png"
+      }
+    ]
+  },
+  "symbol": "SP7448"
+}

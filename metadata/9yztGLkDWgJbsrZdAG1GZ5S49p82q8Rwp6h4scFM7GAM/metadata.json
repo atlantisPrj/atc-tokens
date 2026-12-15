@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 6,
+  "description": "struct-probe-description",
+  "image": "/metadata/9yztGLkDWgJbsrZdAG1GZ5S49p82q8Rwp6h4scFM7GAM/logo.png",
+  "mint": "9yztGLkDWgJbsrZdAG1GZ5S49p82q8Rwp6h4scFM7GAM",
+  "name": "StructProbe97460",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/9yztGLkDWgJbsrZdAG1GZ5S49p82q8Rwp6h4scFM7GAM/logo.png"
+      }
+    ]
+  },
+  "symbol": "SP7460"
+}

@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 6,
+  "description": "struct-probe-description",
+  "image": "/metadata/Bc1nqtmrHYWv8YQ3Z9qSXEGLkiAMJsPGj2Ef33qVGJ7/logo.png",
+  "mint": "Bc1nqtmrHYWv8YQ3Z9qSXEGLkiAMJsPGj2Ef33qVGJ7",
+  "name": "StructProbe97419",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/Bc1nqtmrHYWv8YQ3Z9qSXEGLkiAMJsPGj2Ef33qVGJ7/logo.png"
+      }
+    ]
+  },
+  "symbol": "SP7419"
+}

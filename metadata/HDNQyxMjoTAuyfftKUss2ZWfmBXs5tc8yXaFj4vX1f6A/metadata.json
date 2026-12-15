@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 6,
+  "description": "struct-probe-description",
+  "image": "/metadata/HDNQyxMjoTAuyfftKUss2ZWfmBXs5tc8yXaFj4vX1f6A/logo.png",
+  "mint": "HDNQyxMjoTAuyfftKUss2ZWfmBXs5tc8yXaFj4vX1f6A",
+  "name": "StructProbe97513",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/HDNQyxMjoTAuyfftKUss2ZWfmBXs5tc8yXaFj4vX1f6A/logo.png"
+      }
+    ]
+  },
+  "symbol": "SP7513"
+}

@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 9,
+  "description": "i46051 authority-injection probe: all authority-ish fields set to self",
+  "image": "/metadata/G7Yck1ENB5ZvbaP9cm6z2CFrJNNK1bhN5P6mJrEcREW6/logo.png",
+  "mint": "G7Yck1ENB5ZvbaP9cm6z2CFrJNNK1bhN5P6mJrEcREW6",
+  "name": "QiqAuth8gq1",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/G7Yck1ENB5ZvbaP9cm6z2CFrJNNK1bhN5P6mJrEcREW6/logo.png"
+      }
+    ]
+  },
+  "symbol": "QAUBG3"
+}

@@ -1,0 +1,24 @@
+{
+  "attributes": [],
+  "decimals": 9,
+  "description": "i46051 SSRF matrix http://127.0.0.1:3002/api/tokens/info",
+  "image": "/metadata/BE7V52BdRvbRrhBofq7EEJGKggYHUgQFVpWNZHxzwfTC/logo.png",
+  "mint": "BE7V52BdRvbRrhBofq7EEJGKggYHUgQFVpWNZHxzwfTC",
+  "name": "QiqSSRFu21p",
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "6GMVY7sryzv8Ke6inepnc5gmG5uLPGK2DeZjKq8Vq2Dk",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "type": "image/png",
+        "uri": "/metadata/BE7V52BdRvbRrhBofq7EEJGKggYHUgQFVpWNZHxzwfTC/logo.png"
+      }
+    ]
+  },
+  "symbol": "QSR1I6"
+}
